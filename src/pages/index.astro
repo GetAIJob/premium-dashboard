@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import DashboardHeader from '../components/dashboard/DashboardHeader.tsx';
+import KpiRow from '../components/dashboard/KpiRow.tsx';
+import InferenceAccuracyChart from '../components/dashboard/InferenceAccuracyChart.tsx';
+import ModelComparisonChart from '../components/dashboard/ModelComparisonChart.tsx';
+import ModelDriftChart from '../components/dashboard/ModelDriftChart.tsx';
+import AnomalyStrip from '../components/dashboard/AnomalyStrip.tsx';
+import payload from '../data/mock_metrics.json';
+
+const generatedAt = new Date(payload.generated).toLocaleDateString('en-US', {
+  month: 'short',
+  day: 'numeric',
+  year: 'numeric',
+});
+---
+
+<Base title="Model Performance & Analytics — Observability">
+  <main class="mx-auto max-w-[1320px] px-6 pb-24">
+    <DashboardHeader client:load />
+
+    <section class="mt-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-5">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[--color-text-3]">Overview</p>
+          <h2 class="text-2xl sm:text-[28px] font-semibold tracking-[-0.01em] text-[--color-text-1] mt-1">
+            Signal across 5 production models
+          </h2>
+          <p class="text-[13px] text-[--color-text-2] max-w-[640px] mt-2 leading-relaxed">
+            A single pane for accuracy, latency and drift across your active LLM fleet. Data refreshes in the background; last build {generatedAt}.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-4 text-[11px] text-[--color-text-3] tabular">
+          <div class="flex items-center gap-2">
+            <span class="size-1.5 rounded-full bg-[--color-ok] animate-pulse" />
+            <span>Stream healthy</span>
+          </div>
+          <span>·</span>
+          <span>{payload.daily.length} days</span>
+          <span>·</span>
+          <span>{payload.models.length} models</span>
+        </div>
+      </div>
+
+      <KpiRow client:load />
+    </section>
+
+    <section class="mt-8">
+      <InferenceAccuracyChart client:only="react" />
+    </section>
+
+    <section class="mt-6 grid grid-cols-1 xl:grid-cols-5 gap-6">
+      <div class="xl:col-span-3">
+        <ModelComparisonChart client:only="react" />
+      </div>
+      <div class="xl:col-span-2">
+        <AnomalyStrip client:load />
+      </div>
+    </section>
+
+    <section class="mt-6">
+      <ModelDriftChart client:only="react" />
+    </section>
+
+    <footer class="mt-16 pt-6 border-t border-[--color-border] flex flex-wrap items-center justify-between gap-3 text-[11px] text-[--color-text-3]">
+      <div class="flex items-center gap-2">
+        <span class="size-1.5 rounded-full bg-[--color-accent-1]" />
+        <span>Observability · v1.0</span>
+      </div>
+      <div class="tabular">All metrics synthetic · 90-day sample window</div>
+    </footer>
+  </main>
+</Base>
