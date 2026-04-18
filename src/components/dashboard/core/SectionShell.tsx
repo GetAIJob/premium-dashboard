@@ -1,0 +1,71 @@
+import { motion } from 'framer-motion';
+import type { ReactNode } from 'react';
+import type { SectionBase } from '../../../config/types';
+
+interface Props {
+  title?: SectionBase['title'];
+  subtitle?: SectionBase['subtitle'];
+  badge?: SectionBase['badge'];
+  toolbar?: ReactNode;
+  children: ReactNode;
+  className?: string;
+  height?: number | string;
+}
+
+const badgeTone: Record<NonNullable<SectionBase['badge']>['tone'] & string, string> = {
+  accent: 'bg-[--color-accent-1]/10 text-[--color-accent-1] border-[--color-accent-1]/25',
+  danger: 'bg-[--color-danger]/10 text-[--color-danger] border-[--color-danger]/25',
+  warn: 'bg-[--color-warn]/10 text-[--color-warn] border-[--color-warn]/25',
+  muted: 'bg-white/5 text-[--color-text-2] border-white/10',
+};
+
+export default function SectionShell({
+  title,
+  subtitle,
+  badge,
+  toolbar,
+  children,
+  className = '',
+  height,
+}: Props) {
+  return (
+    <motion.section
+      initial={{ opacity: 0, y: 12 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.45, ease: [0.2, 0.7, 0.2, 1] }}
+      className={`glass rounded-2xl p-5 sm:p-6 ${className}`}
+    >
+      {(title || toolbar) && (
+        <header className="flex flex-wrap items-start justify-between gap-3 mb-5">
+          {(title || subtitle) && (
+            <div className="min-w-0">
+              {title && (
+                <div className="flex items-center gap-2 flex-wrap">
+                  <h3 className="text-sm sm:text-[15px] font-medium tracking-[-0.005em] text-[--color-text-1]">
+                    {title}
+                  </h3>
+                  {badge && (
+                    <span
+                      className={`text-[10px] uppercase tracking-[0.14em] px-2 py-0.5 rounded-full border ${
+                        badgeTone[badge.tone ?? 'accent']
+                      }`}
+                    >
+                      {badge.label}
+                    </span>
+                  )}
+                </div>
+              )}
+              {subtitle && (
+                <p className="text-[12px] text-[--color-text-3] mt-1 leading-relaxed max-w-prose">
+                  {subtitle}
+                </p>
+              )}
+            </div>
+          )}
+          {toolbar && <div className="flex items-center gap-2 shrink-0">{toolbar}</div>}
+        </header>
+      )}
+      {height ? <div style={{ height }} className="w-full">{children}</div> : children}
+    </motion.section>
+  );
+}

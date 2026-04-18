@@ -1,74 +1,234 @@
 ---
 import Base from '../layouts/Base.astro';
-import DashboardHeader from '../components/dashboard/DashboardHeader.tsx';
-import KpiRow from '../components/dashboard/KpiRow.tsx';
-import InferenceAccuracyChart from '../components/dashboard/InferenceAccuracyChart.tsx';
-import ModelComparisonChart from '../components/dashboard/ModelComparisonChart.tsx';
-import ModelDriftChart from '../components/dashboard/ModelDriftChart.tsx';
-import AnomalyStrip from '../components/dashboard/AnomalyStrip.tsx';
-import payload from '../data/mock_metrics.json';
+import { MODES, MODE_ORDER } from '../config/modes';
+import { ArrowUpRight, Layers, Package, Sparkles } from 'lucide-react';
 
-const generatedAt = new Date(payload.generated).toLocaleDateString('en-US', {
-  month: 'short',
-  day: 'numeric',
-  year: 'numeric',
-});
+const allModes = MODE_ORDER.map((id) => MODES[id]);
+
+const packages = [
+  {
+    tier: 'Lite',
+    price: 'Starter',
+    summary: 'One dashboard page · 4 KPIs · 2 charts · responsive · client branding.',
+    bullets: ['1 page', '4 KPI cards', '2 charts', 'Light/dark', 'Brand palette swap'],
+  },
+  {
+    tier: 'Pro',
+    price: 'Growth',
+    summary: '2-4 sections · multiple chart types · filters · animations · live-data ready.',
+    bullets: ['Multi-section', 'Filter engine', 'Framer Motion', 'Mock or API adapter', 'Per-mode config'],
+    recommended: true,
+  },
+  {
+    tier: 'Premium',
+    price: 'Enterprise',
+    summary: 'Advanced viz · anomaly panels · forecasting-ready · investor-grade polish.',
+    bullets: ['Drift + scatter', 'Anomaly insights', 'Forecast scaffold', 'Custom storytelling', 'White-label shell'],
+  },
+];
 ---
 
-<Base title="Model Performance & Analytics — Observability">
+<Base title="Premium Analytics Template System" modeId="ai-model-ops">
   <main class="mx-auto max-w-[1320px] px-6 pb-24">
-    <DashboardHeader client:load />
-
-    <section class="mt-8">
-      <div class="flex flex-wrap items-end justify-between gap-4 mb-5">
-        <div>
-          <p class="text-[11px] uppercase tracking-[0.18em] text-[--color-text-3]">Overview</p>
-          <h2 class="text-2xl sm:text-[28px] font-semibold tracking-[-0.01em] text-[--color-text-1] mt-1">
-            Signal across 5 production models
-          </h2>
-          <p class="text-[13px] text-[--color-text-2] max-w-[640px] mt-2 leading-relaxed">
-            A single pane for accuracy, latency and drift across your active LLM fleet. Data refreshes in the background; last build {generatedAt}.
-          </p>
+    <!-- Top bar -->
+    <nav class="flex items-center justify-between py-6">
+      <div class="flex items-center gap-3">
+        <div class="relative size-9 rounded-xl glass flex items-center justify-center">
+          <Sparkles className="size-4 text-[--color-accent-1]" strokeWidth={2.25} />
+          <div
+            aria-hidden
+            class="absolute inset-0 rounded-xl"
+            style="box-shadow: 0 0 24px -6px color-mix(in srgb, var(--color-accent-1) 45%, transparent)"
+          />
         </div>
+        <div class="leading-tight">
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[--color-text-3]">Template system</p>
+          <h1 class="text-[15px] font-medium text-[--color-text-1]">Observability · Reusable Analytics</h1>
+        </div>
+      </div>
+      <a
+        href="/dashboard/ai-model-ops"
+        class="hidden sm:inline-flex items-center gap-1.5 text-[12px] px-3 py-1.5 rounded-full glass hover:border-[--color-border-hi] transition-colors text-[--color-text-1]"
+      >
+        Live demo
+        <ArrowUpRight className="size-3.5" strokeWidth={2.25} />
+      </a>
+    </nav>
 
-        <div class="flex items-center gap-4 text-[11px] text-[--color-text-3] tabular">
-          <div class="flex items-center gap-2">
-            <span class="size-1.5 rounded-full bg-[--color-ok] animate-pulse" />
-            <span>Stream healthy</span>
+    <!-- Hero -->
+    <section class="pt-6 sm:pt-10 pb-12">
+      <div class="max-w-[780px]">
+        <span class="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.14em] px-2 py-1 rounded-full glass text-[--color-text-2]">
+          <span class="size-1.5 rounded-full bg-[--color-accent-1]" />
+          Reusable premium analytics
+        </span>
+        <h2 class="text-[40px] sm:text-[56px] leading-[1.02] font-semibold tracking-[-0.02em] text-[--color-text-1] mt-5">
+          One engine.
+          <br />
+          <span
+            style="background: linear-gradient(90deg, var(--color-accent-1), var(--color-accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent;"
+            >Every dashboard you need.</span
+          >
+        </h2>
+        <p class="text-[15px] text-[--color-text-2] mt-5 leading-relaxed max-w-[620px]">
+          A config-driven analytics layer for AI ops, SaaS, product and executive teams. Rebrand in minutes,
+          swap metrics in one file, ship client-grade dashboards without re-engineering.
+        </p>
+        <div class="mt-7 flex flex-wrap items-center gap-3">
+          <a
+            href="/dashboard/ai-model-ops"
+            class="inline-flex items-center gap-1.5 text-[13px] px-4 py-2.5 rounded-full text-[--color-text-1]"
+            style="background: linear-gradient(180deg, color-mix(in srgb, var(--color-accent-1) 28%, transparent), color-mix(in srgb, var(--color-accent-1) 14%, transparent)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-accent-1) 35%, transparent), 0 8px 32px -12px var(--color-accent-1);"
+          >
+            Explore live modes
+            <ArrowUpRight className="size-4" strokeWidth={2.25} />
+          </a>
+          <a
+            href="#modes"
+            class="inline-flex items-center gap-1.5 text-[13px] px-4 py-2.5 rounded-full glass text-[--color-text-2] hover:text-[--color-text-1] hover:border-[--color-border-hi] transition-colors"
+          >
+            View modes
+          </a>
+        </div>
+      </div>
+
+      <!-- Strip: differentiators -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mt-12">
+        {[
+          { k: 'Modes', v: '4', h: 'AI · SaaS · Product · Exec' },
+          { k: 'Charts', v: '7', h: 'Area · Radar · Scatter · Bar · Donut · Heatmap · Timeline' },
+          { k: 'KPI cards', v: '∞', h: 'Declared in config/metrics.ts' },
+          { k: 'Setup', v: '4 files', h: 'brand · metrics · dashboard · data' },
+        ].map(({ k, v, h }) => (
+          <div class="glass rounded-2xl p-4">
+            <p class="text-[10px] uppercase tracking-[0.14em] text-[--color-text-3]">{k}</p>
+            <p class="text-2xl tabular font-semibold text-[--color-text-1] mt-1.5">{v}</p>
+            <p class="text-[11px] text-[--color-text-3] mt-1 leading-relaxed">{h}</p>
           </div>
-          <span>·</span>
-          <span>{payload.daily.length} days</span>
-          <span>·</span>
-          <span>{payload.models.length} models</span>
+        ))}
+      </div>
+    </section>
+
+    <!-- Modes -->
+    <section id="modes" class="pt-6 pb-12">
+      <div class="flex items-end justify-between gap-4 mb-6 flex-wrap">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[--color-text-3]">Modes</p>
+          <h3 class="text-2xl font-semibold tracking-[-0.01em] text-[--color-text-1] mt-1">
+            Four vertical presets. One codebase.
+          </h3>
         </div>
+        <p class="text-[13px] text-[--color-text-3] max-w-[420px] leading-relaxed">
+          Each mode ships with its own palette, metric set, chart mix and dataset. Adding a new mode is a 4-file drop-in.
+        </p>
       </div>
 
-      <KpiRow client:load />
-    </section>
-
-    <section class="mt-8">
-      <InferenceAccuracyChart client:only="react" />
-    </section>
-
-    <section class="mt-6 grid grid-cols-1 xl:grid-cols-5 gap-6">
-      <div class="xl:col-span-3">
-        <ModelComparisonChart client:only="react" />
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {allModes.map((m) => (
+          <a
+            href={`/dashboard/${m.id}`}
+            class="group glass rounded-2xl p-5 sm:p-6 hover:border-[--color-border-hi] transition-colors relative overflow-hidden"
+          >
+            <div
+              aria-hidden
+              class="absolute -top-16 -right-16 size-64 rounded-full blur-3xl opacity-30 group-hover:opacity-50 transition-opacity"
+              style={`background: radial-gradient(circle, ${m.brand.palette.accent1}, transparent 65%);`}
+            />
+            <div class="flex items-start justify-between gap-4 relative">
+              <div class="flex items-center gap-3">
+                <span
+                  class="inline-flex size-10 rounded-xl items-center justify-center"
+                  style={`background: linear-gradient(135deg, ${m.brand.palette.accent1}, ${m.brand.palette.accent2});`}
+                >
+                  <Layers className="size-4 text-black" strokeWidth={2.5} />
+                </span>
+                <div>
+                  <p class="text-[11px] uppercase tracking-[0.14em] text-[--color-text-3]">{m.brand.overline}</p>
+                  <h4 class="text-[16px] font-medium text-[--color-text-1] mt-0.5">{m.brand.productName}</h4>
+                </div>
+              </div>
+              <span
+                class={`text-[10px] uppercase tracking-[0.14em] px-2 py-0.5 rounded-full border ${
+                  m.status === 'live'
+                    ? 'bg-[--color-ok]/10 text-[--color-ok] border-[--color-ok]/25'
+                    : 'bg-white/5 text-[--color-text-3] border-white/10'
+                }`}
+              >
+                {m.status}
+              </span>
+            </div>
+            <p class="text-[13px] text-[--color-text-2] mt-4 leading-relaxed relative">{m.description}</p>
+            <div class="flex flex-wrap gap-1.5 mt-4 relative">
+              {m.metrics.slice(0, 4).map((metric) => (
+                <span class="text-[11px] tabular px-2 py-0.5 rounded-full bg-white/[0.03] border border-[--color-border] text-[--color-text-2]">
+                  {metric.label}
+                </span>
+              ))}
+            </div>
+            <div class="flex items-center justify-between mt-5 relative">
+              <span class="text-[12px] text-[--color-text-3]">
+                {m.dashboard.sections.length} sections · {m.metrics.length} metrics
+              </span>
+              <span class="inline-flex items-center gap-1 text-[12px] text-[--color-text-1] group-hover:text-[--color-accent-1] transition-colors">
+                Open
+                <ArrowUpRight className="size-3.5" strokeWidth={2.25} />
+              </span>
+            </div>
+          </a>
+        ))}
       </div>
-      <div class="xl:col-span-2">
-        <AnomalyStrip client:load />
+    </section>
+
+    <!-- Packages -->
+    <section class="pt-6 pb-12">
+      <div class="flex items-end justify-between gap-4 mb-6 flex-wrap">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[--color-text-3]">Packages</p>
+          <h3 class="text-2xl font-semibold tracking-[-0.01em] text-[--color-text-1] mt-1">
+            Sellable in three tiers
+          </h3>
+        </div>
+        <p class="text-[13px] text-[--color-text-3] max-w-[420px] leading-relaxed">
+          The architecture scales from a drop-in KPI page to a full investor-grade analytics layer.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        {packages.map((pkg) => (
+          <div
+            class={`glass rounded-2xl p-5 sm:p-6 relative ${pkg.recommended ? 'glass-hi' : ''}`}
+          >
+            {pkg.recommended && (
+              <span class="absolute -top-2.5 right-5 text-[10px] uppercase tracking-[0.14em] px-2 py-0.5 rounded-full bg-[--color-accent-1] text-black font-semibold">
+                Recommended
+              </span>
+            )}
+            <div class="flex items-center gap-2">
+              <Package className="size-4 text-[--color-accent-1]" strokeWidth={2.25} />
+              <span class="text-[11px] uppercase tracking-[0.14em] text-[--color-text-3]">Package</span>
+            </div>
+            <p class="text-[24px] font-semibold text-[--color-text-1] mt-1">{pkg.tier}</p>
+            <p class="text-[13px] text-[--color-text-2] mt-1">{pkg.price}</p>
+            <p class="text-[12px] text-[--color-text-3] mt-4 leading-relaxed">{pkg.summary}</p>
+            <ul class="mt-5 space-y-2 text-[12px] text-[--color-text-2]">
+              {pkg.bullets.map((b) => (
+                <li class="flex items-start gap-2">
+                  <span class="mt-1 size-1.5 rounded-full bg-[--color-accent-1] shrink-0" />
+                  <span>{b}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
     </section>
 
-    <section class="mt-6">
-      <ModelDriftChart client:only="react" />
-    </section>
-
-    <footer class="mt-16 pt-6 border-t border-[--color-border] flex flex-wrap items-center justify-between gap-3 text-[11px] text-[--color-text-3]">
+    <footer class="mt-20 pt-6 border-t border-[--color-border] flex flex-wrap items-center justify-between gap-3 text-[11px] text-[--color-text-3]">
       <div class="flex items-center gap-2">
         <span class="size-1.5 rounded-full bg-[--color-accent-1]" />
-        <span>Observability · v1.0</span>
+        <span>Observability · reusable analytics template</span>
       </div>
-      <div class="tabular">All metrics synthetic · 90-day sample window</div>
+      <div class="tabular">4 modes · 7 chart types · config-driven</div>
     </footer>
   </main>
 </Base>

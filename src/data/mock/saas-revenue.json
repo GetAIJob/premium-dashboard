@@ -1,0 +1,904 @@
+{
+  "generated": "2026-04-18T11:39:33.506Z",
+  "dateRange": {
+    "start": "2026-01-19",
+    "end": "2026-04-18",
+    "days": 90
+  },
+  "groups": [
+    {
+      "id": "starter",
+      "label": "Starter",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "growth",
+      "label": "Growth",
+      "color": "#34d399"
+    },
+    {
+      "id": "pro",
+      "label": "Pro",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "enterprise",
+      "label": "Enterprise",
+      "color": "#f59e0b"
+    }
+  ],
+  "series": {
+    "daily": [
+      {
+        "date": "2026-01-19",
+        "mrr": 240348,
+        "signups": 287,
+        "conversion": 17.88,
+        "churn": 3.17
+      },
+      {
+        "date": "2026-01-20",
+        "mrr": 240641,
+        "signups": 316,
+        "conversion": 17.88,
+        "churn": 3.21
+      },
+      {
+        "date": "2026-01-21",
+        "mrr": 241109,
+        "signups": 318,
+        "conversion": 18.27,
+        "churn": 3.25
+      },
+      {
+        "date": "2026-01-22",
+        "mrr": 241661,
+        "signups": 278,
+        "conversion": 18.67,
+        "churn": 3.22
+      },
+      {
+        "date": "2026-01-23",
+        "mrr": 242231,
+        "signups": 247,
+        "conversion": 18.82,
+        "churn": 3.22
+      },
+      {
+        "date": "2026-01-24",
+        "mrr": 242202,
+        "signups": 220,
+        "conversion": 19.49,
+        "churn": 3.27
+      },
+      {
+        "date": "2026-01-25",
+        "mrr": 242106,
+        "signups": 250,
+        "conversion": 19.57,
+        "churn": 3.23
+      },
+      {
+        "date": "2026-01-26",
+        "mrr": 242372,
+        "signups": 287,
+        "conversion": 19.17,
+        "churn": 3.21
+      },
+      {
+        "date": "2026-01-27",
+        "mrr": 242336,
+        "signups": 342,
+        "conversion": 18.86,
+        "churn": 3.18
+      },
+      {
+        "date": "2026-01-28",
+        "mrr": 242756,
+        "signups": 313,
+        "conversion": 18.44,
+        "churn": 3.21
+      },
+      {
+        "date": "2026-01-29",
+        "mrr": 242940,
+        "signups": 293,
+        "conversion": 18.38,
+        "churn": 3.26
+      },
+      {
+        "date": "2026-01-30",
+        "mrr": 242987,
+        "signups": 288,
+        "conversion": 19.05,
+        "churn": 3.23
+      },
+      {
+        "date": "2026-01-31",
+        "mrr": 243477,
+        "signups": 240,
+        "conversion": 19.56,
+        "churn": 3.25
+      },
+      {
+        "date": "2026-02-01",
+        "mrr": 243399,
+        "signups": 237,
+        "conversion": 19.12,
+        "churn": 3.2
+      },
+      {
+        "date": "2026-02-02",
+        "mrr": 243214,
+        "signups": 279,
+        "conversion": 19.53,
+        "churn": 3.21
+      },
+      {
+        "date": "2026-02-03",
+        "mrr": 244132,
+        "signups": 305,
+        "conversion": 19.19,
+        "churn": 3.21
+      },
+      {
+        "date": "2026-02-04",
+        "mrr": 244424,
+        "signups": 342,
+        "conversion": 19.25,
+        "churn": 3.21
+      },
+      {
+        "date": "2026-02-05",
+        "mrr": 244502,
+        "signups": 287,
+        "conversion": 19.76,
+        "churn": 3.16
+      },
+      {
+        "date": "2026-02-06",
+        "mrr": 244588,
+        "signups": 282,
+        "conversion": 19.98,
+        "churn": 3.22
+      },
+      {
+        "date": "2026-02-07",
+        "mrr": 245477,
+        "signups": 265,
+        "conversion": 19.84,
+        "churn": 3.24
+      },
+      {
+        "date": "2026-02-08",
+        "mrr": 245912,
+        "signups": 226,
+        "conversion": 19.2,
+        "churn": 3.22
+      },
+      {
+        "date": "2026-02-09",
+        "mrr": 245931,
+        "signups": 278,
+        "conversion": 19.81,
+        "churn": 3.25
+      },
+      {
+        "date": "2026-02-10",
+        "mrr": 246013,
+        "signups": 341,
+        "conversion": 18.75,
+        "churn": 3.23
+      },
+      {
+        "date": "2026-02-11",
+        "mrr": 246487,
+        "signups": 320,
+        "conversion": 18.91,
+        "churn": 3.29
+      },
+      {
+        "date": "2026-02-12",
+        "mrr": 246803,
+        "signups": 322,
+        "conversion": 19.73,
+        "churn": 3.29
+      },
+      {
+        "date": "2026-02-13",
+        "mrr": 246710,
+        "signups": 283,
+        "conversion": 20.25,
+        "churn": 3.26
+      },
+      {
+        "date": "2026-02-14",
+        "mrr": 246494,
+        "signups": 226,
+        "conversion": 19.97,
+        "churn": 3.28
+      },
+      {
+        "date": "2026-02-15",
+        "mrr": 247061,
+        "signups": 273,
+        "conversion": 19.22,
+        "churn": 3.32
+      },
+      {
+        "date": "2026-02-16",
+        "mrr": 247023,
+        "signups": 258,
+        "conversion": 19,
+        "churn": 3.26
+      },
+      {
+        "date": "2026-02-17",
+        "mrr": 247439,
+        "signups": 334,
+        "conversion": 20.23,
+        "churn": 3.22
+      },
+      {
+        "date": "2026-02-18",
+        "mrr": 247803,
+        "signups": 298,
+        "conversion": 19.34,
+        "churn": 3.22
+      },
+      {
+        "date": "2026-02-19",
+        "mrr": 247634,
+        "signups": 293,
+        "conversion": 19.26,
+        "churn": 3.19
+      },
+      {
+        "date": "2026-02-20",
+        "mrr": 248365,
+        "signups": 246,
+        "conversion": 19.16,
+        "churn": 3.13
+      },
+      {
+        "date": "2026-02-21",
+        "mrr": 248892,
+        "signups": 222,
+        "conversion": 19.55,
+        "churn": 3.09
+      },
+      {
+        "date": "2026-02-22",
+        "mrr": 249238,
+        "signups": 248,
+        "conversion": 18.91,
+        "churn": 3.12
+      },
+      {
+        "date": "2026-02-23",
+        "mrr": 249551,
+        "signups": 297,
+        "conversion": 19.43,
+        "churn": 3.17
+      },
+      {
+        "date": "2026-02-24",
+        "mrr": 250196,
+        "signups": 323,
+        "conversion": 19.32,
+        "churn": 3.15
+      },
+      {
+        "date": "2026-02-25",
+        "mrr": 250043,
+        "signups": 344,
+        "conversion": 19.01,
+        "churn": 3.1
+      },
+      {
+        "date": "2026-02-26",
+        "mrr": 250026,
+        "signups": 290,
+        "conversion": 18.91,
+        "churn": 3.11
+      },
+      {
+        "date": "2026-02-27",
+        "mrr": 250325,
+        "signups": 260,
+        "conversion": 19.71,
+        "churn": 3.16
+      },
+      {
+        "date": "2026-02-28",
+        "mrr": 250736,
+        "signups": 241,
+        "conversion": 19.03,
+        "churn": 3.21
+      },
+      {
+        "date": "2026-03-01",
+        "mrr": 251315,
+        "signups": 253,
+        "conversion": 20.26,
+        "churn": 3.23
+      },
+      {
+        "date": "2026-03-02",
+        "mrr": 251640,
+        "signups": 310,
+        "conversion": 20.21,
+        "churn": 3.22
+      },
+      {
+        "date": "2026-03-03",
+        "mrr": 252014,
+        "signups": 327,
+        "conversion": 20.03,
+        "churn": 3.27
+      },
+      {
+        "date": "2026-03-04",
+        "mrr": 252449,
+        "signups": 350,
+        "conversion": 19.75,
+        "churn": 3.31
+      },
+      {
+        "date": "2026-03-05",
+        "mrr": 252752,
+        "signups": 278,
+        "conversion": 20.27,
+        "churn": 3.32
+      },
+      {
+        "date": "2026-03-06",
+        "mrr": 253324,
+        "signups": 261,
+        "conversion": 19.88,
+        "churn": 3.35
+      },
+      {
+        "date": "2026-03-07",
+        "mrr": 253707,
+        "signups": 242,
+        "conversion": 20.05,
+        "churn": 3.38
+      },
+      {
+        "date": "2026-03-08",
+        "mrr": 253519,
+        "signups": 245,
+        "conversion": 19.35,
+        "churn": 3.44
+      },
+      {
+        "date": "2026-03-09",
+        "mrr": 254100,
+        "signups": 265,
+        "conversion": 19.65,
+        "churn": 3.4
+      },
+      {
+        "date": "2026-03-10",
+        "mrr": 254100,
+        "signups": 317,
+        "conversion": 19.03,
+        "churn": 3.34
+      },
+      {
+        "date": "2026-03-11",
+        "mrr": 255065,
+        "signups": 324,
+        "conversion": 18.54,
+        "churn": 3.33
+      },
+      {
+        "date": "2026-03-12",
+        "mrr": 255045,
+        "signups": 310,
+        "conversion": 18.81,
+        "churn": 3.36
+      },
+      {
+        "date": "2026-03-13",
+        "mrr": 255179,
+        "signups": 289,
+        "conversion": 19.35,
+        "churn": 3.34
+      },
+      {
+        "date": "2026-03-14",
+        "mrr": 255983,
+        "signups": 227,
+        "conversion": 18.9,
+        "churn": 3.33
+      },
+      {
+        "date": "2026-03-15",
+        "mrr": 256872,
+        "signups": 257,
+        "conversion": 18.43,
+        "churn": 3.29
+      },
+      {
+        "date": "2026-03-16",
+        "mrr": 257238,
+        "signups": 270,
+        "conversion": 18.89,
+        "churn": 3.29
+      },
+      {
+        "date": "2026-03-17",
+        "mrr": 257405,
+        "signups": 289,
+        "conversion": 18.29,
+        "churn": 3.32
+      },
+      {
+        "date": "2026-03-18",
+        "mrr": 257735,
+        "signups": 326,
+        "conversion": 19.59,
+        "churn": 3.28
+      },
+      {
+        "date": "2026-03-19",
+        "mrr": 257999,
+        "signups": 286,
+        "conversion": 18.72,
+        "churn": 3.22
+      },
+      {
+        "date": "2026-03-20",
+        "mrr": 257905,
+        "signups": 279,
+        "conversion": 19.4,
+        "churn": 3.16
+      },
+      {
+        "date": "2026-03-21",
+        "mrr": 258340,
+        "signups": 233,
+        "conversion": 18.53,
+        "churn": 3.13
+      },
+      {
+        "date": "2026-03-22",
+        "mrr": 259028,
+        "signups": 252,
+        "conversion": 18.29,
+        "churn": 3.15
+      },
+      {
+        "date": "2026-03-23",
+        "mrr": 259917,
+        "signups": 309,
+        "conversion": 18.48,
+        "churn": 3.2
+      },
+      {
+        "date": "2026-03-24",
+        "mrr": 260700,
+        "signups": 310,
+        "conversion": 17.95,
+        "churn": 3.16
+      },
+      {
+        "date": "2026-03-25",
+        "mrr": 260614,
+        "signups": 336,
+        "conversion": 18.7,
+        "churn": 3.22
+      },
+      {
+        "date": "2026-03-26",
+        "mrr": 260713,
+        "signups": 293,
+        "conversion": 18.21,
+        "churn": 3.18
+      },
+      {
+        "date": "2026-03-27",
+        "mrr": 261652,
+        "signups": 273,
+        "conversion": 18.91,
+        "churn": 3.2
+      },
+      {
+        "date": "2026-03-28",
+        "mrr": 261752,
+        "signups": 250,
+        "conversion": 17.8,
+        "churn": 3.23
+      },
+      {
+        "date": "2026-03-29",
+        "mrr": 262749,
+        "signups": 259,
+        "conversion": 18.06,
+        "churn": 3.21
+      },
+      {
+        "date": "2026-03-30",
+        "mrr": 263217,
+        "signups": 288,
+        "conversion": 17.67,
+        "churn": 3.2
+      },
+      {
+        "date": "2026-03-31",
+        "mrr": 264041,
+        "signups": 329,
+        "conversion": 18.26,
+        "churn": 3.2
+      },
+      {
+        "date": "2026-04-01",
+        "mrr": 264583,
+        "signups": 317,
+        "conversion": 17.5,
+        "churn": 3.16
+      },
+      {
+        "date": "2026-04-02",
+        "mrr": 264818,
+        "signups": 325,
+        "conversion": 18.51,
+        "churn": 3.21
+      },
+      {
+        "date": "2026-04-03",
+        "mrr": 265149,
+        "signups": 287,
+        "conversion": 17.96,
+        "churn": 3.16
+      },
+      {
+        "date": "2026-04-04",
+        "mrr": 266061,
+        "signups": 236,
+        "conversion": 17.6,
+        "churn": 3.13
+      },
+      {
+        "date": "2026-04-05",
+        "mrr": 265863,
+        "signups": 244,
+        "conversion": 17.7,
+        "churn": 3.18
+      },
+      {
+        "date": "2026-04-06",
+        "mrr": 266680,
+        "signups": 290,
+        "conversion": 17.96,
+        "churn": 3.13
+      },
+      {
+        "date": "2026-04-07",
+        "mrr": 267030,
+        "signups": 296,
+        "conversion": 17.82,
+        "churn": 3.11
+      },
+      {
+        "date": "2026-04-08",
+        "mrr": 267087,
+        "signups": 324,
+        "conversion": 17.91,
+        "churn": 3.07
+      },
+      {
+        "date": "2026-04-09",
+        "mrr": 267603,
+        "signups": 310,
+        "conversion": 17.74,
+        "churn": 3.02
+      },
+      {
+        "date": "2026-04-10",
+        "mrr": 267336,
+        "signups": 266,
+        "conversion": 17.65,
+        "churn": 2.97
+      },
+      {
+        "date": "2026-04-11",
+        "mrr": 267897,
+        "signups": 223,
+        "conversion": 17.01,
+        "churn": 2.94
+      },
+      {
+        "date": "2026-04-12",
+        "mrr": 268208,
+        "signups": 262,
+        "conversion": 18.37,
+        "churn": 2.99
+      },
+      {
+        "date": "2026-04-13",
+        "mrr": 268164,
+        "signups": 256,
+        "conversion": 18.14,
+        "churn": 3.05
+      },
+      {
+        "date": "2026-04-14",
+        "mrr": 269034,
+        "signups": 329,
+        "conversion": 17.67,
+        "churn": 3.1
+      },
+      {
+        "date": "2026-04-15",
+        "mrr": 268790,
+        "signups": 312,
+        "conversion": 17.71,
+        "churn": 3.04
+      },
+      {
+        "date": "2026-04-16",
+        "mrr": 269369,
+        "signups": 294,
+        "conversion": 17.17,
+        "churn": 3.1
+      },
+      {
+        "date": "2026-04-17",
+        "mrr": 269902,
+        "signups": 247,
+        "conversion": 17.75,
+        "churn": 3.12
+      },
+      {
+        "date": "2026-04-18",
+        "mrr": 269650,
+        "signups": 231,
+        "conversion": 16.83,
+        "churn": 3.1
+      }
+    ]
+  },
+  "categorical": {
+    "planMix": [
+      {
+        "id": "starter",
+        "label": "Starter",
+        "color": "#38bdf8",
+        "accounts": 2410
+      },
+      {
+        "id": "growth",
+        "label": "Growth",
+        "color": "#34d399",
+        "accounts": 1640
+      },
+      {
+        "id": "pro",
+        "label": "Pro",
+        "color": "#a78bfa",
+        "accounts": 820
+      },
+      {
+        "id": "enterprise",
+        "label": "Enterprise",
+        "color": "#f59e0b",
+        "accounts": 145
+      }
+    ]
+  },
+  "scatter": {},
+  "heatmaps": {
+    "retention": {
+      "rowLabels": [
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10"
+      ],
+      "colLabels": [
+        "M0",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ],
+      "values": [
+        [
+          100,
+          94.7,
+          91.4,
+          88.5,
+          85,
+          81.6,
+          79.6,
+          73.9,
+          71.7,
+          68,
+          65.4,
+          62.8
+        ],
+        [
+          100,
+          95.3,
+          90.6,
+          87.4,
+          83,
+          80.4,
+          76.7,
+          75,
+          70.8,
+          68,
+          66.3,
+          62.9
+        ],
+        [
+          100,
+          95.2,
+          92.1,
+          87.3,
+          82.8,
+          80.7,
+          75.6,
+          73.3,
+          69.6,
+          66.6,
+          64.9,
+          59.8
+        ],
+        [
+          100,
+          95.4,
+          90.8,
+          86,
+          83.7,
+          79.6,
+          74.5,
+          72.6,
+          67.4,
+          65.3,
+          63.2,
+          58.3
+        ],
+        [
+          100,
+          94.9,
+          90,
+          84.8,
+          82,
+          78.9,
+          73.9,
+          69.5,
+          67.5,
+          64.1,
+          61.3,
+          56.8
+        ],
+        [
+          100,
+          95.9,
+          90,
+          86.3,
+          82.2,
+          76.1,
+          74.9,
+          70.7,
+          67.6,
+          62.2,
+          59.3,
+          56.5
+        ]
+      ]
+    }
+  },
+  "anomalies": [
+    {
+      "date": "2026-01-19",
+      "groupId": "growth",
+      "group": "Conversion",
+      "type": "Conversion drop",
+      "severity": "warning",
+      "value": 45
+    },
+    {
+      "date": "2026-01-20",
+      "groupId": "pro",
+      "group": "Conversion",
+      "type": "Conversion drop",
+      "severity": "warning",
+      "value": 33.3
+    },
+    {
+      "date": "2026-01-21",
+      "groupId": "pro",
+      "group": "Signup",
+      "type": "Signup surge",
+      "severity": "warning",
+      "value": 43.5
+    },
+    {
+      "date": "2026-01-27",
+      "groupId": "starter",
+      "group": "Conversion",
+      "type": "Conversion drop",
+      "severity": "warning",
+      "value": 44.4
+    },
+    {
+      "date": "2026-01-29",
+      "groupId": "starter",
+      "group": "Churn",
+      "type": "Churn spike",
+      "severity": "warning",
+      "value": 29.8
+    },
+    {
+      "date": "2026-01-31",
+      "groupId": "enterprise",
+      "group": "Signup",
+      "type": "Signup surge",
+      "severity": "warning",
+      "value": 34.6
+    },
+    {
+      "date": "2026-02-15",
+      "groupId": "pro",
+      "group": "Churn",
+      "type": "Churn spike",
+      "severity": "critical",
+      "value": 15.4
+    },
+    {
+      "date": "2026-02-19",
+      "groupId": "growth",
+      "group": "Conversion",
+      "type": "Conversion drop",
+      "severity": "warning",
+      "value": 26.4
+    },
+    {
+      "date": "2026-03-16",
+      "groupId": "enterprise",
+      "group": "Conversion",
+      "type": "Conversion drop",
+      "severity": "warning",
+      "value": 22.2
+    },
+    {
+      "date": "2026-03-25",
+      "groupId": "enterprise",
+      "group": "Conversion",
+      "type": "Conversion drop",
+      "severity": "warning",
+      "value": 17.8
+    },
+    {
+      "date": "2026-03-31",
+      "groupId": "pro",
+      "group": "Signup",
+      "type": "Signup surge",
+      "severity": "warning",
+      "value": 32.7
+    },
+    {
+      "date": "2026-04-10",
+      "groupId": "growth",
+      "group": "Signup",
+      "type": "Signup surge",
+      "severity": "critical",
+      "value": 26.5
+    }
+  ],
+  "kpi": {}
+}

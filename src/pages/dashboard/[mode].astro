@@ -1,0 +1,88 @@
+---
+import Base from '../../layouts/Base.astro';
+import DashboardHeader from '../../components/dashboard/layout/DashboardHeader.tsx';
+import DashboardEngine from '../../components/dashboard/core/DashboardEngine.tsx';
+import EmptyState from '../../components/dashboard/states/EmptyState.tsx';
+import { MODES, MODE_ORDER } from '../../config/modes';
+import { loadPayload } from '../../data/adapters/json-adapter';
+
+export function getStaticPaths() {
+  return MODE_ORDER.map((id) => ({ params: { mode: id } }));
+}
+
+const { mode: modeId } = Astro.params;
+const mode = MODES[modeId!];
+
+if (!mode) {
+  return Astro.redirect('/');
+}
+
+const payload = loadPayload(mode.dataKey);
+
+const generatedAt = payload
+  ? new Date(payload.generated).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+  : '';
+---
+
+<Base title={`${mode.brand.productName} — Analytics`} modeId={mode.id} description={mode.description}>
+  <main class="mx-auto px-6 pb-24" style={`max-width:${mode.dashboard.maxWidth ?? 1320}px`}>
+    <DashboardHeader
+      client:load
+      modeId={mode.id}
+      showModeSwitcher={mode.dashboard.showModeSwitcher ?? true}
+    />
+
+    <section class="mt-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+        <div class="min-w-0">
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[--color-text-3]">Overview</p>
+          <h2 class="text-2xl sm:text-[28px] font-semibold tracking-[-0.01em] text-[--color-text-1] mt-1">
+            {mode.brand.headline}
+          </h2>
+          <p class="text-[13px] text-[--color-text-2] max-w-[640px] mt-2 leading-relaxed">
+            {mode.brand.tagline}
+            {generatedAt && <span class="text-[--color-text-3]"> · last build {generatedAt}</span>}
+          </p>
+        </div>
+
+        {payload && (
+          <div class="flex items-center gap-4 text-[11px] text-[--color-text-3] tabular">
+            <div class="flex items-center gap-2">
+              <span class="size-1.5 rounded-full bg-[--color-ok] animate-pulse" />
+              <span>Stream {mode.brand.statusLabel}</span>
+            </div>
+            <span>·</span>
+            <span>{payload.dateRange.days} days</span>
+            {payload.groups && payload.groups.length > 0 && (
+              <>
+                <span>·</span>
+                <span>{payload.groups.length} groups</span>
+              </>
+            )}
+          </div>
+        )}
+      </div>
+
+      {payload ? (
+        <DashboardEngine client:only="react" modeId={mode.id} />
+      ) : (
+        <div class="glass rounded-2xl">
+          <EmptyState
+            title={`Dataset missing for "${mode.id}"`}
+            hint="This mode's data has not been generated yet. Run `node scripts/gen-mock.mjs` to create it."
+          />
+        </div>
+      )}
+    </section>
+
+    <footer class="mt-16 pt-6 border-t border-[--color-border] flex flex-wrap items-center justify-between gap-3 text-[11px] text-[--color-text-3]">
+      <div class="flex items-center gap-2">
+        <span class="size-1.5 rounded-full bg-[--color-accent-1]" />
+        <span>Observability · v2.0 · mode: {mode.id}</span>
+      </div>
+      <div class="tabular">
+        {mode.status === 'preview' ? 'Preview mode · reference implementation' : 'All metrics synthetic · 90-day sample window'}
+      </div>
+    </footer>
+  </main>
+</Base>

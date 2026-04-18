@@ -1,0 +1,681 @@
+{
+  "generated": "2026-04-18T11:39:33.508Z",
+  "dateRange": {
+    "start": "2026-01-19",
+    "end": "2026-04-18",
+    "days": 90
+  },
+  "groups": [],
+  "series": {
+    "daily": [
+      {
+        "date": "2026-01-19",
+        "dau": 18337,
+        "adoption": 43.43,
+        "sessionDepth": 6.1,
+        "dropOff": 41.41
+      },
+      {
+        "date": "2026-01-20",
+        "dau": 19041,
+        "adoption": 43.93,
+        "sessionDepth": 6.22,
+        "dropOff": 43.24
+      },
+      {
+        "date": "2026-01-21",
+        "dau": 19307,
+        "adoption": 43.56,
+        "sessionDepth": 6.24,
+        "dropOff": 43.53
+      },
+      {
+        "date": "2026-01-22",
+        "dau": 18953,
+        "adoption": 44.87,
+        "sessionDepth": 6.2,
+        "dropOff": 42.49
+      },
+      {
+        "date": "2026-01-23",
+        "dau": 18380,
+        "adoption": 43.91,
+        "sessionDepth": 6.51,
+        "dropOff": 42.96
+      },
+      {
+        "date": "2026-01-24",
+        "dau": 18091,
+        "adoption": 45.2,
+        "sessionDepth": 6.26,
+        "dropOff": 42.05
+      },
+      {
+        "date": "2026-01-25",
+        "dau": 18337,
+        "adoption": 44.61,
+        "sessionDepth": 6.24,
+        "dropOff": 43.74
+      },
+      {
+        "date": "2026-01-26",
+        "dau": 18893,
+        "adoption": 45.13,
+        "sessionDepth": 6.29,
+        "dropOff": 44.17
+      },
+      {
+        "date": "2026-01-27",
+        "dau": 19509,
+        "adoption": 45.4,
+        "sessionDepth": 6.38,
+        "dropOff": 42.6
+      },
+      {
+        "date": "2026-01-28",
+        "dau": 19784,
+        "adoption": 46.63,
+        "sessionDepth": 6.48,
+        "dropOff": 44.34
+      },
+      {
+        "date": "2026-01-29",
+        "dau": 19458,
+        "adoption": 46.76,
+        "sessionDepth": 6.63,
+        "dropOff": 43.66
+      },
+      {
+        "date": "2026-01-30",
+        "dau": 18794,
+        "adoption": 45.74,
+        "sessionDepth": 6.49,
+        "dropOff": 44.36
+      },
+      {
+        "date": "2026-01-31",
+        "dau": 18452,
+        "adoption": 45.33,
+        "sessionDepth": 6.38,
+        "dropOff": 43.48
+      },
+      {
+        "date": "2026-02-01",
+        "dau": 18732,
+        "adoption": 45.59,
+        "sessionDepth": 6.58,
+        "dropOff": 43.02
+      },
+      {
+        "date": "2026-02-02",
+        "dau": 19317,
+        "adoption": 45.42,
+        "sessionDepth": 6.43,
+        "dropOff": 44.12
+      },
+      {
+        "date": "2026-02-03",
+        "dau": 19865,
+        "adoption": 47.1,
+        "sessionDepth": 6.61,
+        "dropOff": 45.14
+      },
+      {
+        "date": "2026-02-04",
+        "dau": 20154,
+        "adoption": 45.63,
+        "sessionDepth": 6.41,
+        "dropOff": 43.83
+      },
+      {
+        "date": "2026-02-05",
+        "dau": 19651,
+        "adoption": 46.03,
+        "sessionDepth": 6.48,
+        "dropOff": 43.46
+      },
+      {
+        "date": "2026-02-06",
+        "dau": 18960,
+        "adoption": 46.33,
+        "sessionDepth": 6.63,
+        "dropOff": 43.72
+      },
+      {
+        "date": "2026-02-07",
+        "dau": 18585,
+        "adoption": 46.05,
+        "sessionDepth": 6.39,
+        "dropOff": 45.29
+      },
+      {
+        "date": "2026-02-08",
+        "dau": 18839,
+        "adoption": 46.76,
+        "sessionDepth": 6.49,
+        "dropOff": 43.98
+      },
+      {
+        "date": "2026-02-09",
+        "dau": 19488,
+        "adoption": 47,
+        "sessionDepth": 6.71,
+        "dropOff": 45.6
+      },
+      {
+        "date": "2026-02-10",
+        "dau": 20163,
+        "adoption": 48.45,
+        "sessionDepth": 6.79,
+        "dropOff": 44.19
+      },
+      {
+        "date": "2026-02-11",
+        "dau": 20242,
+        "adoption": 46.8,
+        "sessionDepth": 6.74,
+        "dropOff": 44.86
+      },
+      {
+        "date": "2026-02-12",
+        "dau": 19948,
+        "adoption": 48.32,
+        "sessionDepth": 6.71,
+        "dropOff": 45.19
+      },
+      {
+        "date": "2026-02-13",
+        "dau": 19286,
+        "adoption": 47.23,
+        "sessionDepth": 6.66,
+        "dropOff": 44.52
+      },
+      {
+        "date": "2026-02-14",
+        "dau": 18879,
+        "adoption": 47.74,
+        "sessionDepth": 6.69,
+        "dropOff": 45.32
+      },
+      {
+        "date": "2026-02-15",
+        "dau": 19072,
+        "adoption": 47.08,
+        "sessionDepth": 6.5,
+        "dropOff": 44.08
+      },
+      {
+        "date": "2026-02-16",
+        "dau": 19625,
+        "adoption": 48.77,
+        "sessionDepth": 6.67,
+        "dropOff": 45.48
+      },
+      {
+        "date": "2026-02-17",
+        "dau": 20343,
+        "adoption": 48.78,
+        "sessionDepth": 6.6,
+        "dropOff": 44.53
+      },
+      {
+        "date": "2026-02-18",
+        "dau": 20610,
+        "adoption": 47.27,
+        "sessionDepth": 6.35,
+        "dropOff": 43.86
+      },
+      {
+        "date": "2026-02-19",
+        "dau": 20307,
+        "adoption": 47.48,
+        "sessionDepth": 6.7,
+        "dropOff": 43.87
+      },
+      {
+        "date": "2026-02-20",
+        "dau": 19660,
+        "adoption": 49.13,
+        "sessionDepth": 6.35,
+        "dropOff": 44.11
+      },
+      {
+        "date": "2026-02-21",
+        "dau": 19272,
+        "adoption": 48.09,
+        "sessionDepth": 6.52,
+        "dropOff": 43.73
+      },
+      {
+        "date": "2026-02-22",
+        "dau": 19513,
+        "adoption": 47.35,
+        "sessionDepth": 6.61,
+        "dropOff": 43.69
+      },
+      {
+        "date": "2026-02-23",
+        "dau": 20183,
+        "adoption": 47.96,
+        "sessionDepth": 6.61,
+        "dropOff": 45.65
+      },
+      {
+        "date": "2026-02-24",
+        "dau": 20804,
+        "adoption": 48.74,
+        "sessionDepth": 6.48,
+        "dropOff": 45.3
+      },
+      {
+        "date": "2026-02-25",
+        "dau": 20911,
+        "adoption": 47.59,
+        "sessionDepth": 6.27,
+        "dropOff": 44.14
+      },
+      {
+        "date": "2026-02-26",
+        "dau": 20484,
+        "adoption": 46.9,
+        "sessionDepth": 6.44,
+        "dropOff": 43.55
+      },
+      {
+        "date": "2026-02-27",
+        "dau": 19913,
+        "adoption": 48.41,
+        "sessionDepth": 6.51,
+        "dropOff": 45.38
+      },
+      {
+        "date": "2026-02-28",
+        "dau": 19614,
+        "adoption": 47.39,
+        "sessionDepth": 6.35,
+        "dropOff": 44.43
+      },
+      {
+        "date": "2026-03-01",
+        "dau": 19862,
+        "adoption": 47.53,
+        "sessionDepth": 6.11,
+        "dropOff": 44.23
+      },
+      {
+        "date": "2026-03-02",
+        "dau": 20598,
+        "adoption": 48.73,
+        "sessionDepth": 6.08,
+        "dropOff": 43.16
+      },
+      {
+        "date": "2026-03-03",
+        "dau": 21285,
+        "adoption": 48.36,
+        "sessionDepth": 6.32,
+        "dropOff": 43.76
+      },
+      {
+        "date": "2026-03-04",
+        "dau": 21421,
+        "adoption": 46.67,
+        "sessionDepth": 6.3,
+        "dropOff": 44.49
+      },
+      {
+        "date": "2026-03-05",
+        "dau": 21103,
+        "adoption": 46.48,
+        "sessionDepth": 6.24,
+        "dropOff": 42.66
+      },
+      {
+        "date": "2026-03-06",
+        "dau": 20554,
+        "adoption": 47.3,
+        "sessionDepth": 6.06,
+        "dropOff": 43.75
+      },
+      {
+        "date": "2026-03-07",
+        "dau": 20202,
+        "adoption": 48.31,
+        "sessionDepth": 6.08,
+        "dropOff": 43.55
+      },
+      {
+        "date": "2026-03-08",
+        "dau": 20411,
+        "adoption": 48.07,
+        "sessionDepth": 6.09,
+        "dropOff": 43.09
+      },
+      {
+        "date": "2026-03-09",
+        "dau": 21090,
+        "adoption": 45.82,
+        "sessionDepth": 6.22,
+        "dropOff": 43.6
+      },
+      {
+        "date": "2026-03-10",
+        "dau": 21776,
+        "adoption": 46.87,
+        "sessionDepth": 6.11,
+        "dropOff": 43
+      },
+      {
+        "date": "2026-03-11",
+        "dau": 22025,
+        "adoption": 45.51,
+        "sessionDepth": 5.88,
+        "dropOff": 43.66
+      },
+      {
+        "date": "2026-03-12",
+        "dau": 21544,
+        "adoption": 45.52,
+        "sessionDepth": 5.89,
+        "dropOff": 42.53
+      },
+      {
+        "date": "2026-03-13",
+        "dau": 20935,
+        "adoption": 46.35,
+        "sessionDepth": 5.86,
+        "dropOff": 42.07
+      },
+      {
+        "date": "2026-03-14",
+        "dau": 20658,
+        "adoption": 45.21,
+        "sessionDepth": 5.89,
+        "dropOff": 43.58
+      },
+      {
+        "date": "2026-03-15",
+        "dau": 20820,
+        "adoption": 45.62,
+        "sessionDepth": 5.74,
+        "dropOff": 42.15
+      },
+      {
+        "date": "2026-03-16",
+        "dau": 21519,
+        "adoption": 45.96,
+        "sessionDepth": 6.02,
+        "dropOff": 42.37
+      },
+      {
+        "date": "2026-03-17",
+        "dau": 22296,
+        "adoption": 46.37,
+        "sessionDepth": 5.98,
+        "dropOff": 42.07
+      },
+      {
+        "date": "2026-03-18",
+        "dau": 22593,
+        "adoption": 45.32,
+        "sessionDepth": 6.02,
+        "dropOff": 41.67
+      },
+      {
+        "date": "2026-03-19",
+        "dau": 22096,
+        "adoption": 44.91,
+        "sessionDepth": 6.03,
+        "dropOff": 40.71
+      },
+      {
+        "date": "2026-03-20",
+        "dau": 21394,
+        "adoption": 45.82,
+        "sessionDepth": 6.03,
+        "dropOff": 40.74
+      },
+      {
+        "date": "2026-03-21",
+        "dau": 20969,
+        "adoption": 43.84,
+        "sessionDepth": 5.82,
+        "dropOff": 40.32
+      },
+      {
+        "date": "2026-03-22",
+        "dau": 21231,
+        "adoption": 44.81,
+        "sessionDepth": 5.79,
+        "dropOff": 41.1
+      },
+      {
+        "date": "2026-03-23",
+        "dau": 21968,
+        "adoption": 45.15,
+        "sessionDepth": 5.9,
+        "dropOff": 41.2
+      },
+      {
+        "date": "2026-03-24",
+        "dau": 22631,
+        "adoption": 45.18,
+        "sessionDepth": 5.79,
+        "dropOff": 39.69
+      },
+      {
+        "date": "2026-03-25",
+        "dau": 22764,
+        "adoption": 44.87,
+        "sessionDepth": 5.94,
+        "dropOff": 40.37
+      },
+      {
+        "date": "2026-03-26",
+        "dau": 22496,
+        "adoption": 43.58,
+        "sessionDepth": 5.86,
+        "dropOff": 40.27
+      },
+      {
+        "date": "2026-03-27",
+        "dau": 21948,
+        "adoption": 43.76,
+        "sessionDepth": 5.82,
+        "dropOff": 41.41
+      },
+      {
+        "date": "2026-03-28",
+        "dau": 21499,
+        "adoption": 44.31,
+        "sessionDepth": 5.97,
+        "dropOff": 40.11
+      },
+      {
+        "date": "2026-03-29",
+        "dau": 21715,
+        "adoption": 42.72,
+        "sessionDepth": 5.79,
+        "dropOff": 39.55
+      },
+      {
+        "date": "2026-03-30",
+        "dau": 22319,
+        "adoption": 43.58,
+        "sessionDepth": 5.76,
+        "dropOff": 39.88
+      },
+      {
+        "date": "2026-03-31",
+        "dau": 22986,
+        "adoption": 42.33,
+        "sessionDepth": 5.73,
+        "dropOff": 39.55
+      },
+      {
+        "date": "2026-04-01",
+        "dau": 23116,
+        "adoption": 41.79,
+        "sessionDepth": 5.93,
+        "dropOff": 40.67
+      },
+      {
+        "date": "2026-04-02",
+        "dau": 22662,
+        "adoption": 43.87,
+        "sessionDepth": 5.88,
+        "dropOff": 39.12
+      },
+      {
+        "date": "2026-04-03",
+        "dau": 22025,
+        "adoption": 42.95,
+        "sessionDepth": 5.89,
+        "dropOff": 40.3
+      },
+      {
+        "date": "2026-04-04",
+        "dau": 21680,
+        "adoption": 42.39,
+        "sessionDepth": 5.77,
+        "dropOff": 40.43
+      },
+      {
+        "date": "2026-04-05",
+        "dau": 21894,
+        "adoption": 41.43,
+        "sessionDepth": 6.04,
+        "dropOff": 38.34
+      },
+      {
+        "date": "2026-04-06",
+        "dau": 22464,
+        "adoption": 42.98,
+        "sessionDepth": 5.93,
+        "dropOff": 39.15
+      },
+      {
+        "date": "2026-04-07",
+        "dau": 23131,
+        "adoption": 41.33,
+        "sessionDepth": 5.97,
+        "dropOff": 38.04
+      },
+      {
+        "date": "2026-04-08",
+        "dau": 23415,
+        "adoption": 42.67,
+        "sessionDepth": 6.12,
+        "dropOff": 39.14
+      },
+      {
+        "date": "2026-04-09",
+        "dau": 23134,
+        "adoption": 41.63,
+        "sessionDepth": 6.09,
+        "dropOff": 40.13
+      },
+      {
+        "date": "2026-04-10",
+        "dau": 22456,
+        "adoption": 40.23,
+        "sessionDepth": 5.98,
+        "dropOff": 39.9
+      },
+      {
+        "date": "2026-04-11",
+        "dau": 22124,
+        "adoption": 42,
+        "sessionDepth": 5.97,
+        "dropOff": 38.34
+      },
+      {
+        "date": "2026-04-12",
+        "dau": 22327,
+        "adoption": 40.51,
+        "sessionDepth": 6.25,
+        "dropOff": 40.03
+      },
+      {
+        "date": "2026-04-13",
+        "dau": 22870,
+        "adoption": 40.7,
+        "sessionDepth": 6.08,
+        "dropOff": 38.02
+      },
+      {
+        "date": "2026-04-14",
+        "dau": 23647,
+        "adoption": 41.03,
+        "sessionDepth": 6.25,
+        "dropOff": 39.92
+      },
+      {
+        "date": "2026-04-15",
+        "dau": 23888,
+        "adoption": 41.22,
+        "sessionDepth": 6.26,
+        "dropOff": 38.06
+      },
+      {
+        "date": "2026-04-16",
+        "dau": 23386,
+        "adoption": 39.53,
+        "sessionDepth": 6.12,
+        "dropOff": 38.81
+      },
+      {
+        "date": "2026-04-17",
+        "dau": 22609,
+        "adoption": 41.37,
+        "sessionDepth": 6.04,
+        "dropOff": 38.3
+      },
+      {
+        "date": "2026-04-18",
+        "dau": 22352,
+        "adoption": 40.57,
+        "sessionDepth": 6.4,
+        "dropOff": 38.22
+      }
+    ]
+  },
+  "categorical": {
+    "funnel": [
+      {
+        "id": "visit",
+        "label": "Visit",
+        "color": "#a78bfa",
+        "users": 120000
+      },
+      {
+        "id": "signup",
+        "label": "Signup",
+        "color": "#22d3ee",
+        "users": 38200
+      },
+      {
+        "id": "activate",
+        "label": "Activate",
+        "color": "#34d399",
+        "users": 22400
+      },
+      {
+        "id": "retain",
+        "label": "Retain",
+        "color": "#f472b6",
+        "users": 16800
+      },
+      {
+        "id": "paid",
+        "label": "Paid",
+        "color": "#f59e0b",
+        "users": 9340
+      }
+    ]
+  },
+  "scatter": {},
+  "heatmaps": {},
+  "anomalies": [],
+  "kpi": {}
+}

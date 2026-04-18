@@ -1,0 +1,5480 @@
+{
+  "generated": "2026-04-18T11:39:33.476Z",
+  "dateRange": {
+    "start": "2026-01-19",
+    "end": "2026-04-18",
+    "days": 90
+  },
+  "groups": [
+    {
+      "id": "gpt-4o",
+      "label": "GPT-4o",
+      "color": "#7c5cff"
+    },
+    {
+      "id": "claude-4-7",
+      "label": "Claude 4.7",
+      "color": "#22d3ee"
+    },
+    {
+      "id": "llama-3-70b",
+      "label": "Llama 3 70B",
+      "color": "#34d399"
+    },
+    {
+      "id": "mistral-lg",
+      "label": "Mistral Large",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "gemini-2-5",
+      "label": "Gemini 2.5",
+      "color": "#f87171"
+    }
+  ],
+  "series": {
+    "daily": [
+      {
+        "date": "2026-01-19",
+        "volume": 133261,
+        "accuracy": 93.75,
+        "latency": 316,
+        "tokens": 48798958,
+        "errorRate": 0.456,
+        "driftScore": 0.103
+      },
+      {
+        "date": "2026-01-20",
+        "volume": 136520,
+        "accuracy": 93.31,
+        "latency": 301,
+        "tokens": 49937527,
+        "errorRate": 0.439,
+        "driftScore": 0.066
+      },
+      {
+        "date": "2026-01-21",
+        "volume": 123417,
+        "accuracy": 93.99,
+        "latency": 294,
+        "tokens": 41831887,
+        "errorRate": 0.461,
+        "driftScore": 0.099
+      },
+      {
+        "date": "2026-01-22",
+        "volume": 122537,
+        "accuracy": 93.66,
+        "latency": 310,
+        "tokens": 40209376,
+        "errorRate": 0.448,
+        "driftScore": 0.079
+      },
+      {
+        "date": "2026-01-23",
+        "volume": 125310,
+        "accuracy": 93.47,
+        "latency": 307,
+        "tokens": 45532910,
+        "errorRate": 0.449,
+        "driftScore": 0.101
+      },
+      {
+        "date": "2026-01-24",
+        "volume": 117802,
+        "accuracy": 93.52,
+        "latency": 297,
+        "tokens": 40871689,
+        "errorRate": 0.481,
+        "driftScore": 0.113
+      },
+      {
+        "date": "2026-01-25",
+        "volume": 118664,
+        "accuracy": 94.04,
+        "latency": 297,
+        "tokens": 43012770,
+        "errorRate": 0.521,
+        "driftScore": 0.097
+      },
+      {
+        "date": "2026-01-26",
+        "volume": 137853,
+        "accuracy": 93.77,
+        "latency": 289,
+        "tokens": 48292374,
+        "errorRate": 0.57,
+        "driftScore": 0.114
+      },
+      {
+        "date": "2026-01-27",
+        "volume": 121106,
+        "accuracy": 94.13,
+        "latency": 294,
+        "tokens": 39257999,
+        "errorRate": 0.523,
+        "driftScore": 0.109
+      },
+      {
+        "date": "2026-01-28",
+        "volume": 125141,
+        "accuracy": 93.94,
+        "latency": 291,
+        "tokens": 46973644,
+        "errorRate": 0.57,
+        "driftScore": 0.116
+      },
+      {
+        "date": "2026-01-29",
+        "volume": 142776,
+        "accuracy": 94.32,
+        "latency": 294,
+        "tokens": 53566889,
+        "errorRate": 0.518,
+        "driftScore": 0.158
+      },
+      {
+        "date": "2026-01-30",
+        "volume": 120901,
+        "accuracy": 94,
+        "latency": 299,
+        "tokens": 41310454,
+        "errorRate": 0.526,
+        "driftScore": 0.162
+      },
+      {
+        "date": "2026-01-31",
+        "volume": 122083,
+        "accuracy": 93.97,
+        "latency": 296,
+        "tokens": 43133199,
+        "errorRate": 0.595,
+        "driftScore": 0.12
+      },
+      {
+        "date": "2026-02-01",
+        "volume": 121866,
+        "accuracy": 94.1,
+        "latency": 295,
+        "tokens": 45857066,
+        "errorRate": 0.535,
+        "driftScore": 0.114
+      },
+      {
+        "date": "2026-02-02",
+        "volume": 131342,
+        "accuracy": 94.16,
+        "latency": 294,
+        "tokens": 42891946,
+        "errorRate": 0.533,
+        "driftScore": 0.122
+      },
+      {
+        "date": "2026-02-03",
+        "volume": 131698,
+        "accuracy": 94.16,
+        "latency": 295,
+        "tokens": 44482896,
+        "errorRate": 0.616,
+        "driftScore": 0.134
+      },
+      {
+        "date": "2026-02-04",
+        "volume": 138635,
+        "accuracy": 93.89,
+        "latency": 291,
+        "tokens": 49977418,
+        "errorRate": 0.602,
+        "driftScore": 0.157
+      },
+      {
+        "date": "2026-02-05",
+        "volume": 127905,
+        "accuracy": 94.49,
+        "latency": 281,
+        "tokens": 42392810,
+        "errorRate": 0.577,
+        "driftScore": 0.136
+      },
+      {
+        "date": "2026-02-06",
+        "volume": 129467,
+        "accuracy": 94.06,
+        "latency": 288,
+        "tokens": 43995171,
+        "errorRate": 0.547,
+        "driftScore": 0.142
+      },
+      {
+        "date": "2026-02-07",
+        "volume": 135982,
+        "accuracy": 94.24,
+        "latency": 267,
+        "tokens": 50343838,
+        "errorRate": 0.6,
+        "driftScore": 0.147
+      },
+      {
+        "date": "2026-02-08",
+        "volume": 117327,
+        "accuracy": 94.64,
+        "latency": 284,
+        "tokens": 43575242,
+        "errorRate": 0.522,
+        "driftScore": 0.144
+      },
+      {
+        "date": "2026-02-09",
+        "volume": 118846,
+        "accuracy": 94.1,
+        "latency": 281,
+        "tokens": 43616360,
+        "errorRate": 0.597,
+        "driftScore": 0.129
+      },
+      {
+        "date": "2026-02-10",
+        "volume": 124456,
+        "accuracy": 94.78,
+        "latency": 266,
+        "tokens": 40452841,
+        "errorRate": 0.517,
+        "driftScore": 0.18
+      },
+      {
+        "date": "2026-02-11",
+        "volume": 133050,
+        "accuracy": 94.43,
+        "latency": 279,
+        "tokens": 49269599,
+        "errorRate": 0.597,
+        "driftScore": 0.147
+      },
+      {
+        "date": "2026-02-12",
+        "volume": 122687,
+        "accuracy": 94.08,
+        "latency": 269,
+        "tokens": 45419529,
+        "errorRate": 0.504,
+        "driftScore": 0.164
+      },
+      {
+        "date": "2026-02-13",
+        "volume": 113866,
+        "accuracy": 94.27,
+        "latency": 264,
+        "tokens": 40774864,
+        "errorRate": 0.551,
+        "driftScore": 0.154
+      },
+      {
+        "date": "2026-02-14",
+        "volume": 118981,
+        "accuracy": 94.49,
+        "latency": 264,
+        "tokens": 40928240,
+        "errorRate": 0.486,
+        "driftScore": 0.155
+      },
+      {
+        "date": "2026-02-15",
+        "volume": 118727,
+        "accuracy": 94.17,
+        "latency": 264,
+        "tokens": 43522698,
+        "errorRate": 0.533,
+        "driftScore": 0.158
+      },
+      {
+        "date": "2026-02-16",
+        "volume": 118176,
+        "accuracy": 94.03,
+        "latency": 268,
+        "tokens": 44735847,
+        "errorRate": 0.553,
+        "driftScore": 0.113
+      },
+      {
+        "date": "2026-02-17",
+        "volume": 135643,
+        "accuracy": 94.14,
+        "latency": 266,
+        "tokens": 44081952,
+        "errorRate": 0.556,
+        "driftScore": 0.126
+      },
+      {
+        "date": "2026-02-18",
+        "volume": 122978,
+        "accuracy": 94.44,
+        "latency": 267,
+        "tokens": 45023201,
+        "errorRate": 0.517,
+        "driftScore": 0.148
+      },
+      {
+        "date": "2026-02-19",
+        "volume": 114981,
+        "accuracy": 94.23,
+        "latency": 278,
+        "tokens": 38590823,
+        "errorRate": 0.517,
+        "driftScore": 0.126
+      },
+      {
+        "date": "2026-02-20",
+        "volume": 115252,
+        "accuracy": 94.54,
+        "latency": 269,
+        "tokens": 41357534,
+        "errorRate": 0.502,
+        "driftScore": 0.136
+      },
+      {
+        "date": "2026-02-21",
+        "volume": 123812,
+        "accuracy": 94.26,
+        "latency": 271,
+        "tokens": 40142506,
+        "errorRate": 0.478,
+        "driftScore": 0.124
+      },
+      {
+        "date": "2026-02-22",
+        "volume": 127272,
+        "accuracy": 93.93,
+        "latency": 284,
+        "tokens": 43449214,
+        "errorRate": 0.487,
+        "driftScore": 0.097
+      },
+      {
+        "date": "2026-02-23",
+        "volume": 117365,
+        "accuracy": 94.52,
+        "latency": 262,
+        "tokens": 41932570,
+        "errorRate": 0.472,
+        "driftScore": 0.116
+      },
+      {
+        "date": "2026-02-24",
+        "volume": 118150,
+        "accuracy": 94.09,
+        "latency": 278,
+        "tokens": 43144533,
+        "errorRate": 0.476,
+        "driftScore": 0.12
+      },
+      {
+        "date": "2026-02-25",
+        "volume": 120425,
+        "accuracy": 93.97,
+        "latency": 283,
+        "tokens": 42651450,
+        "errorRate": 0.455,
+        "driftScore": 0.079
+      },
+      {
+        "date": "2026-02-26",
+        "volume": 129948,
+        "accuracy": 94.31,
+        "latency": 286,
+        "tokens": 44322863,
+        "errorRate": 0.383,
+        "driftScore": 0.076
+      },
+      {
+        "date": "2026-02-27",
+        "volume": 106093,
+        "accuracy": 94.28,
+        "latency": 269,
+        "tokens": 40205700,
+        "errorRate": 0.354,
+        "driftScore": 0.07
+      },
+      {
+        "date": "2026-02-28",
+        "volume": 107703,
+        "accuracy": 93.62,
+        "latency": 278,
+        "tokens": 35285281,
+        "errorRate": 0.433,
+        "driftScore": 0.094
+      },
+      {
+        "date": "2026-03-01",
+        "volume": 122250,
+        "accuracy": 94.13,
+        "latency": 278,
+        "tokens": 40179343,
+        "errorRate": 0.383,
+        "driftScore": 0.08
+      },
+      {
+        "date": "2026-03-02",
+        "volume": 114830,
+        "accuracy": 93.71,
+        "latency": 290,
+        "tokens": 43447088,
+        "errorRate": 0.425,
+        "driftScore": 0.112
+      },
+      {
+        "date": "2026-03-03",
+        "volume": 131583,
+        "accuracy": 93.56,
+        "latency": 285,
+        "tokens": 43729654,
+        "errorRate": 0.353,
+        "driftScore": 0.056
+      },
+      {
+        "date": "2026-03-04",
+        "volume": 113579,
+        "accuracy": 94.08,
+        "latency": 302,
+        "tokens": 37444204,
+        "errorRate": 0.315,
+        "driftScore": 0.103
+      },
+      {
+        "date": "2026-03-05",
+        "volume": 109018,
+        "accuracy": 93.9,
+        "latency": 291,
+        "tokens": 35317149,
+        "errorRate": 0.364,
+        "driftScore": 0.052
+      },
+      {
+        "date": "2026-03-06",
+        "volume": 113338,
+        "accuracy": 93.64,
+        "latency": 294,
+        "tokens": 38719940,
+        "errorRate": 0.357,
+        "driftScore": 0.07
+      },
+      {
+        "date": "2026-03-07",
+        "volume": 104872,
+        "accuracy": 93.87,
+        "latency": 298,
+        "tokens": 36024935,
+        "errorRate": 0.309,
+        "driftScore": 0.067
+      },
+      {
+        "date": "2026-03-08",
+        "volume": 120600,
+        "accuracy": 93.3,
+        "latency": 296,
+        "tokens": 45302639,
+        "errorRate": 0.38,
+        "driftScore": 0.083
+      },
+      {
+        "date": "2026-03-09",
+        "volume": 123691,
+        "accuracy": 93.15,
+        "latency": 301,
+        "tokens": 41556295,
+        "errorRate": 0.345,
+        "driftScore": 0.084
+      },
+      {
+        "date": "2026-03-10",
+        "volume": 115417,
+        "accuracy": 93.31,
+        "latency": 299,
+        "tokens": 41578440,
+        "errorRate": 0.373,
+        "driftScore": 0.071
+      },
+      {
+        "date": "2026-03-11",
+        "volume": 112416,
+        "accuracy": 93.08,
+        "latency": 298,
+        "tokens": 40663973,
+        "errorRate": 0.349,
+        "driftScore": 0.029
+      },
+      {
+        "date": "2026-03-12",
+        "volume": 119661,
+        "accuracy": 93.17,
+        "latency": 296,
+        "tokens": 39598342,
+        "errorRate": 0.295,
+        "driftScore": 0.031
+      },
+      {
+        "date": "2026-03-13",
+        "volume": 116190,
+        "accuracy": 92.81,
+        "latency": 295,
+        "tokens": 43884377,
+        "errorRate": 0.37,
+        "driftScore": 0.029
+      },
+      {
+        "date": "2026-03-14",
+        "volume": 108765,
+        "accuracy": 93.21,
+        "latency": 300,
+        "tokens": 37445121,
+        "errorRate": 0.314,
+        "driftScore": 0.031
+      },
+      {
+        "date": "2026-03-15",
+        "volume": 126425,
+        "accuracy": 93.12,
+        "latency": 311,
+        "tokens": 42198734,
+        "errorRate": 0.292,
+        "driftScore": 0.024
+      },
+      {
+        "date": "2026-03-16",
+        "volume": 129699,
+        "accuracy": 92.81,
+        "latency": 302,
+        "tokens": 43834492,
+        "errorRate": 0.289,
+        "driftScore": 0.038
+      },
+      {
+        "date": "2026-03-17",
+        "volume": 133136,
+        "accuracy": 92.62,
+        "latency": 306,
+        "tokens": 44547963,
+        "errorRate": 0.315,
+        "driftScore": 0.003
+      },
+      {
+        "date": "2026-03-18",
+        "volume": 124634,
+        "accuracy": 93.17,
+        "latency": 293,
+        "tokens": 44537389,
+        "errorRate": 0.336,
+        "driftScore": 0.059
+      },
+      {
+        "date": "2026-03-19",
+        "volume": 122109,
+        "accuracy": 92.95,
+        "latency": 312,
+        "tokens": 44295291,
+        "errorRate": 0.354,
+        "driftScore": 0.037
+      },
+      {
+        "date": "2026-03-20",
+        "volume": 129183,
+        "accuracy": 92.92,
+        "latency": 302,
+        "tokens": 48520410,
+        "errorRate": 0.338,
+        "driftScore": 0.025
+      },
+      {
+        "date": "2026-03-21",
+        "volume": 117877,
+        "accuracy": 92.39,
+        "latency": 299,
+        "tokens": 43907121,
+        "errorRate": 0.407,
+        "driftScore": 0.045
+      },
+      {
+        "date": "2026-03-22",
+        "volume": 125659,
+        "accuracy": 92.61,
+        "latency": 311,
+        "tokens": 47525927,
+        "errorRate": 0.355,
+        "driftScore": 0.029
+      },
+      {
+        "date": "2026-03-23",
+        "volume": 131655,
+        "accuracy": 93.09,
+        "latency": 296,
+        "tokens": 43159001,
+        "errorRate": 0.364,
+        "driftScore": 0.022
+      },
+      {
+        "date": "2026-03-24",
+        "volume": 121201,
+        "accuracy": 92.41,
+        "latency": 305,
+        "tokens": 41402455,
+        "errorRate": 0.428,
+        "driftScore": 0.016
+      },
+      {
+        "date": "2026-03-25",
+        "volume": 123931,
+        "accuracy": 92.31,
+        "latency": 296,
+        "tokens": 46896472,
+        "errorRate": 0.397,
+        "driftScore": 0.028
+      },
+      {
+        "date": "2026-03-26",
+        "volume": 125368,
+        "accuracy": 92.35,
+        "latency": 289,
+        "tokens": 42539445,
+        "errorRate": 0.427,
+        "driftScore": 0.006
+      },
+      {
+        "date": "2026-03-27",
+        "volume": 125611,
+        "accuracy": 92.92,
+        "latency": 305,
+        "tokens": 44295323,
+        "errorRate": 0.455,
+        "driftScore": 0.044
+      },
+      {
+        "date": "2026-03-28",
+        "volume": 117549,
+        "accuracy": 92.45,
+        "latency": 292,
+        "tokens": 43166817,
+        "errorRate": 0.46,
+        "driftScore": 0.042
+      },
+      {
+        "date": "2026-03-29",
+        "volume": 135136,
+        "accuracy": 92.3,
+        "latency": 279,
+        "tokens": 49555984,
+        "errorRate": 0.433,
+        "driftScore": 0.027
+      },
+      {
+        "date": "2026-03-30",
+        "volume": 140646,
+        "accuracy": 92.22,
+        "latency": 279,
+        "tokens": 52207737,
+        "errorRate": 0.41,
+        "driftScore": 0.027
+      },
+      {
+        "date": "2026-03-31",
+        "volume": 130793,
+        "accuracy": 92.56,
+        "latency": 283,
+        "tokens": 46156103,
+        "errorRate": 0.458,
+        "driftScore": 0.058
+      },
+      {
+        "date": "2026-04-01",
+        "volume": 139678,
+        "accuracy": 92.36,
+        "latency": 281,
+        "tokens": 48780817,
+        "errorRate": 0.485,
+        "driftScore": 0.054
+      },
+      {
+        "date": "2026-04-02",
+        "volume": 134939,
+        "accuracy": 92.75,
+        "latency": 286,
+        "tokens": 47284458,
+        "errorRate": 0.524,
+        "driftScore": 0.044
+      },
+      {
+        "date": "2026-04-03",
+        "volume": 118548,
+        "accuracy": 92.75,
+        "latency": 280,
+        "tokens": 44035703,
+        "errorRate": 0.471,
+        "driftScore": 0.076
+      },
+      {
+        "date": "2026-04-04",
+        "volume": 128099,
+        "accuracy": 92.39,
+        "latency": 276,
+        "tokens": 47953900,
+        "errorRate": 0.503,
+        "driftScore": 0.038
+      },
+      {
+        "date": "2026-04-05",
+        "volume": 121728,
+        "accuracy": 92.77,
+        "latency": 270,
+        "tokens": 41247977,
+        "errorRate": 0.554,
+        "driftScore": 0.058
+      },
+      {
+        "date": "2026-04-06",
+        "volume": 137849,
+        "accuracy": 92.49,
+        "latency": 276,
+        "tokens": 46195582,
+        "errorRate": 0.543,
+        "driftScore": 0.047
+      },
+      {
+        "date": "2026-04-07",
+        "volume": 141645,
+        "accuracy": 93.07,
+        "latency": 274,
+        "tokens": 49819111,
+        "errorRate": 0.491,
+        "driftScore": 0.048
+      },
+      {
+        "date": "2026-04-08",
+        "volume": 142001,
+        "accuracy": 92.64,
+        "latency": 264,
+        "tokens": 49269782,
+        "errorRate": 0.562,
+        "driftScore": 0.088
+      },
+      {
+        "date": "2026-04-09",
+        "volume": 135681,
+        "accuracy": 92.63,
+        "latency": 267,
+        "tokens": 47047387,
+        "errorRate": 0.591,
+        "driftScore": 0.092
+      },
+      {
+        "date": "2026-04-10",
+        "volume": 126528,
+        "accuracy": 92.43,
+        "latency": 266,
+        "tokens": 42859961,
+        "errorRate": 0.512,
+        "driftScore": 0.092
+      },
+      {
+        "date": "2026-04-11",
+        "volume": 116327,
+        "accuracy": 93.18,
+        "latency": 276,
+        "tokens": 40515605,
+        "errorRate": 0.584,
+        "driftScore": 0.107
+      },
+      {
+        "date": "2026-04-12",
+        "volume": 133897,
+        "accuracy": 92.94,
+        "latency": 258,
+        "tokens": 46115911,
+        "errorRate": 0.583,
+        "driftScore": 0.091
+      },
+      {
+        "date": "2026-04-13",
+        "volume": 124651,
+        "accuracy": 92.83,
+        "latency": 266,
+        "tokens": 45926648,
+        "errorRate": 0.568,
+        "driftScore": 0.107
+      },
+      {
+        "date": "2026-04-14",
+        "volume": 130857,
+        "accuracy": 92.87,
+        "latency": 258,
+        "tokens": 45085689,
+        "errorRate": 0.577,
+        "driftScore": 0.107
+      },
+      {
+        "date": "2026-04-15",
+        "volume": 122298,
+        "accuracy": 92.91,
+        "latency": 272,
+        "tokens": 39998932,
+        "errorRate": 0.602,
+        "driftScore": 0.126
+      },
+      {
+        "date": "2026-04-16",
+        "volume": 118485,
+        "accuracy": 92.92,
+        "latency": 281,
+        "tokens": 42276381,
+        "errorRate": 0.524,
+        "driftScore": 0.138
+      },
+      {
+        "date": "2026-04-17",
+        "volume": 127333,
+        "accuracy": 93.3,
+        "latency": 261,
+        "tokens": 46945070,
+        "errorRate": 0.554,
+        "driftScore": 0.147
+      },
+      {
+        "date": "2026-04-18",
+        "volume": 123430,
+        "accuracy": 93.51,
+        "latency": 261,
+        "tokens": 40717424,
+        "errorRate": 0.536,
+        "driftScore": 0.134
+      }
+    ]
+  },
+  "categorical": {
+    "comparison": [
+      {
+        "id": "gpt-4o",
+        "label": "GPT-4o",
+        "color": "#7c5cff",
+        "accuracy": 94.03,
+        "latency": 286,
+        "cost": 0.012,
+        "throughput": 1253,
+        "stability": 98.25
+      },
+      {
+        "id": "claude-4-7",
+        "label": "Claude 4.7",
+        "color": "#22d3ee",
+        "accuracy": 95.88,
+        "latency": 311,
+        "cost": 0.015,
+        "throughput": 1120,
+        "stability": 98.84
+      },
+      {
+        "id": "llama-3-70b",
+        "label": "Llama 3 70B",
+        "color": "#34d399",
+        "accuracy": 91.33,
+        "latency": 199,
+        "cost": 0.003,
+        "throughput": 2070,
+        "stability": 96.74
+      },
+      {
+        "id": "mistral-lg",
+        "label": "Mistral Large",
+        "color": "#f59e0b",
+        "accuracy": 92.88,
+        "latency": 240,
+        "cost": 0.008,
+        "throughput": 1697,
+        "stability": 97.62
+      },
+      {
+        "id": "gemini-2-5",
+        "label": "Gemini 2.5",
+        "color": "#f87171",
+        "accuracy": 93.7,
+        "latency": 276,
+        "cost": 0.009,
+        "throughput": 1583,
+        "stability": 97.53
+      }
+    ]
+  },
+  "scatter": {
+    "drift": [
+      {
+        "date": "2026-01-19",
+        "groupId": "gpt-4o",
+        "x": 308.2,
+        "y": 94.9,
+        "size": 25,
+        "score": 0.034,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-19",
+        "groupId": "llama-3-70b",
+        "x": 234.5,
+        "y": 90.28,
+        "size": 11,
+        "score": 0.266,
+        "anomaly": true
+      },
+      {
+        "date": "2026-01-19",
+        "groupId": "llama-3-70b",
+        "x": 198.3,
+        "y": 90.7,
+        "size": 20,
+        "score": 0.236,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-19",
+        "groupId": "mistral-lg",
+        "x": 253.7,
+        "y": 93.53,
+        "size": 18,
+        "score": 0.031,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-19",
+        "groupId": "mistral-lg",
+        "x": 219.7,
+        "y": 94,
+        "size": 19,
+        "score": 0.211,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-20",
+        "groupId": "gpt-4o",
+        "x": 304.9,
+        "y": 95.42,
+        "size": 15,
+        "score": 0.068,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-20",
+        "groupId": "gpt-4o",
+        "x": 257.8,
+        "y": 92.6,
+        "size": 18,
+        "score": 0.19,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-20",
+        "groupId": "claude-4-7",
+        "x": 316.1,
+        "y": 94.49,
+        "size": 31,
+        "score": 0.247,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-20",
+        "groupId": "claude-4-7",
+        "x": 302.7,
+        "y": 95.71,
+        "size": 22,
+        "score": 0.179,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-20",
+        "groupId": "llama-3-70b",
+        "x": 224.1,
+        "y": 92.84,
+        "size": 19,
+        "score": 0.168,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-20",
+        "groupId": "llama-3-70b",
+        "x": 187.7,
+        "y": 91.72,
+        "size": 22,
+        "score": 0.183,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-20",
+        "groupId": "gemini-2-5",
+        "x": 236.2,
+        "y": 93.28,
+        "size": 17,
+        "score": 0.025,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-21",
+        "groupId": "gpt-4o",
+        "x": 260.1,
+        "y": 93.91,
+        "size": 26,
+        "score": 0.07,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-21",
+        "groupId": "llama-3-70b",
+        "x": 200,
+        "y": 92.39,
+        "size": 30,
+        "score": 0.157,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-22",
+        "groupId": "gpt-4o",
+        "x": 296.1,
+        "y": 94.99,
+        "size": 30,
+        "score": 0.148,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-22",
+        "groupId": "gpt-4o",
+        "x": 290,
+        "y": 95.04,
+        "size": 21,
+        "score": 0.168,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-22",
+        "groupId": "llama-3-70b",
+        "x": 228.2,
+        "y": 90.06,
+        "size": 27,
+        "score": 0.263,
+        "anomaly": true
+      },
+      {
+        "date": "2026-01-22",
+        "groupId": "mistral-lg",
+        "x": 273.7,
+        "y": 92.85,
+        "size": 27,
+        "score": 0.123,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-22",
+        "groupId": "gemini-2-5",
+        "x": 260.3,
+        "y": 92.13,
+        "size": 13,
+        "score": 0.185,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-23",
+        "groupId": "gpt-4o",
+        "x": 320.4,
+        "y": 95.19,
+        "size": 8,
+        "score": 0.075,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-23",
+        "groupId": "claude-4-7",
+        "x": 349.8,
+        "y": 95.98,
+        "size": 11,
+        "score": 0.19,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-23",
+        "groupId": "mistral-lg",
+        "x": 258,
+        "y": 91.93,
+        "size": 27,
+        "score": 0.203,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-23",
+        "groupId": "mistral-lg",
+        "x": 256.2,
+        "y": 93.85,
+        "size": 23,
+        "score": 0.081,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-24",
+        "groupId": "gpt-4o",
+        "x": 269.1,
+        "y": 94.98,
+        "size": 31,
+        "score": 0.126,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-24",
+        "groupId": "gpt-4o",
+        "x": 277.3,
+        "y": 94.59,
+        "size": 14,
+        "score": 0.227,
+        "anomaly": true
+      },
+      {
+        "date": "2026-01-24",
+        "groupId": "llama-3-70b",
+        "x": 165.8,
+        "y": 90.22,
+        "size": 22,
+        "score": 0.076,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-24",
+        "groupId": "gemini-2-5",
+        "x": 280.9,
+        "y": 94.44,
+        "size": 13,
+        "score": 0.134,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-25",
+        "groupId": "gpt-4o",
+        "x": 307.8,
+        "y": 94.94,
+        "size": 27,
+        "score": 0.229,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-25",
+        "groupId": "llama-3-70b",
+        "x": 235,
+        "y": 92.14,
+        "size": 17,
+        "score": 0.119,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-25",
+        "groupId": "llama-3-70b",
+        "x": 209.1,
+        "y": 90.45,
+        "size": 24,
+        "score": 0.182,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-25",
+        "groupId": "mistral-lg",
+        "x": 241.5,
+        "y": 94.14,
+        "size": 10,
+        "score": 0.104,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-25",
+        "groupId": "mistral-lg",
+        "x": 237.2,
+        "y": 94.02,
+        "size": 25,
+        "score": 0.092,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-25",
+        "groupId": "gemini-2-5",
+        "x": 242.4,
+        "y": 93.77,
+        "size": 20,
+        "score": 0.083,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-26",
+        "groupId": "llama-3-70b",
+        "x": 239.3,
+        "y": 90.59,
+        "size": 27,
+        "score": 0.221,
+        "anomaly": true
+      },
+      {
+        "date": "2026-01-26",
+        "groupId": "llama-3-70b",
+        "x": 193.7,
+        "y": 91.32,
+        "size": 11,
+        "score": 0.086,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-26",
+        "groupId": "gemini-2-5",
+        "x": 238.3,
+        "y": 93.02,
+        "size": 12,
+        "score": 0.093,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-26",
+        "groupId": "gemini-2-5",
+        "x": 247.8,
+        "y": 92.39,
+        "size": 30,
+        "score": 0.277,
+        "anomaly": true
+      },
+      {
+        "date": "2026-01-27",
+        "groupId": "gpt-4o",
+        "x": 329.5,
+        "y": 92.58,
+        "size": 15,
+        "score": 0.146,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-27",
+        "groupId": "claude-4-7",
+        "x": 318.1,
+        "y": 95.54,
+        "size": 27,
+        "score": 0.249,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-27",
+        "groupId": "claude-4-7",
+        "x": 298.7,
+        "y": 95.05,
+        "size": 15,
+        "score": 0.061,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-27",
+        "groupId": "llama-3-70b",
+        "x": 184.8,
+        "y": 90.01,
+        "size": 10,
+        "score": 0.094,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-27",
+        "groupId": "llama-3-70b",
+        "x": 240.2,
+        "y": 90.03,
+        "size": 22,
+        "score": 0.17,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-27",
+        "groupId": "mistral-lg",
+        "x": 265.5,
+        "y": 92.96,
+        "size": 19,
+        "score": 0.228,
+        "anomaly": true
+      },
+      {
+        "date": "2026-01-27",
+        "groupId": "mistral-lg",
+        "x": 225.3,
+        "y": 91.26,
+        "size": 13,
+        "score": 0.243,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-27",
+        "groupId": "gemini-2-5",
+        "x": 241,
+        "y": 94.33,
+        "size": 28,
+        "score": 0.168,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-28",
+        "groupId": "gpt-4o",
+        "x": 276.2,
+        "y": 95.47,
+        "size": 23,
+        "score": 0.129,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-28",
+        "groupId": "gpt-4o",
+        "x": 259.8,
+        "y": 95.14,
+        "size": 32,
+        "score": 0.21,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-28",
+        "groupId": "claude-4-7",
+        "x": 316.5,
+        "y": 96.25,
+        "size": 10,
+        "score": 0.158,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-28",
+        "groupId": "llama-3-70b",
+        "x": 232.7,
+        "y": 92.63,
+        "size": 29,
+        "score": 0.021,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-28",
+        "groupId": "mistral-lg",
+        "x": 264.1,
+        "y": 94.23,
+        "size": 16,
+        "score": 0.193,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-28",
+        "groupId": "gemini-2-5",
+        "x": 258.7,
+        "y": 94.67,
+        "size": 13,
+        "score": 0.049,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-28",
+        "groupId": "gemini-2-5",
+        "x": 243.4,
+        "y": 93.8,
+        "size": 31,
+        "score": 0.037,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-29",
+        "groupId": "llama-3-70b",
+        "x": 185.8,
+        "y": 91.53,
+        "size": 12,
+        "score": 0.173,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-29",
+        "groupId": "llama-3-70b",
+        "x": 207,
+        "y": 91.21,
+        "size": 10,
+        "score": 0.219,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-29",
+        "groupId": "gemini-2-5",
+        "x": 306.3,
+        "y": 94.69,
+        "size": 8,
+        "score": 0.206,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-29",
+        "groupId": "gemini-2-5",
+        "x": 302,
+        "y": 93.19,
+        "size": 15,
+        "score": 0.056,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-30",
+        "groupId": "gpt-4o",
+        "x": 278.6,
+        "y": 94.77,
+        "size": 20,
+        "score": 0.149,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-30",
+        "groupId": "gpt-4o",
+        "x": 316,
+        "y": 94.7,
+        "size": 14,
+        "score": 0.096,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-30",
+        "groupId": "llama-3-70b",
+        "x": 222.8,
+        "y": 90.91,
+        "size": 28,
+        "score": 0.181,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-30",
+        "groupId": "mistral-lg",
+        "x": 231.9,
+        "y": 94.01,
+        "size": 27,
+        "score": 0.192,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-30",
+        "groupId": "gemini-2-5",
+        "x": 251,
+        "y": 93.67,
+        "size": 23,
+        "score": 0.146,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-31",
+        "groupId": "claude-4-7",
+        "x": 356,
+        "y": 95.63,
+        "size": 8,
+        "score": 0.148,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-31",
+        "groupId": "claude-4-7",
+        "x": 305.9,
+        "y": 94.47,
+        "size": 29,
+        "score": 0.029,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-31",
+        "groupId": "llama-3-70b",
+        "x": 232.5,
+        "y": 90.41,
+        "size": 8,
+        "score": 0.11,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-31",
+        "groupId": "llama-3-70b",
+        "x": 168.3,
+        "y": 91.53,
+        "size": 11,
+        "score": 0.148,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-31",
+        "groupId": "mistral-lg",
+        "x": 228.3,
+        "y": 93.22,
+        "size": 8,
+        "score": 0.132,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-31",
+        "groupId": "mistral-lg",
+        "x": 230,
+        "y": 93.43,
+        "size": 18,
+        "score": 0.066,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-31",
+        "groupId": "gemini-2-5",
+        "x": 239.7,
+        "y": 92.55,
+        "size": 16,
+        "score": 0.279,
+        "anomaly": false
+      },
+      {
+        "date": "2026-01-31",
+        "groupId": "gemini-2-5",
+        "x": 301.9,
+        "y": 94.66,
+        "size": 22,
+        "score": 0.063,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-01",
+        "groupId": "claude-4-7",
+        "x": 331.8,
+        "y": 96.76,
+        "size": 17,
+        "score": 0.27,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-01",
+        "groupId": "claude-4-7",
+        "x": 282.2,
+        "y": 95.81,
+        "size": 16,
+        "score": 0.066,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-01",
+        "groupId": "mistral-lg",
+        "x": 272.5,
+        "y": 91.79,
+        "size": 27,
+        "score": 0.207,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-01",
+        "groupId": "gemini-2-5",
+        "x": 306.6,
+        "y": 91.94,
+        "size": 31,
+        "score": 0.084,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-02",
+        "groupId": "gpt-4o",
+        "x": 288.2,
+        "y": 94.4,
+        "size": 21,
+        "score": 0.216,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-02",
+        "groupId": "gpt-4o",
+        "x": 285.5,
+        "y": 95.49,
+        "size": 21,
+        "score": 0.049,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-02",
+        "groupId": "claude-4-7",
+        "x": 290.4,
+        "y": 94.54,
+        "size": 17,
+        "score": 0.135,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-02",
+        "groupId": "claude-4-7",
+        "x": 353.6,
+        "y": 94.72,
+        "size": 24,
+        "score": 0.124,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-02",
+        "groupId": "llama-3-70b",
+        "x": 191.8,
+        "y": 91.12,
+        "size": 13,
+        "score": 0.114,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-02",
+        "groupId": "mistral-lg",
+        "x": 270.5,
+        "y": 92.98,
+        "size": 26,
+        "score": 0.273,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-02",
+        "groupId": "mistral-lg",
+        "x": 265.8,
+        "y": 91.98,
+        "size": 30,
+        "score": 0.094,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-02",
+        "groupId": "gemini-2-5",
+        "x": 239.5,
+        "y": 92.05,
+        "size": 29,
+        "score": 0.066,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-02",
+        "groupId": "gemini-2-5",
+        "x": 247.4,
+        "y": 94.39,
+        "size": 24,
+        "score": 0.068,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-03",
+        "groupId": "llama-3-70b",
+        "x": 166.9,
+        "y": 91.04,
+        "size": 20,
+        "score": 0.125,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-03",
+        "groupId": "gemini-2-5",
+        "x": 256.3,
+        "y": 94.48,
+        "size": 19,
+        "score": 0.237,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-03",
+        "groupId": "gemini-2-5",
+        "x": 244.1,
+        "y": 92.65,
+        "size": 20,
+        "score": 0.263,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-04",
+        "groupId": "gpt-4o",
+        "x": 311.8,
+        "y": 95.13,
+        "size": 11,
+        "score": 0.125,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-04",
+        "groupId": "claude-4-7",
+        "x": 293.3,
+        "y": 94.42,
+        "size": 27,
+        "score": 0.253,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-04",
+        "groupId": "llama-3-70b",
+        "x": 206.2,
+        "y": 92.41,
+        "size": 10,
+        "score": 0.154,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-04",
+        "groupId": "llama-3-70b",
+        "x": 234.2,
+        "y": 89.99,
+        "size": 16,
+        "score": 0.268,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-04",
+        "groupId": "mistral-lg",
+        "x": 272.1,
+        "y": 94.05,
+        "size": 12,
+        "score": 0.114,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-04",
+        "groupId": "gemini-2-5",
+        "x": 246,
+        "y": 94.83,
+        "size": 12,
+        "score": 0.274,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-04",
+        "groupId": "gemini-2-5",
+        "x": 244.7,
+        "y": 93.88,
+        "size": 15,
+        "score": 0.084,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-05",
+        "groupId": "claude-4-7",
+        "x": 312.9,
+        "y": 94.85,
+        "size": 15,
+        "score": 0.043,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-05",
+        "groupId": "llama-3-70b",
+        "x": 183.2,
+        "y": 89.89,
+        "size": 23,
+        "score": 0.265,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-05",
+        "groupId": "llama-3-70b",
+        "x": 165.8,
+        "y": 91.5,
+        "size": 30,
+        "score": 0.157,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-05",
+        "groupId": "gemini-2-5",
+        "x": 242.4,
+        "y": 94.47,
+        "size": 15,
+        "score": 0.254,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-06",
+        "groupId": "gpt-4o",
+        "x": 273,
+        "y": 94.11,
+        "size": 22,
+        "score": 0.181,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-06",
+        "groupId": "gpt-4o",
+        "x": 302.6,
+        "y": 94.84,
+        "size": 9,
+        "score": 0.258,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-06",
+        "groupId": "llama-3-70b",
+        "x": 219.1,
+        "y": 90.49,
+        "size": 13,
+        "score": 0.156,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-06",
+        "groupId": "llama-3-70b",
+        "x": 163.3,
+        "y": 91.71,
+        "size": 18,
+        "score": 0.182,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-06",
+        "groupId": "mistral-lg",
+        "x": 247.1,
+        "y": 94.06,
+        "size": 15,
+        "score": 0.066,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-07",
+        "groupId": "llama-3-70b",
+        "x": 207.5,
+        "y": 91.19,
+        "size": 14,
+        "score": 0.039,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-07",
+        "groupId": "llama-3-70b",
+        "x": 237.2,
+        "y": 92.79,
+        "size": 28,
+        "score": 0.195,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-07",
+        "groupId": "mistral-lg",
+        "x": 249,
+        "y": 93.79,
+        "size": 28,
+        "score": 0.203,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-08",
+        "groupId": "gpt-4o",
+        "x": 276.6,
+        "y": 95.36,
+        "size": 16,
+        "score": 0.268,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-08",
+        "groupId": "claude-4-7",
+        "x": 320.1,
+        "y": 95.69,
+        "size": 27,
+        "score": 0.123,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-08",
+        "groupId": "claude-4-7",
+        "x": 334.3,
+        "y": 95.6,
+        "size": 21,
+        "score": 0.056,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-08",
+        "groupId": "llama-3-70b",
+        "x": 190.1,
+        "y": 91.59,
+        "size": 18,
+        "score": 0.27,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-08",
+        "groupId": "llama-3-70b",
+        "x": 227.1,
+        "y": 92.03,
+        "size": 9,
+        "score": 0.177,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-08",
+        "groupId": "gemini-2-5",
+        "x": 283.4,
+        "y": 92.36,
+        "size": 13,
+        "score": 0.054,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-09",
+        "groupId": "claude-4-7",
+        "x": 280.4,
+        "y": 94.57,
+        "size": 21,
+        "score": 0.233,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-09",
+        "groupId": "llama-3-70b",
+        "x": 173.3,
+        "y": 91.76,
+        "size": 22,
+        "score": 0.123,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-09",
+        "groupId": "mistral-lg",
+        "x": 251.6,
+        "y": 92.47,
+        "size": 29,
+        "score": 0.171,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-09",
+        "groupId": "mistral-lg",
+        "x": 276,
+        "y": 94.13,
+        "size": 15,
+        "score": 0.181,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-10",
+        "groupId": "gpt-4o",
+        "x": 260.7,
+        "y": 93.43,
+        "size": 12,
+        "score": 0.02,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-10",
+        "groupId": "gpt-4o",
+        "x": 252.8,
+        "y": 95.29,
+        "size": 32,
+        "score": 0.264,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-10",
+        "groupId": "claude-4-7",
+        "x": 304.5,
+        "y": 96.92,
+        "size": 18,
+        "score": 0.062,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-10",
+        "groupId": "llama-3-70b",
+        "x": 189.8,
+        "y": 91.19,
+        "size": 32,
+        "score": 0.225,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-10",
+        "groupId": "llama-3-70b",
+        "x": 192.2,
+        "y": 89.96,
+        "size": 16,
+        "score": 0.213,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-10",
+        "groupId": "mistral-lg",
+        "x": 249.1,
+        "y": 91.19,
+        "size": 23,
+        "score": 0.269,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-10",
+        "groupId": "mistral-lg",
+        "x": 225,
+        "y": 92.67,
+        "size": 18,
+        "score": 0.203,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-10",
+        "groupId": "gemini-2-5",
+        "x": 277.3,
+        "y": 92.54,
+        "size": 25,
+        "score": 0.212,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-11",
+        "groupId": "gpt-4o",
+        "x": 323.3,
+        "y": 94.38,
+        "size": 11,
+        "score": 0.232,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-11",
+        "groupId": "gpt-4o",
+        "x": 312.2,
+        "y": 95.38,
+        "size": 9,
+        "score": 0.149,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-11",
+        "groupId": "claude-4-7",
+        "x": 331.3,
+        "y": 96.05,
+        "size": 23,
+        "score": 0.272,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-11",
+        "groupId": "llama-3-70b",
+        "x": 237.3,
+        "y": 91.51,
+        "size": 32,
+        "score": 0.153,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-11",
+        "groupId": "mistral-lg",
+        "x": 250.2,
+        "y": 93.78,
+        "size": 9,
+        "score": 0.189,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-11",
+        "groupId": "mistral-lg",
+        "x": 286.3,
+        "y": 91.56,
+        "size": 14,
+        "score": 0.138,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-11",
+        "groupId": "gemini-2-5",
+        "x": 260.9,
+        "y": 93.71,
+        "size": 12,
+        "score": 0.121,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-11",
+        "groupId": "gemini-2-5",
+        "x": 309.6,
+        "y": 94.84,
+        "size": 8,
+        "score": 0.053,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-12",
+        "groupId": "llama-3-70b",
+        "x": 167,
+        "y": 92.83,
+        "size": 27,
+        "score": 0.204,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-12",
+        "groupId": "mistral-lg",
+        "x": 282.2,
+        "y": 91.91,
+        "size": 31,
+        "score": 0.191,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-12",
+        "groupId": "mistral-lg",
+        "x": 248,
+        "y": 91.94,
+        "size": 26,
+        "score": 0.127,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-13",
+        "groupId": "gpt-4o",
+        "x": 260.7,
+        "y": 94.84,
+        "size": 19,
+        "score": 0.262,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-13",
+        "groupId": "claude-4-7",
+        "x": 278.4,
+        "y": 95.88,
+        "size": 29,
+        "score": 0.218,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-13",
+        "groupId": "mistral-lg",
+        "x": 265.7,
+        "y": 92.39,
+        "size": 11,
+        "score": 0.065,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-13",
+        "groupId": "gemini-2-5",
+        "x": 271,
+        "y": 93.53,
+        "size": 23,
+        "score": 0.273,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-13",
+        "groupId": "gemini-2-5",
+        "x": 275,
+        "y": 94.89,
+        "size": 25,
+        "score": 0.168,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-14",
+        "groupId": "claude-4-7",
+        "x": 351.6,
+        "y": 95.96,
+        "size": 26,
+        "score": 0.116,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-14",
+        "groupId": "mistral-lg",
+        "x": 246.5,
+        "y": 91.38,
+        "size": 15,
+        "score": 0.086,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-15",
+        "groupId": "gpt-4o",
+        "x": 316.6,
+        "y": 92.44,
+        "size": 31,
+        "score": 0.193,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-15",
+        "groupId": "gpt-4o",
+        "x": 320.6,
+        "y": 93.37,
+        "size": 11,
+        "score": 0.241,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-15",
+        "groupId": "claude-4-7",
+        "x": 286.9,
+        "y": 95.45,
+        "size": 17,
+        "score": 0.262,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-15",
+        "groupId": "gemini-2-5",
+        "x": 259.1,
+        "y": 92.04,
+        "size": 17,
+        "score": 0.176,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-15",
+        "groupId": "gemini-2-5",
+        "x": 263.2,
+        "y": 92.02,
+        "size": 10,
+        "score": 0.153,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-16",
+        "groupId": "claude-4-7",
+        "x": 277.8,
+        "y": 94.99,
+        "size": 21,
+        "score": 0.092,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-16",
+        "groupId": "claude-4-7",
+        "x": 342.7,
+        "y": 95,
+        "size": 28,
+        "score": 0.048,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-16",
+        "groupId": "llama-3-70b",
+        "x": 203.6,
+        "y": 92.56,
+        "size": 25,
+        "score": 0.267,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-16",
+        "groupId": "llama-3-70b",
+        "x": 222.9,
+        "y": 90.29,
+        "size": 17,
+        "score": 0.164,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-16",
+        "groupId": "gemini-2-5",
+        "x": 237.5,
+        "y": 92.39,
+        "size": 9,
+        "score": 0.204,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-16",
+        "groupId": "gemini-2-5",
+        "x": 260.7,
+        "y": 94.16,
+        "size": 27,
+        "score": 0.063,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-17",
+        "groupId": "gpt-4o",
+        "x": 253.6,
+        "y": 93.93,
+        "size": 27,
+        "score": 0.111,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-17",
+        "groupId": "claude-4-7",
+        "x": 330.1,
+        "y": 95.39,
+        "size": 29,
+        "score": 0.14,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-17",
+        "groupId": "claude-4-7",
+        "x": 354.7,
+        "y": 94.29,
+        "size": 21,
+        "score": 0.135,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-17",
+        "groupId": "llama-3-70b",
+        "x": 189,
+        "y": 92.22,
+        "size": 25,
+        "score": 0.168,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-17",
+        "groupId": "llama-3-70b",
+        "x": 235,
+        "y": 92.69,
+        "size": 26,
+        "score": 0.088,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-17",
+        "groupId": "mistral-lg",
+        "x": 227.2,
+        "y": 93.08,
+        "size": 15,
+        "score": 0.191,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-17",
+        "groupId": "mistral-lg",
+        "x": 214.7,
+        "y": 91.93,
+        "size": 25,
+        "score": 0.036,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-17",
+        "groupId": "gemini-2-5",
+        "x": 247.5,
+        "y": 94.53,
+        "size": 10,
+        "score": 0.273,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-18",
+        "groupId": "gpt-4o",
+        "x": 257.2,
+        "y": 93.5,
+        "size": 28,
+        "score": 0.176,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-18",
+        "groupId": "claude-4-7",
+        "x": 337.9,
+        "y": 95.57,
+        "size": 30,
+        "score": 0.096,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-18",
+        "groupId": "claude-4-7",
+        "x": 325.3,
+        "y": 95.5,
+        "size": 9,
+        "score": 0.238,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-18",
+        "groupId": "mistral-lg",
+        "x": 288.9,
+        "y": 92.2,
+        "size": 28,
+        "score": 0.255,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-18",
+        "groupId": "mistral-lg",
+        "x": 252.4,
+        "y": 93.84,
+        "size": 25,
+        "score": 0.065,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-18",
+        "groupId": "gemini-2-5",
+        "x": 236.3,
+        "y": 94.4,
+        "size": 13,
+        "score": 0.15,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-18",
+        "groupId": "gemini-2-5",
+        "x": 292.3,
+        "y": 92.98,
+        "size": 24,
+        "score": 0.164,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-19",
+        "groupId": "gpt-4o",
+        "x": 313.6,
+        "y": 92.66,
+        "size": 22,
+        "score": 0.245,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-19",
+        "groupId": "gpt-4o",
+        "x": 300.3,
+        "y": 94.28,
+        "size": 21,
+        "score": 0.241,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-19",
+        "groupId": "llama-3-70b",
+        "x": 170.5,
+        "y": 91.76,
+        "size": 22,
+        "score": 0.171,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-19",
+        "groupId": "llama-3-70b",
+        "x": 226.3,
+        "y": 92.66,
+        "size": 22,
+        "score": 0.216,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-19",
+        "groupId": "mistral-lg",
+        "x": 288.4,
+        "y": 92.43,
+        "size": 17,
+        "score": 0.033,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-19",
+        "groupId": "gemini-2-5",
+        "x": 256.9,
+        "y": 92.43,
+        "size": 30,
+        "score": 0.208,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-20",
+        "groupId": "gpt-4o",
+        "x": 331.1,
+        "y": 93.78,
+        "size": 31,
+        "score": 0.098,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-20",
+        "groupId": "gpt-4o",
+        "x": 258.1,
+        "y": 94.88,
+        "size": 32,
+        "score": 0.253,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-20",
+        "groupId": "llama-3-70b",
+        "x": 171.5,
+        "y": 91.74,
+        "size": 23,
+        "score": 0.153,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-20",
+        "groupId": "llama-3-70b",
+        "x": 226.7,
+        "y": 92.7,
+        "size": 16,
+        "score": 0.122,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-20",
+        "groupId": "mistral-lg",
+        "x": 278.2,
+        "y": 93.3,
+        "size": 26,
+        "score": 0.232,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-20",
+        "groupId": "mistral-lg",
+        "x": 288.1,
+        "y": 91.34,
+        "size": 16,
+        "score": 0.173,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-21",
+        "groupId": "gpt-4o",
+        "x": 300.9,
+        "y": 95.5,
+        "size": 13,
+        "score": 0.265,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-21",
+        "groupId": "llama-3-70b",
+        "x": 224.4,
+        "y": 91.61,
+        "size": 14,
+        "score": 0.028,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-21",
+        "groupId": "llama-3-70b",
+        "x": 179,
+        "y": 91.82,
+        "size": 16,
+        "score": 0.117,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-21",
+        "groupId": "mistral-lg",
+        "x": 215.8,
+        "y": 92.11,
+        "size": 28,
+        "score": 0.209,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-21",
+        "groupId": "mistral-lg",
+        "x": 262.9,
+        "y": 92.47,
+        "size": 21,
+        "score": 0.021,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-21",
+        "groupId": "gemini-2-5",
+        "x": 234.1,
+        "y": 93.97,
+        "size": 11,
+        "score": 0.254,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-22",
+        "groupId": "gpt-4o",
+        "x": 253.9,
+        "y": 92.87,
+        "size": 29,
+        "score": 0.278,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-22",
+        "groupId": "gpt-4o",
+        "x": 280.9,
+        "y": 93.51,
+        "size": 9,
+        "score": 0.199,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-22",
+        "groupId": "claude-4-7",
+        "x": 325,
+        "y": 95.72,
+        "size": 24,
+        "score": 0.13,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-22",
+        "groupId": "claude-4-7",
+        "x": 315.7,
+        "y": 94.18,
+        "size": 28,
+        "score": 0.228,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-22",
+        "groupId": "mistral-lg",
+        "x": 252.7,
+        "y": 92.36,
+        "size": 21,
+        "score": 0.062,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-22",
+        "groupId": "mistral-lg",
+        "x": 234.7,
+        "y": 92.2,
+        "size": 30,
+        "score": 0.176,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-22",
+        "groupId": "gemini-2-5",
+        "x": 303.8,
+        "y": 94.09,
+        "size": 31,
+        "score": 0.024,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-22",
+        "groupId": "gemini-2-5",
+        "x": 281.1,
+        "y": 93.39,
+        "size": 16,
+        "score": 0.265,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-23",
+        "groupId": "gpt-4o",
+        "x": 268.2,
+        "y": 93.71,
+        "size": 9,
+        "score": 0.101,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-23",
+        "groupId": "gpt-4o",
+        "x": 312.8,
+        "y": 93.42,
+        "size": 30,
+        "score": 0.161,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-23",
+        "groupId": "llama-3-70b",
+        "x": 188.1,
+        "y": 91.47,
+        "size": 23,
+        "score": 0.228,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-23",
+        "groupId": "mistral-lg",
+        "x": 260.6,
+        "y": 92.31,
+        "size": 25,
+        "score": 0.084,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-24",
+        "groupId": "claude-4-7",
+        "x": 277.5,
+        "y": 95.75,
+        "size": 28,
+        "score": 0.17,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-24",
+        "groupId": "llama-3-70b",
+        "x": 232.6,
+        "y": 91.21,
+        "size": 31,
+        "score": 0.168,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-24",
+        "groupId": "gemini-2-5",
+        "x": 298.5,
+        "y": 93.35,
+        "size": 19,
+        "score": 0.047,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-24",
+        "groupId": "gemini-2-5",
+        "x": 272,
+        "y": 93.1,
+        "size": 26,
+        "score": 0.171,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-25",
+        "groupId": "gpt-4o",
+        "x": 327.4,
+        "y": 94.1,
+        "size": 24,
+        "score": 0.044,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-25",
+        "groupId": "claude-4-7",
+        "x": 349,
+        "y": 95.42,
+        "size": 25,
+        "score": 0.055,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-25",
+        "groupId": "claude-4-7",
+        "x": 345.5,
+        "y": 96.13,
+        "size": 11,
+        "score": 0.087,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-25",
+        "groupId": "llama-3-70b",
+        "x": 240.5,
+        "y": 90,
+        "size": 18,
+        "score": 0.131,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-25",
+        "groupId": "gemini-2-5",
+        "x": 242.1,
+        "y": 94.96,
+        "size": 25,
+        "score": 0.027,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-25",
+        "groupId": "gemini-2-5",
+        "x": 250.7,
+        "y": 94.49,
+        "size": 9,
+        "score": 0.089,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-26",
+        "groupId": "mistral-lg",
+        "x": 249.5,
+        "y": 94.13,
+        "size": 12,
+        "score": 0.134,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-26",
+        "groupId": "gemini-2-5",
+        "x": 290,
+        "y": 94.37,
+        "size": 32,
+        "score": 0.258,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-27",
+        "groupId": "claude-4-7",
+        "x": 323.4,
+        "y": 96.4,
+        "size": 21,
+        "score": 0.226,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-27",
+        "groupId": "claude-4-7",
+        "x": 329,
+        "y": 94.09,
+        "size": 30,
+        "score": 0.102,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-27",
+        "groupId": "llama-3-70b",
+        "x": 238.4,
+        "y": 92.27,
+        "size": 25,
+        "score": 0.149,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-27",
+        "groupId": "mistral-lg",
+        "x": 211.2,
+        "y": 91.11,
+        "size": 23,
+        "score": 0.194,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-27",
+        "groupId": "mistral-lg",
+        "x": 214.5,
+        "y": 93.48,
+        "size": 28,
+        "score": 0.253,
+        "anomaly": true
+      },
+      {
+        "date": "2026-02-27",
+        "groupId": "gemini-2-5",
+        "x": 241.2,
+        "y": 91.87,
+        "size": 26,
+        "score": 0.106,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-27",
+        "groupId": "gemini-2-5",
+        "x": 255.5,
+        "y": 93.6,
+        "size": 11,
+        "score": 0.16,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-28",
+        "groupId": "gpt-4o",
+        "x": 259.6,
+        "y": 95.13,
+        "size": 24,
+        "score": 0.09,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-28",
+        "groupId": "claude-4-7",
+        "x": 317.6,
+        "y": 94.62,
+        "size": 27,
+        "score": 0.14,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-28",
+        "groupId": "mistral-lg",
+        "x": 224.5,
+        "y": 94.13,
+        "size": 15,
+        "score": 0.087,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-28",
+        "groupId": "gemini-2-5",
+        "x": 282.8,
+        "y": 94.02,
+        "size": 23,
+        "score": 0.244,
+        "anomaly": false
+      },
+      {
+        "date": "2026-02-28",
+        "groupId": "gemini-2-5",
+        "x": 298.5,
+        "y": 92.33,
+        "size": 26,
+        "score": 0.26,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-01",
+        "groupId": "gpt-4o",
+        "x": 323.9,
+        "y": 95.25,
+        "size": 13,
+        "score": 0.057,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-01",
+        "groupId": "gpt-4o",
+        "x": 259.6,
+        "y": 92.73,
+        "size": 10,
+        "score": 0.11,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-01",
+        "groupId": "claude-4-7",
+        "x": 321.8,
+        "y": 94.78,
+        "size": 9,
+        "score": 0.085,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-01",
+        "groupId": "claude-4-7",
+        "x": 279,
+        "y": 97.04,
+        "size": 16,
+        "score": 0.063,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-01",
+        "groupId": "llama-3-70b",
+        "x": 199.1,
+        "y": 89.95,
+        "size": 23,
+        "score": 0.107,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-01",
+        "groupId": "mistral-lg",
+        "x": 231.7,
+        "y": 92,
+        "size": 14,
+        "score": 0.068,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-01",
+        "groupId": "mistral-lg",
+        "x": 275.6,
+        "y": 93.14,
+        "size": 13,
+        "score": 0.19,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-01",
+        "groupId": "gemini-2-5",
+        "x": 250.7,
+        "y": 92.43,
+        "size": 19,
+        "score": 0.234,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-01",
+        "groupId": "gemini-2-5",
+        "x": 311.9,
+        "y": 93.41,
+        "size": 13,
+        "score": 0.259,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-02",
+        "groupId": "claude-4-7",
+        "x": 326.3,
+        "y": 94.12,
+        "size": 27,
+        "score": 0.159,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-02",
+        "groupId": "claude-4-7",
+        "x": 301.3,
+        "y": 94.64,
+        "size": 14,
+        "score": 0.144,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-02",
+        "groupId": "llama-3-70b",
+        "x": 191.5,
+        "y": 91.02,
+        "size": 31,
+        "score": 0.049,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-02",
+        "groupId": "llama-3-70b",
+        "x": 170.2,
+        "y": 90.27,
+        "size": 13,
+        "score": 0.074,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-02",
+        "groupId": "mistral-lg",
+        "x": 276,
+        "y": 93.56,
+        "size": 16,
+        "score": 0.063,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-02",
+        "groupId": "gemini-2-5",
+        "x": 243.8,
+        "y": 93.18,
+        "size": 16,
+        "score": 0.177,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-03",
+        "groupId": "llama-3-70b",
+        "x": 239.1,
+        "y": 91.04,
+        "size": 27,
+        "score": 0.205,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-03",
+        "groupId": "llama-3-70b",
+        "x": 228.9,
+        "y": 92.86,
+        "size": 21,
+        "score": 0.094,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-03",
+        "groupId": "mistral-lg",
+        "x": 218.6,
+        "y": 91.77,
+        "size": 17,
+        "score": 0.203,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-03",
+        "groupId": "gemini-2-5",
+        "x": 263.5,
+        "y": 94.75,
+        "size": 19,
+        "score": 0.027,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-04",
+        "groupId": "gpt-4o",
+        "x": 317.6,
+        "y": 93.6,
+        "size": 29,
+        "score": 0.161,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-04",
+        "groupId": "gpt-4o",
+        "x": 285.5,
+        "y": 95.18,
+        "size": 17,
+        "score": 0.276,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-04",
+        "groupId": "claude-4-7",
+        "x": 353.1,
+        "y": 95.49,
+        "size": 19,
+        "score": 0.164,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-04",
+        "groupId": "claude-4-7",
+        "x": 277.8,
+        "y": 95.41,
+        "size": 19,
+        "score": 0.217,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-04",
+        "groupId": "llama-3-70b",
+        "x": 217,
+        "y": 91.07,
+        "size": 16,
+        "score": 0.271,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-04",
+        "groupId": "llama-3-70b",
+        "x": 185.8,
+        "y": 90.4,
+        "size": 28,
+        "score": 0.086,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-04",
+        "groupId": "mistral-lg",
+        "x": 239.4,
+        "y": 94.23,
+        "size": 9,
+        "score": 0.245,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-04",
+        "groupId": "mistral-lg",
+        "x": 218.7,
+        "y": 92,
+        "size": 16,
+        "score": 0.274,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-05",
+        "groupId": "gpt-4o",
+        "x": 297,
+        "y": 92.68,
+        "size": 30,
+        "score": 0.253,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-05",
+        "groupId": "gpt-4o",
+        "x": 316.4,
+        "y": 92.92,
+        "size": 29,
+        "score": 0.178,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-05",
+        "groupId": "claude-4-7",
+        "x": 327.3,
+        "y": 94.63,
+        "size": 16,
+        "score": 0.226,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-05",
+        "groupId": "claude-4-7",
+        "x": 340.4,
+        "y": 95.09,
+        "size": 24,
+        "score": 0.127,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-05",
+        "groupId": "llama-3-70b",
+        "x": 227.3,
+        "y": 90.44,
+        "size": 9,
+        "score": 0.22,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-05",
+        "groupId": "llama-3-70b",
+        "x": 235.3,
+        "y": 91.4,
+        "size": 18,
+        "score": 0.084,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-05",
+        "groupId": "mistral-lg",
+        "x": 266.6,
+        "y": 91.88,
+        "size": 31,
+        "score": 0.203,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-05",
+        "groupId": "gemini-2-5",
+        "x": 289.2,
+        "y": 93.02,
+        "size": 16,
+        "score": 0.213,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-06",
+        "groupId": "claude-4-7",
+        "x": 333.3,
+        "y": 94.66,
+        "size": 20,
+        "score": 0.279,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-06",
+        "groupId": "claude-4-7",
+        "x": 325.7,
+        "y": 97.14,
+        "size": 8,
+        "score": 0.183,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-06",
+        "groupId": "llama-3-70b",
+        "x": 215.6,
+        "y": 91.66,
+        "size": 29,
+        "score": 0.249,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-06",
+        "groupId": "gemini-2-5",
+        "x": 270.9,
+        "y": 92.54,
+        "size": 23,
+        "score": 0.066,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-07",
+        "groupId": "gpt-4o",
+        "x": 325.3,
+        "y": 94.79,
+        "size": 27,
+        "score": 0.101,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-07",
+        "groupId": "gpt-4o",
+        "x": 302.2,
+        "y": 95.58,
+        "size": 19,
+        "score": 0.037,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-07",
+        "groupId": "claude-4-7",
+        "x": 312.6,
+        "y": 96.83,
+        "size": 16,
+        "score": 0.116,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-07",
+        "groupId": "claude-4-7",
+        "x": 284.3,
+        "y": 94.92,
+        "size": 9,
+        "score": 0.152,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-07",
+        "groupId": "llama-3-70b",
+        "x": 199.3,
+        "y": 92.1,
+        "size": 29,
+        "score": 0.191,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-07",
+        "groupId": "llama-3-70b",
+        "x": 165.8,
+        "y": 90.7,
+        "size": 23,
+        "score": 0.065,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-07",
+        "groupId": "gemini-2-5",
+        "x": 280.8,
+        "y": 93.79,
+        "size": 16,
+        "score": 0.07,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-08",
+        "groupId": "gpt-4o",
+        "x": 280.8,
+        "y": 94.16,
+        "size": 25,
+        "score": 0.244,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-08",
+        "groupId": "gpt-4o",
+        "x": 284,
+        "y": 95.13,
+        "size": 13,
+        "score": 0.125,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-08",
+        "groupId": "claude-4-7",
+        "x": 296.3,
+        "y": 94.84,
+        "size": 25,
+        "score": 0.034,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-08",
+        "groupId": "claude-4-7",
+        "x": 299.3,
+        "y": 95.64,
+        "size": 27,
+        "score": 0.244,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-08",
+        "groupId": "mistral-lg",
+        "x": 267.4,
+        "y": 92.86,
+        "size": 15,
+        "score": 0.203,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-08",
+        "groupId": "gemini-2-5",
+        "x": 289.2,
+        "y": 94.01,
+        "size": 11,
+        "score": 0.221,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-09",
+        "groupId": "gpt-4o",
+        "x": 300.8,
+        "y": 92.71,
+        "size": 30,
+        "score": 0.221,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-09",
+        "groupId": "gpt-4o",
+        "x": 256.5,
+        "y": 95.28,
+        "size": 10,
+        "score": 0.28,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-09",
+        "groupId": "claude-4-7",
+        "x": 338.7,
+        "y": 97,
+        "size": 17,
+        "score": 0.076,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-09",
+        "groupId": "llama-3-70b",
+        "x": 201.9,
+        "y": 91.58,
+        "size": 28,
+        "score": 0.237,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-09",
+        "groupId": "llama-3-70b",
+        "x": 239.7,
+        "y": 92.1,
+        "size": 16,
+        "score": 0.181,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-09",
+        "groupId": "mistral-lg",
+        "x": 223.6,
+        "y": 91.57,
+        "size": 29,
+        "score": 0.053,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-09",
+        "groupId": "gemini-2-5",
+        "x": 269.7,
+        "y": 94.44,
+        "size": 24,
+        "score": 0.028,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-10",
+        "groupId": "claude-4-7",
+        "x": 284.6,
+        "y": 96.47,
+        "size": 32,
+        "score": 0.074,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-10",
+        "groupId": "llama-3-70b",
+        "x": 212.2,
+        "y": 89.91,
+        "size": 26,
+        "score": 0.028,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-10",
+        "groupId": "llama-3-70b",
+        "x": 236.9,
+        "y": 90.64,
+        "size": 8,
+        "score": 0.145,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-10",
+        "groupId": "mistral-lg",
+        "x": 260.1,
+        "y": 92.58,
+        "size": 24,
+        "score": 0.053,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-10",
+        "groupId": "mistral-lg",
+        "x": 288.4,
+        "y": 92.03,
+        "size": 26,
+        "score": 0.211,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-10",
+        "groupId": "gemini-2-5",
+        "x": 242.3,
+        "y": 93.69,
+        "size": 21,
+        "score": 0.138,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-10",
+        "groupId": "gemini-2-5",
+        "x": 274.3,
+        "y": 91.86,
+        "size": 20,
+        "score": 0.077,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-11",
+        "groupId": "gpt-4o",
+        "x": 287.3,
+        "y": 94.81,
+        "size": 27,
+        "score": 0.209,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-11",
+        "groupId": "gpt-4o",
+        "x": 254.4,
+        "y": 93.36,
+        "size": 29,
+        "score": 0.159,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-11",
+        "groupId": "llama-3-70b",
+        "x": 187.4,
+        "y": 92.77,
+        "size": 28,
+        "score": 0.248,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-11",
+        "groupId": "mistral-lg",
+        "x": 250,
+        "y": 91.36,
+        "size": 9,
+        "score": 0.161,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-11",
+        "groupId": "gemini-2-5",
+        "x": 302.4,
+        "y": 93.04,
+        "size": 31,
+        "score": 0.032,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-12",
+        "groupId": "gpt-4o",
+        "x": 317.7,
+        "y": 92.83,
+        "size": 16,
+        "score": 0.256,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-12",
+        "groupId": "gemini-2-5",
+        "x": 307.3,
+        "y": 94.35,
+        "size": 25,
+        "score": 0.158,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-13",
+        "groupId": "claude-4-7",
+        "x": 355.8,
+        "y": 96.77,
+        "size": 15,
+        "score": 0.159,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-13",
+        "groupId": "claude-4-7",
+        "x": 345.1,
+        "y": 94.07,
+        "size": 16,
+        "score": 0.094,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-13",
+        "groupId": "gemini-2-5",
+        "x": 260,
+        "y": 94.33,
+        "size": 32,
+        "score": 0.253,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-14",
+        "groupId": "gpt-4o",
+        "x": 304.2,
+        "y": 93.14,
+        "size": 18,
+        "score": 0.132,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-14",
+        "groupId": "gpt-4o",
+        "x": 303.4,
+        "y": 94.51,
+        "size": 23,
+        "score": 0.176,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-14",
+        "groupId": "claude-4-7",
+        "x": 289.5,
+        "y": 95.72,
+        "size": 24,
+        "score": 0.177,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-14",
+        "groupId": "llama-3-70b",
+        "x": 192.5,
+        "y": 92.84,
+        "size": 26,
+        "score": 0.243,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-14",
+        "groupId": "mistral-lg",
+        "x": 260.8,
+        "y": 92.93,
+        "size": 15,
+        "score": 0.105,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-14",
+        "groupId": "mistral-lg",
+        "x": 277.1,
+        "y": 92.18,
+        "size": 11,
+        "score": 0.095,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-15",
+        "groupId": "gpt-4o",
+        "x": 278.8,
+        "y": 94.89,
+        "size": 19,
+        "score": 0.279,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-15",
+        "groupId": "gpt-4o",
+        "x": 329.1,
+        "y": 95.56,
+        "size": 22,
+        "score": 0.25,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-15",
+        "groupId": "llama-3-70b",
+        "x": 229.3,
+        "y": 90.08,
+        "size": 27,
+        "score": 0.248,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-16",
+        "groupId": "gpt-4o",
+        "x": 267.5,
+        "y": 93.08,
+        "size": 29,
+        "score": 0.213,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-16",
+        "groupId": "gpt-4o",
+        "x": 292,
+        "y": 95.19,
+        "size": 21,
+        "score": 0.208,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-16",
+        "groupId": "gemini-2-5",
+        "x": 287.4,
+        "y": 94.89,
+        "size": 9,
+        "score": 0.278,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-16",
+        "groupId": "gemini-2-5",
+        "x": 252.6,
+        "y": 94.68,
+        "size": 28,
+        "score": 0.133,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-17",
+        "groupId": "gpt-4o",
+        "x": 302.5,
+        "y": 92.79,
+        "size": 31,
+        "score": 0.205,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-17",
+        "groupId": "gpt-4o",
+        "x": 286.8,
+        "y": 92.55,
+        "size": 13,
+        "score": 0.238,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-17",
+        "groupId": "claude-4-7",
+        "x": 286.8,
+        "y": 96.72,
+        "size": 11,
+        "score": 0.249,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-17",
+        "groupId": "claude-4-7",
+        "x": 318.7,
+        "y": 94.6,
+        "size": 17,
+        "score": 0.161,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-17",
+        "groupId": "mistral-lg",
+        "x": 254.1,
+        "y": 92.94,
+        "size": 10,
+        "score": 0.214,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-18",
+        "groupId": "gpt-4o",
+        "x": 271.9,
+        "y": 94.51,
+        "size": 21,
+        "score": 0.055,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-18",
+        "groupId": "llama-3-70b",
+        "x": 164.7,
+        "y": 92.58,
+        "size": 19,
+        "score": 0.275,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-18",
+        "groupId": "mistral-lg",
+        "x": 213.2,
+        "y": 93.71,
+        "size": 25,
+        "score": 0.112,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-18",
+        "groupId": "mistral-lg",
+        "x": 261.5,
+        "y": 93.96,
+        "size": 9,
+        "score": 0.075,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-18",
+        "groupId": "gemini-2-5",
+        "x": 310.4,
+        "y": 92.21,
+        "size": 21,
+        "score": 0.115,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-19",
+        "groupId": "gpt-4o",
+        "x": 280.2,
+        "y": 94.9,
+        "size": 10,
+        "score": 0.065,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-19",
+        "groupId": "claude-4-7",
+        "x": 325.4,
+        "y": 95.06,
+        "size": 20,
+        "score": 0.112,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-19",
+        "groupId": "mistral-lg",
+        "x": 230.2,
+        "y": 91.35,
+        "size": 13,
+        "score": 0.192,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-20",
+        "groupId": "gpt-4o",
+        "x": 293.4,
+        "y": 93.07,
+        "size": 31,
+        "score": 0.17,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-20",
+        "groupId": "gpt-4o",
+        "x": 266.6,
+        "y": 95.14,
+        "size": 27,
+        "score": 0.066,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-20",
+        "groupId": "llama-3-70b",
+        "x": 226.3,
+        "y": 91.73,
+        "size": 18,
+        "score": 0.233,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-20",
+        "groupId": "mistral-lg",
+        "x": 267.4,
+        "y": 92.21,
+        "size": 8,
+        "score": 0.104,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-20",
+        "groupId": "mistral-lg",
+        "x": 216,
+        "y": 93.92,
+        "size": 31,
+        "score": 0.109,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-21",
+        "groupId": "gpt-4o",
+        "x": 302.9,
+        "y": 94.88,
+        "size": 10,
+        "score": 0.278,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-21",
+        "groupId": "gpt-4o",
+        "x": 323.2,
+        "y": 94,
+        "size": 32,
+        "score": 0.185,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-21",
+        "groupId": "claude-4-7",
+        "x": 298.6,
+        "y": 96.59,
+        "size": 27,
+        "score": 0.12,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-21",
+        "groupId": "llama-3-70b",
+        "x": 175,
+        "y": 90.43,
+        "size": 31,
+        "score": 0.219,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-21",
+        "groupId": "llama-3-70b",
+        "x": 223.5,
+        "y": 90.82,
+        "size": 28,
+        "score": 0.244,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-21",
+        "groupId": "gemini-2-5",
+        "x": 269.1,
+        "y": 92.38,
+        "size": 23,
+        "score": 0.269,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-21",
+        "groupId": "gemini-2-5",
+        "x": 264.3,
+        "y": 93.02,
+        "size": 31,
+        "score": 0.226,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-22",
+        "groupId": "gpt-4o",
+        "x": 265.8,
+        "y": 94.16,
+        "size": 19,
+        "score": 0.066,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-22",
+        "groupId": "gpt-4o",
+        "x": 302.1,
+        "y": 94.2,
+        "size": 21,
+        "score": 0.121,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-22",
+        "groupId": "claude-4-7",
+        "x": 312.3,
+        "y": 96.66,
+        "size": 17,
+        "score": 0.249,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-22",
+        "groupId": "mistral-lg",
+        "x": 234.9,
+        "y": 94.11,
+        "size": 22,
+        "score": 0.24,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-22",
+        "groupId": "mistral-lg",
+        "x": 240.2,
+        "y": 92.18,
+        "size": 23,
+        "score": 0.036,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-22",
+        "groupId": "gemini-2-5",
+        "x": 236.6,
+        "y": 92.33,
+        "size": 14,
+        "score": 0.208,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-23",
+        "groupId": "gpt-4o",
+        "x": 315.5,
+        "y": 94.48,
+        "size": 9,
+        "score": 0.149,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-23",
+        "groupId": "llama-3-70b",
+        "x": 201.5,
+        "y": 92.71,
+        "size": 27,
+        "score": 0.109,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-23",
+        "groupId": "mistral-lg",
+        "x": 277.7,
+        "y": 93.39,
+        "size": 16,
+        "score": 0.03,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-23",
+        "groupId": "gemini-2-5",
+        "x": 251.4,
+        "y": 92.9,
+        "size": 28,
+        "score": 0.106,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-23",
+        "groupId": "gemini-2-5",
+        "x": 283.3,
+        "y": 93.83,
+        "size": 21,
+        "score": 0.06,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-24",
+        "groupId": "gpt-4o",
+        "x": 287.7,
+        "y": 93.73,
+        "size": 13,
+        "score": 0.028,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-24",
+        "groupId": "claude-4-7",
+        "x": 339.8,
+        "y": 95.85,
+        "size": 11,
+        "score": 0.048,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-24",
+        "groupId": "claude-4-7",
+        "x": 304.8,
+        "y": 96.88,
+        "size": 26,
+        "score": 0.061,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-24",
+        "groupId": "llama-3-70b",
+        "x": 193.6,
+        "y": 90.81,
+        "size": 14,
+        "score": 0.237,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-24",
+        "groupId": "mistral-lg",
+        "x": 224.8,
+        "y": 93.62,
+        "size": 24,
+        "score": 0.024,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-24",
+        "groupId": "mistral-lg",
+        "x": 257.9,
+        "y": 91.39,
+        "size": 21,
+        "score": 0.258,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-25",
+        "groupId": "claude-4-7",
+        "x": 307.9,
+        "y": 95.42,
+        "size": 12,
+        "score": 0.16,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-25",
+        "groupId": "claude-4-7",
+        "x": 336.8,
+        "y": 94.39,
+        "size": 25,
+        "score": 0.249,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-25",
+        "groupId": "llama-3-70b",
+        "x": 194.4,
+        "y": 91.35,
+        "size": 19,
+        "score": 0.035,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-25",
+        "groupId": "gemini-2-5",
+        "x": 297.5,
+        "y": 94.68,
+        "size": 12,
+        "score": 0.116,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-26",
+        "groupId": "claude-4-7",
+        "x": 355,
+        "y": 95.47,
+        "size": 10,
+        "score": 0.272,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-26",
+        "groupId": "claude-4-7",
+        "x": 350.7,
+        "y": 97.17,
+        "size": 16,
+        "score": 0.201,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-26",
+        "groupId": "llama-3-70b",
+        "x": 186.8,
+        "y": 91.04,
+        "size": 28,
+        "score": 0.132,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-26",
+        "groupId": "llama-3-70b",
+        "x": 186.3,
+        "y": 91.47,
+        "size": 29,
+        "score": 0.023,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-26",
+        "groupId": "mistral-lg",
+        "x": 238,
+        "y": 92.25,
+        "size": 27,
+        "score": 0.038,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-26",
+        "groupId": "mistral-lg",
+        "x": 217.6,
+        "y": 93.27,
+        "size": 15,
+        "score": 0.23,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-26",
+        "groupId": "gemini-2-5",
+        "x": 275.1,
+        "y": 92.51,
+        "size": 16,
+        "score": 0.119,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-27",
+        "groupId": "claude-4-7",
+        "x": 286.1,
+        "y": 97.02,
+        "size": 26,
+        "score": 0.237,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-27",
+        "groupId": "llama-3-70b",
+        "x": 206.7,
+        "y": 91.52,
+        "size": 21,
+        "score": 0.163,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-27",
+        "groupId": "gemini-2-5",
+        "x": 266.1,
+        "y": 94.52,
+        "size": 30,
+        "score": 0.074,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-27",
+        "groupId": "gemini-2-5",
+        "x": 239,
+        "y": 91.96,
+        "size": 11,
+        "score": 0.261,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-28",
+        "groupId": "claude-4-7",
+        "x": 355.1,
+        "y": 95.78,
+        "size": 17,
+        "score": 0.224,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-28",
+        "groupId": "claude-4-7",
+        "x": 349.1,
+        "y": 94.71,
+        "size": 18,
+        "score": 0.096,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-28",
+        "groupId": "llama-3-70b",
+        "x": 190.8,
+        "y": 92.72,
+        "size": 27,
+        "score": 0.055,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-28",
+        "groupId": "llama-3-70b",
+        "x": 186.7,
+        "y": 91.67,
+        "size": 15,
+        "score": 0.149,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-28",
+        "groupId": "mistral-lg",
+        "x": 219.6,
+        "y": 93.48,
+        "size": 18,
+        "score": 0.025,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-28",
+        "groupId": "gemini-2-5",
+        "x": 251.9,
+        "y": 93.79,
+        "size": 23,
+        "score": 0.194,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-29",
+        "groupId": "gpt-4o",
+        "x": 316.3,
+        "y": 95.53,
+        "size": 22,
+        "score": 0.201,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-29",
+        "groupId": "mistral-lg",
+        "x": 223.4,
+        "y": 93.48,
+        "size": 13,
+        "score": 0.113,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-29",
+        "groupId": "gemini-2-5",
+        "x": 287.5,
+        "y": 92.12,
+        "size": 12,
+        "score": 0.231,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-30",
+        "groupId": "gpt-4o",
+        "x": 328.7,
+        "y": 92.45,
+        "size": 27,
+        "score": 0.137,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-30",
+        "groupId": "gpt-4o",
+        "x": 262.8,
+        "y": 93.74,
+        "size": 30,
+        "score": 0.207,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-30",
+        "groupId": "claude-4-7",
+        "x": 319.7,
+        "y": 94.86,
+        "size": 16,
+        "score": 0.222,
+        "anomaly": true
+      },
+      {
+        "date": "2026-03-30",
+        "groupId": "mistral-lg",
+        "x": 236.6,
+        "y": 92.63,
+        "size": 27,
+        "score": 0.086,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-30",
+        "groupId": "gemini-2-5",
+        "x": 283.8,
+        "y": 94.82,
+        "size": 26,
+        "score": 0.056,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-30",
+        "groupId": "gemini-2-5",
+        "x": 262.5,
+        "y": 94.06,
+        "size": 8,
+        "score": 0.082,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-31",
+        "groupId": "claude-4-7",
+        "x": 325.6,
+        "y": 95.53,
+        "size": 9,
+        "score": 0.14,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-31",
+        "groupId": "claude-4-7",
+        "x": 315.8,
+        "y": 96.85,
+        "size": 29,
+        "score": 0.12,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-31",
+        "groupId": "llama-3-70b",
+        "x": 203.9,
+        "y": 91.27,
+        "size": 32,
+        "score": 0.123,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-31",
+        "groupId": "mistral-lg",
+        "x": 215,
+        "y": 93.83,
+        "size": 14,
+        "score": 0.104,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-31",
+        "groupId": "mistral-lg",
+        "x": 241.6,
+        "y": 93.45,
+        "size": 17,
+        "score": 0.035,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-31",
+        "groupId": "gemini-2-5",
+        "x": 269.9,
+        "y": 92.78,
+        "size": 30,
+        "score": 0.057,
+        "anomaly": false
+      },
+      {
+        "date": "2026-03-31",
+        "groupId": "gemini-2-5",
+        "x": 273.6,
+        "y": 93.25,
+        "size": 21,
+        "score": 0.202,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-01",
+        "groupId": "claude-4-7",
+        "x": 278.1,
+        "y": 96.3,
+        "size": 31,
+        "score": 0.186,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-01",
+        "groupId": "claude-4-7",
+        "x": 308.1,
+        "y": 96.96,
+        "size": 18,
+        "score": 0.189,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-01",
+        "groupId": "llama-3-70b",
+        "x": 240.9,
+        "y": 91.41,
+        "size": 9,
+        "score": 0.275,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-01",
+        "groupId": "gemini-2-5",
+        "x": 249.3,
+        "y": 92.47,
+        "size": 16,
+        "score": 0.278,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-01",
+        "groupId": "gemini-2-5",
+        "x": 252.9,
+        "y": 92.22,
+        "size": 17,
+        "score": 0.223,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-02",
+        "groupId": "claude-4-7",
+        "x": 326.3,
+        "y": 96.15,
+        "size": 10,
+        "score": 0.251,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-02",
+        "groupId": "claude-4-7",
+        "x": 286.6,
+        "y": 97.18,
+        "size": 28,
+        "score": 0.044,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-02",
+        "groupId": "llama-3-70b",
+        "x": 186.1,
+        "y": 91.86,
+        "size": 29,
+        "score": 0.139,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-02",
+        "groupId": "mistral-lg",
+        "x": 266.9,
+        "y": 94.05,
+        "size": 29,
+        "score": 0.18,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-02",
+        "groupId": "mistral-lg",
+        "x": 285.3,
+        "y": 94.01,
+        "size": 12,
+        "score": 0.107,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-03",
+        "groupId": "gpt-4o",
+        "x": 314.2,
+        "y": 94.95,
+        "size": 10,
+        "score": 0.07,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-03",
+        "groupId": "claude-4-7",
+        "x": 291.6,
+        "y": 94.2,
+        "size": 13,
+        "score": 0.23,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-03",
+        "groupId": "claude-4-7",
+        "x": 355.6,
+        "y": 94.76,
+        "size": 9,
+        "score": 0.141,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-03",
+        "groupId": "llama-3-70b",
+        "x": 201.6,
+        "y": 91.02,
+        "size": 23,
+        "score": 0.238,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-03",
+        "groupId": "llama-3-70b",
+        "x": 204.1,
+        "y": 91.75,
+        "size": 11,
+        "score": 0.253,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-03",
+        "groupId": "mistral-lg",
+        "x": 219.1,
+        "y": 92.78,
+        "size": 27,
+        "score": 0.054,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-03",
+        "groupId": "gemini-2-5",
+        "x": 235,
+        "y": 93.09,
+        "size": 23,
+        "score": 0.146,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-03",
+        "groupId": "gemini-2-5",
+        "x": 276.7,
+        "y": 93.08,
+        "size": 30,
+        "score": 0.088,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-04",
+        "groupId": "gpt-4o",
+        "x": 292.9,
+        "y": 92.86,
+        "size": 29,
+        "score": 0.151,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-04",
+        "groupId": "gpt-4o",
+        "x": 325.7,
+        "y": 95.46,
+        "size": 22,
+        "score": 0.276,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-04",
+        "groupId": "claude-4-7",
+        "x": 339,
+        "y": 94.18,
+        "size": 22,
+        "score": 0.201,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-04",
+        "groupId": "claude-4-7",
+        "x": 278.7,
+        "y": 96.29,
+        "size": 18,
+        "score": 0.126,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-04",
+        "groupId": "mistral-lg",
+        "x": 278.8,
+        "y": 92.01,
+        "size": 11,
+        "score": 0.062,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-04",
+        "groupId": "gemini-2-5",
+        "x": 288,
+        "y": 94,
+        "size": 26,
+        "score": 0.167,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-05",
+        "groupId": "claude-4-7",
+        "x": 307.1,
+        "y": 96.09,
+        "size": 22,
+        "score": 0.207,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-05",
+        "groupId": "claude-4-7",
+        "x": 284.6,
+        "y": 95.44,
+        "size": 13,
+        "score": 0.082,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-05",
+        "groupId": "llama-3-70b",
+        "x": 219.1,
+        "y": 90.15,
+        "size": 25,
+        "score": 0.199,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-05",
+        "groupId": "gemini-2-5",
+        "x": 247.3,
+        "y": 94.63,
+        "size": 20,
+        "score": 0.277,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-06",
+        "groupId": "gpt-4o",
+        "x": 296.7,
+        "y": 92.94,
+        "size": 29,
+        "score": 0.03,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-06",
+        "groupId": "llama-3-70b",
+        "x": 208.5,
+        "y": 92.78,
+        "size": 21,
+        "score": 0.171,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-06",
+        "groupId": "mistral-lg",
+        "x": 282.2,
+        "y": 94.2,
+        "size": 32,
+        "score": 0.275,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-06",
+        "groupId": "mistral-lg",
+        "x": 237.6,
+        "y": 92.04,
+        "size": 29,
+        "score": 0.21,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-06",
+        "groupId": "gemini-2-5",
+        "x": 297.1,
+        "y": 94.75,
+        "size": 11,
+        "score": 0.16,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-07",
+        "groupId": "claude-4-7",
+        "x": 296.7,
+        "y": 94.16,
+        "size": 19,
+        "score": 0.089,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-07",
+        "groupId": "mistral-lg",
+        "x": 233.1,
+        "y": 91.95,
+        "size": 23,
+        "score": 0.049,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-07",
+        "groupId": "mistral-lg",
+        "x": 279.7,
+        "y": 92.37,
+        "size": 32,
+        "score": 0.045,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-08",
+        "groupId": "gpt-4o",
+        "x": 331.1,
+        "y": 94.33,
+        "size": 25,
+        "score": 0.101,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-08",
+        "groupId": "claude-4-7",
+        "x": 295.9,
+        "y": 96.24,
+        "size": 13,
+        "score": 0.023,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-08",
+        "groupId": "llama-3-70b",
+        "x": 202,
+        "y": 91.7,
+        "size": 21,
+        "score": 0.261,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-08",
+        "groupId": "gemini-2-5",
+        "x": 240.6,
+        "y": 91.84,
+        "size": 8,
+        "score": 0.123,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-09",
+        "groupId": "gpt-4o",
+        "x": 293.2,
+        "y": 92.43,
+        "size": 22,
+        "score": 0.068,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-09",
+        "groupId": "gpt-4o",
+        "x": 305,
+        "y": 93.94,
+        "size": 17,
+        "score": 0.095,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-09",
+        "groupId": "llama-3-70b",
+        "x": 226.6,
+        "y": 91.46,
+        "size": 14,
+        "score": 0.085,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-09",
+        "groupId": "gemini-2-5",
+        "x": 290.4,
+        "y": 93.27,
+        "size": 15,
+        "score": 0.245,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-10",
+        "groupId": "gpt-4o",
+        "x": 264.4,
+        "y": 94.6,
+        "size": 10,
+        "score": 0.229,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-10",
+        "groupId": "gemini-2-5",
+        "x": 278.5,
+        "y": 92.83,
+        "size": 10,
+        "score": 0.113,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-11",
+        "groupId": "gpt-4o",
+        "x": 295.8,
+        "y": 92.5,
+        "size": 25,
+        "score": 0.068,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-11",
+        "groupId": "gpt-4o",
+        "x": 260,
+        "y": 94.52,
+        "size": 11,
+        "score": 0.159,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-11",
+        "groupId": "claude-4-7",
+        "x": 336.9,
+        "y": 96.87,
+        "size": 25,
+        "score": 0.157,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-11",
+        "groupId": "llama-3-70b",
+        "x": 209,
+        "y": 92.04,
+        "size": 24,
+        "score": 0.139,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-11",
+        "groupId": "llama-3-70b",
+        "x": 237.2,
+        "y": 92.87,
+        "size": 12,
+        "score": 0.175,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-11",
+        "groupId": "mistral-lg",
+        "x": 275.1,
+        "y": 92.75,
+        "size": 24,
+        "score": 0.227,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-11",
+        "groupId": "mistral-lg",
+        "x": 240.4,
+        "y": 93.67,
+        "size": 17,
+        "score": 0.167,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-11",
+        "groupId": "gemini-2-5",
+        "x": 258.9,
+        "y": 94.76,
+        "size": 13,
+        "score": 0.183,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-12",
+        "groupId": "gpt-4o",
+        "x": 319.3,
+        "y": 92.87,
+        "size": 32,
+        "score": 0.198,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-12",
+        "groupId": "claude-4-7",
+        "x": 277.9,
+        "y": 95.4,
+        "size": 29,
+        "score": 0.067,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-12",
+        "groupId": "claude-4-7",
+        "x": 312.1,
+        "y": 96.11,
+        "size": 29,
+        "score": 0.065,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-12",
+        "groupId": "mistral-lg",
+        "x": 284.8,
+        "y": 91.5,
+        "size": 23,
+        "score": 0.168,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-12",
+        "groupId": "mistral-lg",
+        "x": 261.9,
+        "y": 92.74,
+        "size": 21,
+        "score": 0.089,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-12",
+        "groupId": "gemini-2-5",
+        "x": 246.1,
+        "y": 92.93,
+        "size": 16,
+        "score": 0.177,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-12",
+        "groupId": "gemini-2-5",
+        "x": 262.4,
+        "y": 92.17,
+        "size": 12,
+        "score": 0.168,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-13",
+        "groupId": "claude-4-7",
+        "x": 322.7,
+        "y": 94.36,
+        "size": 27,
+        "score": 0.092,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-13",
+        "groupId": "claude-4-7",
+        "x": 310,
+        "y": 95.97,
+        "size": 32,
+        "score": 0.213,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-13",
+        "groupId": "gemini-2-5",
+        "x": 290.9,
+        "y": 93.1,
+        "size": 15,
+        "score": 0.043,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-13",
+        "groupId": "gemini-2-5",
+        "x": 257.7,
+        "y": 94.79,
+        "size": 11,
+        "score": 0.243,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-14",
+        "groupId": "claude-4-7",
+        "x": 334.8,
+        "y": 97.18,
+        "size": 30,
+        "score": 0.025,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-14",
+        "groupId": "claude-4-7",
+        "x": 279.3,
+        "y": 96.08,
+        "size": 22,
+        "score": 0.02,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-14",
+        "groupId": "llama-3-70b",
+        "x": 233.7,
+        "y": 92.41,
+        "size": 14,
+        "score": 0.183,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-14",
+        "groupId": "gemini-2-5",
+        "x": 294.1,
+        "y": 92.49,
+        "size": 15,
+        "score": 0.278,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-15",
+        "groupId": "gpt-4o",
+        "x": 263.5,
+        "y": 93.17,
+        "size": 18,
+        "score": 0.028,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-15",
+        "groupId": "gpt-4o",
+        "x": 272.5,
+        "y": 93.58,
+        "size": 13,
+        "score": 0.059,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-15",
+        "groupId": "claude-4-7",
+        "x": 336.4,
+        "y": 94.9,
+        "size": 25,
+        "score": 0.105,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-15",
+        "groupId": "gemini-2-5",
+        "x": 261.1,
+        "y": 92.82,
+        "size": 21,
+        "score": 0.249,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-15",
+        "groupId": "gemini-2-5",
+        "x": 285.9,
+        "y": 91.89,
+        "size": 10,
+        "score": 0.253,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-16",
+        "groupId": "gpt-4o",
+        "x": 299,
+        "y": 93.72,
+        "size": 27,
+        "score": 0.21,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-16",
+        "groupId": "gpt-4o",
+        "x": 296.7,
+        "y": 94.32,
+        "size": 29,
+        "score": 0.134,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-16",
+        "groupId": "claude-4-7",
+        "x": 301,
+        "y": 95.37,
+        "size": 14,
+        "score": 0.179,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-16",
+        "groupId": "claude-4-7",
+        "x": 355.8,
+        "y": 96.83,
+        "size": 28,
+        "score": 0.057,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-16",
+        "groupId": "llama-3-70b",
+        "x": 196.8,
+        "y": 92.65,
+        "size": 16,
+        "score": 0.273,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-16",
+        "groupId": "llama-3-70b",
+        "x": 242.7,
+        "y": 91,
+        "size": 10,
+        "score": 0.058,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-16",
+        "groupId": "gemini-2-5",
+        "x": 252.3,
+        "y": 92.67,
+        "size": 23,
+        "score": 0.043,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-17",
+        "groupId": "claude-4-7",
+        "x": 280.1,
+        "y": 97.11,
+        "size": 18,
+        "score": 0.179,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-17",
+        "groupId": "llama-3-70b",
+        "x": 183.5,
+        "y": 91.22,
+        "size": 15,
+        "score": 0.223,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-17",
+        "groupId": "llama-3-70b",
+        "x": 179.5,
+        "y": 92.25,
+        "size": 13,
+        "score": 0.143,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-17",
+        "groupId": "mistral-lg",
+        "x": 289.2,
+        "y": 94.29,
+        "size": 19,
+        "score": 0.243,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-17",
+        "groupId": "mistral-lg",
+        "x": 260.8,
+        "y": 93.76,
+        "size": 21,
+        "score": 0.205,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-18",
+        "groupId": "gpt-4o",
+        "x": 282.1,
+        "y": 93.32,
+        "size": 29,
+        "score": 0.242,
+        "anomaly": true
+      },
+      {
+        "date": "2026-04-18",
+        "groupId": "gpt-4o",
+        "x": 316.1,
+        "y": 92.86,
+        "size": 9,
+        "score": 0.257,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-18",
+        "groupId": "claude-4-7",
+        "x": 329.3,
+        "y": 96.47,
+        "size": 11,
+        "score": 0.125,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-18",
+        "groupId": "llama-3-70b",
+        "x": 216.2,
+        "y": 89.87,
+        "size": 23,
+        "score": 0.183,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-18",
+        "groupId": "mistral-lg",
+        "x": 223.5,
+        "y": 91.19,
+        "size": 27,
+        "score": 0.193,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-18",
+        "groupId": "gemini-2-5",
+        "x": 297,
+        "y": 93.68,
+        "size": 28,
+        "score": 0.193,
+        "anomaly": false
+      },
+      {
+        "date": "2026-04-18",
+        "groupId": "gemini-2-5",
+        "x": 256.6,
+        "y": 94.77,
+        "size": 14,
+        "score": 0.06,
+        "anomaly": false
+      }
+    ]
+  },
+  "heatmaps": {},
+  "anomalies": [
+    {
+      "date": "2026-03-15",
+      "groupId": "llama-3-70b",
+      "group": "Llama 3 70B",
+      "type": "Latency spike",
+      "severity": "warning",
+      "value": 24.8
+    },
+    {
+      "date": "2026-03-16",
+      "groupId": "gemini-2-5",
+      "group": "Gemini 2.5",
+      "type": "Latency spike",
+      "severity": "critical",
+      "value": 27.8
+    },
+    {
+      "date": "2026-03-17",
+      "groupId": "gpt-4o",
+      "group": "GPT-4o",
+      "type": "Accuracy drop",
+      "severity": "warning",
+      "value": 23.8
+    },
+    {
+      "date": "2026-03-17",
+      "groupId": "claude-4-7",
+      "group": "Claude 4.7",
+      "type": "Accuracy drop",
+      "severity": "warning",
+      "value": 24.9
+    },
+    {
+      "date": "2026-03-18",
+      "groupId": "llama-3-70b",
+      "group": "Llama 3 70B",
+      "type": "Latency spike",
+      "severity": "critical",
+      "value": 27.5
+    },
+    {
+      "date": "2026-03-20",
+      "groupId": "llama-3-70b",
+      "group": "Llama 3 70B",
+      "type": "Accuracy drop",
+      "severity": "warning",
+      "value": 23.3
+    },
+    {
+      "date": "2026-03-21",
+      "groupId": "gpt-4o",
+      "group": "GPT-4o",
+      "type": "Accuracy drop",
+      "severity": "critical",
+      "value": 27.8
+    },
+    {
+      "date": "2026-03-21",
+      "groupId": "llama-3-70b",
+      "group": "Llama 3 70B",
+      "type": "Accuracy drop",
+      "severity": "warning",
+      "value": 24.4
+    },
+    {
+      "date": "2026-03-21",
+      "groupId": "gemini-2-5",
+      "group": "Gemini 2.5",
+      "type": "Latency spike",
+      "severity": "warning",
+      "value": 22.6
+    },
+    {
+      "date": "2026-03-22",
+      "groupId": "mistral-lg",
+      "group": "Mistral Large",
+      "type": "Accuracy drop",
+      "severity": "warning",
+      "value": 24
+    },
+    {
+      "date": "2026-03-24",
+      "groupId": "llama-3-70b",
+      "group": "Llama 3 70B",
+      "type": "Latency spike",
+      "severity": "warning",
+      "value": 23.7
+    },
+    {
+      "date": "2026-03-24",
+      "groupId": "mistral-lg",
+      "group": "Mistral Large",
+      "type": "Latency spike",
+      "severity": "critical",
+      "value": 25.8
+    },
+    {
+      "date": "2026-03-25",
+      "groupId": "claude-4-7",
+      "group": "Claude 4.7",
+      "type": "Accuracy drop",
+      "severity": "warning",
+      "value": 24.9
+    },
+    {
+      "date": "2026-03-27",
+      "groupId": "claude-4-7",
+      "group": "Claude 4.7",
+      "type": "Latency spike",
+      "severity": "warning",
+      "value": 23.7
+    },
+    {
+      "date": "2026-03-27",
+      "groupId": "gemini-2-5",
+      "group": "Gemini 2.5",
+      "type": "Latency spike",
+      "severity": "critical",
+      "value": 26.1
+    },
+    {
+      "date": "2026-03-28",
+      "groupId": "claude-4-7",
+      "group": "Claude 4.7",
+      "type": "Accuracy drop",
+      "severity": "warning",
+      "value": 22.4
+    },
+    {
+      "date": "2026-03-30",
+      "groupId": "claude-4-7",
+      "group": "Claude 4.7",
+      "type": "Accuracy drop",
+      "severity": "warning",
+      "value": 22.2
+    },
+    {
+      "date": "2026-04-01",
+      "groupId": "llama-3-70b",
+      "group": "Llama 3 70B",
+      "type": "Accuracy drop",
+      "severity": "critical",
+      "value": 27.5
+    },
+    {
+      "date": "2026-04-01",
+      "groupId": "gemini-2-5",
+      "group": "Gemini 2.5",
+      "type": "Accuracy drop",
+      "severity": "critical",
+      "value": 27.8
+    },
+    {
+      "date": "2026-04-04",
+      "groupId": "gpt-4o",
+      "group": "GPT-4o",
+      "type": "Latency spike",
+      "severity": "critical",
+      "value": 27.6
+    },
+    {
+      "date": "2026-04-05",
+      "groupId": "gemini-2-5",
+      "group": "Gemini 2.5",
+      "type": "Latency spike",
+      "severity": "critical",
+      "value": 27.7
+    },
+    {
+      "date": "2026-04-08",
+      "groupId": "llama-3-70b",
+      "group": "Llama 3 70B",
+      "type": "Latency spike",
+      "severity": "critical",
+      "value": 26.1
+    },
+    {
+      "date": "2026-04-09",
+      "groupId": "gemini-2-5",
+      "group": "Gemini 2.5",
+      "type": "Accuracy drop",
+      "severity": "warning",
+      "value": 24.5
+    },
+    {
+      "date": "2026-04-10",
+      "groupId": "gpt-4o",
+      "group": "GPT-4o",
+      "type": "Accuracy drop",
+      "severity": "warning",
+      "value": 22.9
+    },
+    {
+      "date": "2026-04-11",
+      "groupId": "mistral-lg",
+      "group": "Mistral Large",
+      "type": "Latency spike",
+      "severity": "warning",
+      "value": 22.7
+    },
+    {
+      "date": "2026-04-15",
+      "groupId": "gemini-2-5",
+      "group": "Gemini 2.5",
+      "type": "Latency spike",
+      "severity": "warning",
+      "value": 24.9
+    },
+    {
+      "date": "2026-04-15",
+      "groupId": "gemini-2-5",
+      "group": "Gemini 2.5",
+      "type": "Latency spike",
+      "severity": "critical",
+      "value": 25.3
+    },
+    {
+      "date": "2026-04-16",
+      "groupId": "llama-3-70b",
+      "group": "Llama 3 70B",
+      "type": "Latency spike",
+      "severity": "critical",
+      "value": 27.3
+    },
+    {
+      "date": "2026-04-17",
+      "groupId": "llama-3-70b",
+      "group": "Llama 3 70B",
+      "type": "Latency spike",
+      "severity": "warning",
+      "value": 22.3
+    },
+    {
+      "date": "2026-04-18",
+      "groupId": "gpt-4o",
+      "group": "GPT-4o",
+      "type": "Accuracy drop",
+      "severity": "warning",
+      "value": 24.2
+    }
+  ],
+  "kpi": {}
+}

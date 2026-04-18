@@ -1,16 +1,23 @@
 ---
-import '../styles/global.css';
+import '../styles/theme.css';
+import { paletteToCssVars, paletteToBackgroundImage } from '../lib/config-helpers';
+import { MODES, DEFAULT_MODE_ID } from '../config/modes';
 
 interface Props {
   title: string;
   description?: string;
+  modeId?: string;
 }
 
-const { title, description = 'Premium analytics dashboard for model performance, drift and anomaly detection.' } = Astro.props;
+const { title, description = 'Premium reusable analytics dashboard template system.', modeId = DEFAULT_MODE_ID } = Astro.props;
+const mode = MODES[modeId] ?? MODES[DEFAULT_MODE_ID];
+
+const styleVars = paletteToCssVars(mode.brand.palette);
+const bgImage = paletteToBackgroundImage(mode.brand.palette);
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" data-mode={mode.id} style={styleVars}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -27,6 +34,12 @@ const { title, description = 'Premium analytics dashboard for model performance,
     />
 
     <title>{title}</title>
+
+    <style is:global define:vars={{ bgImage }}>
+      body {
+        background-image: var(--bgImage);
+      }
+    </style>
   </head>
   <body class="min-h-screen">
     <slot />
