@@ -24,7 +24,12 @@ const generatedAt = payload
   : '';
 ---
 
-<Base title={`${mode.brand.productName} — Analytics`} modeId={mode.id} description={mode.description}>
+<Base
+  title={`${mode.brand.productName} — Analytics`}
+  modeId={mode.id}
+  description={mode.description}
+  canonical={`https://premium-dashboard.risesitelab.com/dashboard/${mode.id}/`}
+>
   <main class="mx-auto px-6 pb-24" style={`max-width:${mode.dashboard.maxWidth ?? 1320}px`}>
     <DashboardHeader
       client:load
