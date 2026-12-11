@@ -2,14 +2,27 @@
 import '../styles/theme.css';
 import { paletteToCssVars, paletteToBackgroundImage } from '../lib/config-helpers';
 import { MODES, DEFAULT_MODE_ID } from '../config/modes';
+import GsHead from '../components/gs/GsHead.astro';
+import GsStudioStyle from '../components/gs/GsStudioStyle.astro';
+import GsDemoBar from '../components/gs/GsDemoBar.astro';
 
 interface Props {
   title: string;
   description?: string;
   modeId?: string;
+  /** Absolute self-referencing canonical (non-home pages). */
+  canonical?: string;
+  /** Home page: title/description/canonical/OG/Twitter/JSON-LD come from the GrowthSite kit (GsHead). */
+  gsHome?: boolean;
 }
 
-const { title, description = 'Premium reusable analytics dashboard template system.', modeId = DEFAULT_MODE_ID } = Astro.props;
+const {
+  title,
+  description = 'Premium reusable analytics dashboard template system.',
+  modeId = DEFAULT_MODE_ID,
+  canonical,
+  gsHome = false,
+} = Astro.props;
 const mode = MODES[modeId] ?? MODES[DEFAULT_MODE_ID];
 
 const styleVars = paletteToCssVars(mode.brand.palette);
@@ -21,7 +34,6 @@ const bgImage = paletteToBackgroundImage(mode.brand.palette);
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content={description} />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#05060a" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -33,7 +45,20 @@ const bgImage = paletteToBackgroundImage(mode.brand.palette);
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
     />
 
-    <title>{title}</title>
+    {gsHome ? (
+      <GsHead />
+    ) : (
+      <>
+        <title>{title}</title>
+        <meta name="description" content={description} />
+        {canonical && <link rel="canonical" href={canonical} />}
+      </>
+    )}
+    <GsStudioStyle />
+    <!-- Demo Bar static fallback (gs.config.json bar.mode = "static"): the fixed pill covered the
+         first mode card on the home page at 1440x900 / 768x1024, so the bar renders as a one-line
+         strip at the end of the page (footer zone) instead. -->
+    <style is:inline>.gs-demo-bar{position:static;display:flex;width:max-content;max-width:calc(100% - 32px);margin:0 auto 24px}</style>
 
     <style is:global define:vars={{ bgImage }}>
       body {
@@ -43,5 +68,6 @@ const bgImage = paletteToBackgroundImage(mode.brand.palette);
   </head>
   <body class="min-h-screen">
     <slot />
+    <GsDemoBar />
   </body>
 </html>
