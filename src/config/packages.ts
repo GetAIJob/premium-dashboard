@@ -14,6 +14,8 @@ export interface Pkg {
   audience: string;
   summary: string;
   bullets: string[];
+  /** CTA button label (an arrow is appended in the markup). */
+  cta: string;
   recommended?: boolean;
 }
 
@@ -23,6 +25,7 @@ export const PACKAGES: Pkg[] = [
     name: 'Lite',
     priceLabel: 'From $1,200',
     descriptor: 'The MVP Launchpad',
+    cta: 'Start with Lite',
     audience: 'Ideal for founders validating a product or pitching investors who need clean, high-trust data presentation fast.',
     summary: 'One dashboard page · 4 KPIs · 2 charts · responsive · client branding.',
     bullets: ['1 page', '4 KPI cards', '2 charts', 'Light/dark', 'Brand palette swap'],
@@ -32,6 +35,7 @@ export const PACKAGES: Pkg[] = [
     name: 'Pro',
     priceLabel: 'From $2,500',
     descriptor: 'The Scale Engine',
+    cta: 'Choose Pro',
     audience: 'Built for established products that need deep user workflows and filtering states.',
     summary: '2-4 sections · multiple chart types · filters · animations · live-data ready.',
     bullets: ['Multi-section', 'Filter engine', 'Framer Motion', 'Mock or API adapter', 'Per-mode config'],
@@ -42,6 +46,7 @@ export const PACKAGES: Pkg[] = [
     name: 'Premium',
     priceLabel: 'From $4,500+',
     descriptor: 'The Flagship',
+    cta: 'Scope Premium',
     audience: 'Tailored for data-heavy platforms that need custom visualization and role-based views.',
     summary: 'Advanced viz · anomaly panels · forecasting-ready · investor-grade polish.',
     bullets: ['Drift + scatter', 'Anomaly insights', 'Forecast scaffold', 'Custom storytelling', 'White-label shell'],

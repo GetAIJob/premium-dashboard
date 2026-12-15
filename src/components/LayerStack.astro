@@ -1,0 +1,21 @@
+---
+/** Isometric stack icon: `layers` rhombus slabs (1 = Lite, 2 = Pro, 3 = Premium). Decorative. */
+interface Props { layers: 1 | 2 | 3 }
+const { layers } = Astro.props;
+const idx = Array.from({ length: layers }, (_, i) => i);
+---
+<svg aria-hidden="true" viewBox="0 0 28 28" class="size-7 shrink-0" fill="none">
+  {idx.map((i) => {
+    const y = 20 - i * 6 - (3 - layers) * 3;
+    const top = i === layers - 1;
+    return (
+      <g>
+        <path d={`M14 ${y - 6} L24 ${y - 1} L14 ${y + 4} L4 ${y - 1} Z`}
+          fill={top ? 'var(--color-accent-1)' : 'color-mix(in srgb, var(--color-accent-1) 35%, #0b0c12)'}
+          fill-opacity={top ? 0.95 : 0.9}
+          stroke="color-mix(in srgb, var(--color-accent-1) 70%, white)" stroke-width="0.9" stroke-linejoin="round" />
+        <path d={`M4 ${y - 1} L14 ${y + 4} L24 ${y - 1}`} stroke="rgb(255 255 255 / .28)" stroke-width="0.7" fill="none" />
+      </g>
+    );
+  })}
+</svg>

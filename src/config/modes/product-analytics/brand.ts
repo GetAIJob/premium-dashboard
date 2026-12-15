@@ -6,7 +6,7 @@ const brand: BrandConfig = {
   overline: 'Usage intelligence',
   headline: 'How your product is actually used',
   tagline: 'DAU · feature adoption · session depth · funnel drop-off — for product teams.',
-  statusLabel: 'preview',
+  statusLabel: 'live',
   palette: {
     accent1: '#a78bfa',
     accent2: '#f472b6',

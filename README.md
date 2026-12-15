@@ -12,8 +12,8 @@ One engine. Four verticals. Three tiers.
 
 - **AI / Model Performance** — accuracy · latency · tokens · error rate · drift · anomaly detection
 - **SaaS Revenue & Growth** — MRR · signups · trial conversion · churn · plan mix · cohort retention
-- **Product Analytics** — DAU · feature adoption · session depth · funnel drop-off (preview)
-- **Executive Overview** — revenue · growth · burn efficiency · NPS (preview)
+- **Product Analytics** — DAU · feature adoption · session depth · funnel drop-off
+- **Executive Overview** — revenue · growth · burn efficiency · NPS
 
 Each mode ships its own palette, metrics, sections and dataset. The engine is shared.
 
@@ -99,8 +99,8 @@ That's the whole adaptation workflow. See `CLAUDE.md` for the full contract.
 /                                  showcase landing
 /dashboard/ai-model-ops            AI Model Performance & Analytics
 /dashboard/saas-revenue            Revenue & Growth
-/dashboard/product-analytics       Product Analytics (preview)
-/dashboard/executive               Executive Overview (preview)
+/dashboard/product-analytics       Product Analytics
+/dashboard/executive               Executive Overview
 ```
 
 ---

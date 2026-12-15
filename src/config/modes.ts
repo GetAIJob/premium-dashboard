@@ -11,12 +11,12 @@ import saasBrand from './modes/saas-revenue/brand';
 import saasMetrics from './modes/saas-revenue/metrics';
 import saasDashboard from './modes/saas-revenue/dashboard';
 
-// Product Analytics (preview)
+// Product Analytics
 import paBrand from './modes/product-analytics/brand';
 import paMetrics from './modes/product-analytics/metrics';
 import paDashboard from './modes/product-analytics/dashboard';
 
-// Executive (preview)
+// Executive
 import execBrand from './modes/executive/brand';
 import execMetrics from './modes/executive/metrics';
 import execDashboard from './modes/executive/dashboard';
@@ -53,7 +53,7 @@ export const MODES: Record<string, Mode> = {
     dashboard: paDashboard,
     navigation: DEFAULT_NAVIGATION,
     dataKey: 'product-analytics',
-    status: 'preview',
+    status: 'live',
     description:
       'Product Analytics — DAU · feature adoption · session depth · funnel drop-off · activation funnel.',
   },
@@ -64,7 +64,7 @@ export const MODES: Record<string, Mode> = {
     dashboard: execDashboard,
     navigation: DEFAULT_NAVIGATION,
     dataKey: 'executive',
-    status: 'preview',
+    status: 'live',
     description:
       'Executive Overview — revenue · growth rate · burn efficiency · NPS in one calm view.',
   },
