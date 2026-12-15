@@ -1,0 +1,98 @@
+---
+/**
+ * Server-rendered text layer for a dashboard page. The charts live in a client-only island, so this
+ * block puts the page's real content (metric definitions, section list, data provenance and the
+ * links to the other modes) in the static HTML for crawlers, link previews and no-JS readers.
+ * Everything is read from the same mode config + payload the engine uses.
+ */
+import { MODES, MODE_ORDER } from '../../../config/modes';
+import { loadPayload } from '../../../data/adapters/json-adapter';
+import { sectionKind } from './chart-words';
+
+interface Props {
+  modeId: string;
+}
+const { modeId } = Astro.props;
+const mode = MODES[modeId];
+const payload = loadPayload(mode.dataKey);
+const sections = mode.dashboard.sections.filter((s) => s.type !== 'kpi-row');
+const groups = payload?.groups?.length ?? 0;
+const others = MODE_ORDER.filter((id) => id !== modeId).map((id) => MODES[id]);
+---
+
+<section class="mt-14 grid gap-10 lg:grid-cols-2 max-w-[1100px]" aria-label="About this dashboard">
+  <div>
+    <h2 class="text-[18px] font-semibold tracking-[-0.01em] text-(color:--color-text-1)">What this dashboard tracks</h2>
+    <dl class="mt-4 divide-y divide-(color:--color-border)">
+      {
+        mode.metrics.map((m) => (
+          <div class="py-3">
+            <dt class="text-[14px] font-medium text-(color:--color-text-1)">{m.label}</dt>
+            <dd class="text-[13px] text-(color:--color-text-2) mt-0.5 leading-relaxed">
+              {m.hint ?? `${m.group ?? 'Metric'} KPI shown with its change against the previous window.`}
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
+  </div>
+
+  <div>
+    <h2 class="text-[18px] font-semibold tracking-[-0.01em] text-(color:--color-text-1)">Sections</h2>
+    <ol class="mt-4 space-y-3 list-decimal pl-5 marker:text-(color:--color-text-3)">
+      <li class="text-[13px] text-(color:--color-text-2) leading-relaxed">
+        <span class="text-[14px] font-medium text-(color:--color-text-1)">KPI row</span> — {mode.metrics.length} metrics with change versus the previous window.
+      </li>
+      {
+        sections.map((s) => (
+          <li class="text-[13px] text-(color:--color-text-2) leading-relaxed">
+            <span class="text-[14px] font-medium text-(color:--color-text-1)">{s.title}</span>
+            {s.subtitle ? ` — ${s.subtitle}` : ''} <span class="text-(color:--color-text-3)">({sectionKind(s)})</span>
+          </li>
+        ))
+      }
+    </ol>
+    {
+      payload && (
+        <p class="mt-5 text-[12px] text-(color:--color-text-3) tabular">
+          Synthetic {payload.dateRange.days}-day sample data{groups > 0 ? ` · ${groups} groups` : ''}
+        </p>
+      )
+    }
+  </div>
+
+  <nav aria-label="Dashboard modes" class="lg:col-span-2 border-t border-(color:--color-border) pt-6">
+    <h2 class="text-[14px] font-semibold text-(color:--color-text-1)">Other modes</h2>
+    <ul class="mt-3 flex flex-wrap gap-x-2 gap-y-2">
+      <li>
+        <a
+          href={`/dashboard/${mode.id}/`}
+          aria-current="page"
+          class="inline-flex items-center min-h-9 px-3 rounded-full glass text-[13px] text-(color:--color-text-1)"
+        >
+          {mode.brand.productName}
+        </a>
+      </li>
+      {
+        others.map((m) => (
+          <li>
+            <a
+              href={`/dashboard/${m.id}/`}
+              class="inline-flex items-center min-h-9 px-3 rounded-full glass text-[13px] text-(color:--color-text-2) hover:text-(color:--color-text-1) hover:border-(color:--color-border-hi) transition-colors"
+            >
+              {m.brand.productName}
+            </a>
+          </li>
+        ))
+      }
+      <li>
+        <a
+          href="/"
+          class="inline-flex items-center min-h-9 px-3 rounded-full glass text-[13px] text-(color:--color-text-2) hover:text-(color:--color-text-1) hover:border-(color:--color-border-hi) transition-colors"
+        >
+          Template overview
+        </a>
+      </li>
+    </ul>
+  </nav>
+</section>

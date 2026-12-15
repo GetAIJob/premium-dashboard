@@ -2,8 +2,12 @@
 import Base from '../../layouts/Base.astro';
 import DashboardHeader from '../../components/dashboard/layout/DashboardHeader.tsx';
 import DashboardEngine from '../../components/dashboard/core/DashboardEngine.tsx';
+import DashboardStatic from '../../components/dashboard/static/DashboardStatic.astro';
+import DashboardSkeleton from '../../components/dashboard/static/DashboardSkeleton.astro';
 import EmptyState from '../../components/dashboard/states/EmptyState.tsx';
+import GsCredit from '../../components/gs/GsCredit.astro';
 import { MODES, MODE_ORDER } from '../../config/modes';
+import { DASHBOARD_SEO } from '../../config/seo';
 import { loadPayload } from '../../data/adapters/json-adapter';
 
 export function getStaticPaths() {
@@ -18,49 +22,46 @@ if (!mode) {
 }
 
 const payload = loadPayload(mode.dataKey);
+const rail = mode.dashboard.maxWidth ?? 1320;
 
 const generatedAt = payload
-  ? new Date(payload.generated).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+  ? new Date(payload.generated).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
   : '';
 ---
 
-<Base
-  title={`${mode.brand.productName} — Analytics`}
-  modeId={mode.id}
-  description={mode.description}
-  canonical={`https://premium-dashboard.risesitelab.com/dashboard/${mode.id}/`}
->
-  <main class="mx-auto px-6 pb-24" style={`max-width:${mode.dashboard.maxWidth ?? 1320}px`}>
-    <DashboardHeader
-      client:load
-      modeId={mode.id}
-      showModeSwitcher={mode.dashboard.showModeSwitcher ?? true}
-    />
+<Base title={`${mode.brand.productName} — Analytics`} modeId={mode.id} seo={DASHBOARD_SEO[mode.id]}>
+  <DashboardHeader
+    client:load
+    modeId={mode.id}
+    showModeSwitcher={mode.dashboard.showModeSwitcher ?? true}
+    maxWidth={rail}
+  />
 
-    <section class="mt-8">
+  <main id="main" class="mx-auto px-6 pb-16" style={`max-width:${rail}px`}>
+    <section class="mt-8" aria-labelledby="overview-title">
       <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
         <div class="min-w-0">
-          <p class="text-[11px] uppercase tracking-[0.18em] text-[--color-text-3]">Overview</p>
-          <h2 class="text-2xl sm:text-[28px] font-semibold tracking-[-0.01em] text-[--color-text-1] mt-1">
+          <p class="text-[11px] uppercase tracking-[0.18em] text-(color:--color-text-3)">Overview</p>
+          <h2 id="overview-title" class="text-2xl sm:text-[28px] font-semibold tracking-[-0.01em] text-(color:--color-text-1) mt-1">
             {mode.brand.headline}
           </h2>
-          <p class="text-[13px] text-[--color-text-2] max-w-[640px] mt-2 leading-relaxed">
+          <p class="text-[13px] text-(color:--color-text-2) max-w-[640px] mt-2 leading-relaxed">
             {mode.brand.tagline}
-            {generatedAt && <span class="text-[--color-text-3]"> · last build {generatedAt}</span>}
+            {generatedAt && <span class="text-(color:--color-text-3)"> · last build {generatedAt}</span>}
           </p>
         </div>
 
         {payload && (
-          <div class="flex items-center gap-4 text-[11px] text-[--color-text-3] tabular">
+          <div class="flex items-center gap-4 text-[11px] text-(color:--color-text-3) tabular">
             <div class="flex items-center gap-2">
-              <span class="size-1.5 rounded-full bg-[--color-ok] animate-pulse" />
+              <span aria-hidden="true" class="size-1.5 rounded-full bg-(--color-ok)" />
               <span>Stream {mode.brand.statusLabel}</span>
             </div>
-            <span>·</span>
+            <span aria-hidden="true">·</span>
             <span>{payload.dateRange.days} days</span>
             {payload.groups && payload.groups.length > 0 && (
               <>
-                <span>·</span>
+                <span aria-hidden="true">·</span>
                 <span>{payload.groups.length} groups</span>
               </>
             )}
@@ -69,7 +70,18 @@ const generatedAt = payload
       </div>
 
       {payload ? (
-        <DashboardEngine client:only="react" modeId={mode.id} />
+        <div id="dashboard-engine" aria-busy="true">
+          <DashboardEngine client:only="react" modeId={mode.id}>
+            <div slot="fallback">
+              <DashboardSkeleton modeId={mode.id} />
+              <noscript>
+                <p class="mt-4 text-[13px] text-(color:--color-text-2)">
+                  This dashboard needs JavaScript to draw its charts. The metrics it shows are listed below.
+                </p>
+              </noscript>
+            </div>
+          </DashboardEngine>
+        </div>
       ) : (
         <div class="glass rounded-2xl">
           <EmptyState
@@ -80,15 +92,19 @@ const generatedAt = payload
       )}
     </section>
 
-    <footer class="mt-16 pt-6 border-t border-[--color-border] flex flex-wrap items-center justify-between gap-3 text-[11px] text-[--color-text-3]">
+    <DashboardStatic modeId={mode.id} />
+  </main>
+
+  <footer class="mx-auto px-6 pb-8" style={`max-width:${rail}px`}>
+    <div class="pt-6 border-t border-(color:--color-border) flex flex-wrap items-center justify-between gap-3 text-[11px] text-(color:--color-text-3)">
       <div class="flex items-center gap-2">
-        <span class="size-1.5 rounded-full bg-[--color-accent-1]" />
+        <span aria-hidden="true" class="size-1.5 rounded-full bg-(--color-accent-1)" />
         <span>Observability · v2.0 · mode: {mode.id}</span>
       </div>
       <div class="tabular">
         {mode.status === 'preview' ? 'Preview mode · reference implementation' : 'All metrics synthetic · 90-day sample window'}
       </div>
-      <p class="text-[--color-text-2]">Built by <a href="https://risesitelab.com/" rel="noopener" class="text-[--color-text-1] hover:text-[--color-accent-1] transition-colors">GrowthSite</a></p>
-    </footer>
-  </main>
+      <p class="text-(color:--color-text-2)"><GsCredit linkClass="inline-block py-1.5 text-(color:--color-text-1) hover:text-(color:--color-accent-1) transition-colors" /></p>
+    </div>
+  </footer>
 </Base>

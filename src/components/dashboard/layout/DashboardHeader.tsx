@@ -7,29 +7,29 @@ import { MODES, MODE_ORDER } from '../../../config/modes';
 interface Props {
   modeId: string;
   showModeSwitcher?: boolean;
+  maxWidth?: number;
 }
 
-export default function DashboardHeader({ modeId, showModeSwitcher = true }: Props) {
+/** Full-width sticky banner (rendered OUTSIDE <main>); the inner rail matches the page width. */
+export default function DashboardHeader({ modeId, showModeSwitcher = true, maxWidth = 1320 }: Props) {
   const mode = MODES[modeId];
   const allModes = MODE_ORDER.map((id) => MODES[id]);
   if (!mode) return null;
   return (
-    <header className="sticky top-0 z-40 -mx-6 px-6 py-4 border-b border-[--color-border] backdrop-blur-xl bg-[--color-bg-base]/65">
-      <div className="flex flex-wrap items-center justify-between gap-4">
+    <header className="sticky top-0 z-40 border-b border-(color:--color-border) backdrop-blur-xl bg-(--color-bg-base)/65">
+      <div className="mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4" style={{ maxWidth }}>
         <div className="flex items-center gap-3 min-w-0">
           <div className="relative size-9 rounded-xl glass flex items-center justify-center shrink-0">
-            <Gauge className="size-4 text-[--color-accent-1]" strokeWidth={2} />
+            <Gauge aria-hidden="true" className="size-4 text-(color:--color-accent-1)" strokeWidth={2} />
             <div
-              aria-hidden
+              aria-hidden="true"
               className="absolute inset-0 rounded-xl"
               style={{ boxShadow: '0 0 24px -6px color-mix(in srgb, var(--color-accent-1) 45%, transparent)' }}
             />
           </div>
           <div className="min-w-0">
-            <p className="text-[11px] uppercase tracking-[0.18em] text-[--color-text-3]">
-              {mode.brand.overline}
-            </p>
-            <h1 className="text-[15px] sm:text-base font-medium tracking-[-0.01em] text-[--color-text-1] truncate">
+            <p className="text-[11px] uppercase tracking-[0.18em] text-(color:--color-text-3)">{mode.brand.overline}</p>
+            <h1 className="text-[15px] sm:text-base font-medium tracking-[-0.01em] text-(color:--color-text-1) truncate">
               {mode.brand.productName}
             </h1>
           </div>

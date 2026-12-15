@@ -1,0 +1,76 @@
+---
+/**
+ * Server-rendered placeholder shown until the client-only engine mounts. It mirrors the engine's
+ * grid, spans and section headers (same text, so line wraps match) so mounting does not shift the page.
+ * Static: no animation. Hidden from assistive tech (the engine container carries aria-busy).
+ */
+import { MODES } from '../../../config/modes';
+import { loadPayload } from '../../../data/adapters/json-adapter';
+import { windowSeries, filterByWindow, RANGE_DAYS } from '../../../lib/dashboard-utils';
+import type { Section } from '../../../config/types';
+
+interface Props {
+  modeId: string;
+}
+const { modeId } = Astro.props;
+const mode = MODES[modeId];
+const payload = loadPayload(mode.dataKey);
+// Anomaly rows shown by the engine at the default 30-day window (strip shows at most the last 6).
+const daily = payload ? windowSeries(payload.series.daily ?? [], RANGE_DAYS['30d']) : [];
+const hasHints = mode.metrics.some((m) => m.hint);
+const anomalyCount = payload ? filterByWindow(payload.anomalies ?? [], daily[0]?.date).length : 0;
+
+const SPAN: Record<string, string> = {
+  half: 'xl:col-span-3',
+  third: 'xl:col-span-2',
+  'two-thirds': 'xl:col-span-4',
+  full: 'xl:col-span-6',
+};
+
+/** Body heights measured from the mounted engine (see scripts notes in docs/portfolio/DAY4_REPORT.md). */
+function bodyHeight(s: Section): number {
+  if (s.type === 'chart') return s.chart.type === 'scatter-drift' ? 420 : 360;
+  if (s.type === 'insights') {
+    if (s.insightKey === 'alerts') return 136;
+    const rows = Math.min(6, anomalyCount);
+    return rows === 0 ? 92 : Math.round(28 + rows * 58.4);
+  }
+  return 0;
+}
+---
+
+<div aria-hidden="true" class="grid grid-cols-1 xl:grid-cols-6 gap-4 xl:gap-6" data-skeleton>
+  {
+    mode.dashboard.sections.map((s) =>
+      s.type === 'kpi-row' ? (
+        <div class={SPAN[s.span] ?? SPAN.full}>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {s.kpiIds.map(() => (
+              <div class="glass rounded-2xl p-5" style={`height:${hasHints ? 132.5 : 132}px`}>
+                <div class="h-3 w-24 bg-white/5 rounded" />
+                <div class="h-7 w-32 bg-white/5 rounded mt-4" />
+              </div>
+            ))}
+          </div>
+        </div>
+      ) : (
+        <div class={SPAN[s.span] ?? SPAN.full}>
+          <div class="glass rounded-2xl p-5 sm:p-6">
+            {(s.title || s.subtitle) && (
+              <div class="mb-5">
+                {s.title && (
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <p class="text-sm sm:text-[15px] font-medium tracking-[-0.005em] text-(color:--color-text-1)">{s.title}</p>
+                    {s.badge && <span class="text-[10px] uppercase tracking-[0.14em] px-2 py-0.5 border border-white/10 text-(color:--color-text-2)">{s.badge.label}</span>}
+                  </div>
+                )}
+                {s.subtitle && <p class="text-[12px] mt-1 leading-relaxed max-w-prose text-(color:--color-text-3)">{s.subtitle}</p>}
+              </div>
+            )}
+            <div class="w-full rounded-xl bg-white/[0.02]" style={`height:${bodyHeight(s)}px`} />
+          </div>
+        </div>
+      ),
+    )
+  }
+</div>
