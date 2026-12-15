@@ -1,9 +1,13 @@
+/** Solid tokens matching theme.css (--color-text-2 / --color-text-3) so SVG text keeps >= 4.5:1. */
+export const CHART_TEXT_2 = '#b4b6be';
+export const CHART_TEXT_3 = '#8e919a';
+
 export const CHART_AXIS = {
   tickLine: false,
   axisLine: false,
-  stroke: 'rgb(230,232,239,0.38)',
+  stroke: CHART_TEXT_3,
   tick: {
-    fill: 'rgb(230,232,239,0.5)',
+    fill: CHART_TEXT_3,
     fontSize: 11,
     fontFamily: 'var(--font-mono)',
   },
@@ -29,4 +33,26 @@ export function severityColor(score: number, brand: { accent1: string; accent2: 
   if (score < 0.18) return brand.accent1;
   if (score < 0.22) return brand.warn;
   return brand.danger;
+}
+
+export interface RadarDim {
+  key: string;
+  label: string;
+  invert?: boolean;
+}
+
+/** Normalise categorical rows to 0-100 per dimension (inverted dimensions flipped) for the radar. */
+export function toRadar(rows: Array<Record<string, unknown>>, dims: RadarDim[]) {
+  return dims.map((d) => {
+    const vals = rows.map((r) => Number(r[d.key]) || 0);
+    const min = Math.min(...vals);
+    const max = Math.max(...vals);
+    const span = Math.max(max - min, 0.0001);
+    const row: Record<string, number | string> = { dimension: d.label };
+    for (const r of rows) {
+      const norm = (((Number(r[d.key]) || 0) - min) / span) * 100;
+      row[String(r.id)] = +(d.invert ? 100 - norm : norm).toFixed(1);
+    }
+    return row;
+  });
 }

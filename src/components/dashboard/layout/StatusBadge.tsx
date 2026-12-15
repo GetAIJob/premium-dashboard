@@ -6,6 +6,7 @@ interface Props {
   showClock?: boolean;
 }
 
+/** Static status dot (no infinite CSS animation). The clock updates once a second but is hidden from AT. */
 export default function StatusBadge({ label = 'live', showClock = true }: Props) {
   const [now, setNow] = useState('');
   useEffect(() => {
@@ -26,14 +27,16 @@ export default function StatusBadge({ label = 'live', showClock = true }: Props)
 
   return (
     <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass">
-      <span className="relative flex items-center justify-center size-2">
-        <span className="absolute inline-flex size-2 rounded-full bg-[--color-ok] opacity-70 animate-ping" />
-        <span className="relative inline-flex size-1.5 rounded-full bg-[--color-ok]" />
-      </span>
-      <Activity className="size-3 text-[--color-text-2]" strokeWidth={2.25} />
-      <span className="text-[11px] tabular text-[--color-text-2]">
+      <span aria-hidden="true" className="inline-flex size-2 rounded-full bg-(--color-ok)" />
+      <Activity aria-hidden="true" className="size-3 text-(color:--color-text-2)" strokeWidth={2.25} />
+      <span className="text-[11px] tabular text-(color:--color-text-2)">
         {label}
-        {showClock && now ? ` · ${now}` : ''}
+        {showClock && (
+          <span aria-hidden="true" className="inline-block min-w-[10ch] whitespace-pre">
+            {' · '}
+            {now || '--:--:--'}
+          </span>
+        )}
       </span>
     </div>
   );

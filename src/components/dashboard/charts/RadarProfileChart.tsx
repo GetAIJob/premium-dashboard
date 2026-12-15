@@ -9,7 +9,9 @@ import {
   Tooltip,
 } from 'recharts';
 import type { CategoryRow } from '../../../config/types';
+import { toRadar, CHART_TEXT_2 } from '../../../lib/chart-helpers';
 import { useDashboard } from '../core/DashboardProvider';
+import { usePrefersReducedMotion } from '../../../lib/use-reduced-motion';
 
 interface Dim {
   key: string;
@@ -26,32 +28,9 @@ interface Props {
   options: Options;
 }
 
-function toRadar(rows: CategoryRow[], dims: Dim[]) {
-  const keys = dims.map((d) => d.key);
-  const extents: Record<string, { min: number; max: number; invert?: boolean }> = {};
-  for (const d of dims) {
-    const vals = rows.map((r) => Number(r[d.key]) || 0);
-    extents[d.key] = {
-      min: Math.min(...vals),
-      max: Math.max(...vals),
-      invert: d.invert,
-    };
-  }
-  return dims.map((d) => {
-    const row: Record<string, number | string> = { dimension: d.label };
-    const { min, max, invert } = extents[d.key];
-    const span = Math.max(max - min, 0.0001);
-    for (const r of rows) {
-      const raw = Number(r[d.key]) || 0;
-      const norm = ((raw - min) / span) * 100;
-      row[r.id] = +(invert ? 100 - norm : norm).toFixed(1);
-    }
-    return row;
-  });
-}
-
 export default function RadarProfileChart({ dataKey, options }: Props) {
   const { payload } = useDashboard();
+  const reduced = usePrefersReducedMotion();
   const rows = payload.categorical[dataKey] ?? [];
   const [activeId, setActiveId] = useState<string | null>(null);
   const radarData = useMemo(() => toRadar(rows, options.dimensions), [rows, options.dimensions]);
@@ -68,11 +47,12 @@ export default function RadarProfileChart({ dataKey, options }: Props) {
               key={r.id}
               onMouseEnter={() => setActiveId(r.id)}
               onMouseLeave={() => setActiveId(null)}
+              aria-pressed={active}
               onClick={() => setActiveId(active ? null : r.id)}
               className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border text-[11px] transition-colors ${
                 active
-                  ? 'border-[--color-border-hi] bg-white/5 text-[--color-text-1]'
-                  : 'border-[--color-border] text-[--color-text-2] hover:border-[--color-border-hi]'
+                  ? 'border-(color:--color-border-hi) bg-white/5 text-(color:--color-text-1)'
+                  : 'border-(color:--color-border) text-(color:--color-text-2) hover:border-(color:--color-border-hi)'
               }`}
             >
               <span className="size-2 rounded-full" style={{ background: r.color ?? '#7c5cff' }} />
@@ -82,12 +62,12 @@ export default function RadarProfileChart({ dataKey, options }: Props) {
         })}
       </div>
       <div className="flex-1 min-h-[300px]">
-        <ResponsiveContainer width="100%" height="100%">
+        <ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 640, height: 300 }}>
           <RadarChart data={radarData} margin={{ top: 10, right: 40, bottom: 10, left: 40 }}>
             <PolarGrid stroke="rgb(255,255,255,0.08)" />
             <PolarAngleAxis
               dataKey="dimension"
-              tick={{ fill: 'rgb(230,232,239,0.62)', fontSize: 11, fontFamily: 'var(--font-sans)' }}
+              tick={{ fill: CHART_TEXT_2, fontSize: 11, fontFamily: 'var(--font-sans)' }}
               stroke="rgb(255,255,255,0.12)"
             />
             <PolarRadiusAxis
@@ -103,17 +83,17 @@ export default function RadarProfileChart({ dataKey, options }: Props) {
                 if (!active || !rs?.length) return null;
                 return (
                   <div className="glass rounded-xl px-3 py-2 min-w-[160px]">
-                    <p className="text-[11px] uppercase tracking-[0.12em] text-[--color-text-3]">
+                    <p className="text-[11px] uppercase tracking-[0.12em] text-(color:--color-text-3)">
                       {label}
                     </p>
                     <div className="mt-1.5 space-y-1">
                       {rs.map((r: any) => (
                         <div key={r.dataKey} className="flex items-center justify-between gap-3">
-                          <span className="flex items-center gap-1.5 text-[11px] text-[--color-text-2]">
+                          <span className="flex items-center gap-1.5 text-[11px] text-(color:--color-text-2)">
                             <span className="size-2 rounded-full" style={{ background: r.color }} />
                             {r.name}
                           </span>
-                          <span className="text-[12px] tabular text-[--color-text-1]">
+                          <span className="text-[12px] tabular text-(color:--color-text-1)">
                             {Number(r.value).toFixed(0)}
                           </span>
                         </div>
@@ -135,7 +115,7 @@ export default function RadarProfileChart({ dataKey, options }: Props) {
                   fill={r.color ?? '#7c5cff'}
                   fillOpacity={0.08}
                   strokeOpacity={opacity}
-                  isAnimationActive
+                  isAnimationActive={!reduced}
                   animationDuration={900}
                 />
               );
@@ -149,7 +129,7 @@ export default function RadarProfileChart({ dataKey, options }: Props) {
 
 function EmptyRadar() {
   return (
-    <div className="flex-1 flex items-center justify-center text-[12px] text-[--color-text-3] min-h-[300px]">
+    <div className="flex-1 flex items-center justify-center text-[12px] text-(color:--color-text-3) min-h-[300px]">
       No comparison data available for this mode
     </div>
   );

@@ -10,7 +10,7 @@ export default function InsightPanel({ insightKey }: Props) {
   if (insightKey === 'alerts') return <AlertTimeline />;
   return (
     <div className="text-center py-6">
-      <p className="text-sm text-[--color-text-2]">No insight adapter for key "{insightKey}"</p>
+      <p className="text-sm text-(color:--color-text-2)">No insight adapter for key "{insightKey}"</p>
     </div>
   );
 }

@@ -44,7 +44,7 @@ export const MODES: Record<string, Mode> = {
     dataKey: 'saas-revenue',
     status: 'live',
     description:
-      'SaaS Revenue & Growth — MRR · new signups · trial conversion · logo churn · plan mix · cohort retention.',
+      'SaaS Revenue & Growth — MRR · new signups · trial conversion · monthly churn · plan mix · cohort retention.',
   },
   'product-analytics': {
     id: 'product-analytics',
@@ -55,7 +55,7 @@ export const MODES: Record<string, Mode> = {
     dataKey: 'product-analytics',
     status: 'preview',
     description:
-      'Product Analytics — DAU/WAU/MAU · feature adoption · session depth · funnel drop-off · usage heatmap.',
+      'Product Analytics — DAU · feature adoption · session depth · funnel drop-off · activation funnel.',
   },
   executive: {
     id: 'executive',
@@ -66,7 +66,7 @@ export const MODES: Record<string, Mode> = {
     dataKey: 'executive',
     status: 'preview',
     description:
-      'Executive Overview — revenue · growth · burn efficiency · NPS · reliability · forecast / risk summary.',
+      'Executive Overview — revenue · growth rate · burn efficiency · NPS in one calm view.',
   },
 };
 

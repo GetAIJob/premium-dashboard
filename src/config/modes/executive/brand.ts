@@ -5,7 +5,7 @@ const brand: BrandConfig = {
   productName: 'Executive Overview',
   overline: 'Boardroom view',
   headline: 'Signal for the room upstairs',
-  tagline: 'Revenue · growth · burn efficiency · NPS · forecast — one calm pane for strategic decisions.',
+  tagline: 'Revenue · growth · burn efficiency · NPS — one calm pane for strategic decisions.',
   statusLabel: 'preview',
   palette: {
     accent1: '#f59e0b',

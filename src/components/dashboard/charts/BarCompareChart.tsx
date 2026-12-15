@@ -2,6 +2,7 @@ import { Bar, BarChart, Cell, CartesianGrid, ResponsiveContainer, Tooltip, XAxis
 import { CHART_AXIS, CHART_GRID_STROKE } from '../../../lib/chart-helpers';
 import { formatValue, fmtCompact } from '../../../lib/formatters';
 import { useDashboard } from '../core/DashboardProvider';
+import { usePrefersReducedMotion } from '../../../lib/use-reduced-motion';
 import type { MetricFormatter } from '../../../config/types';
 
 interface Options {
@@ -17,11 +18,12 @@ interface Props {
 
 export default function BarCompareChart({ dataKey, options }: Props) {
   const { payload, mode } = useDashboard();
+  const reduced = usePrefersReducedMotion();
   const rows = payload.categorical[dataKey] ?? [];
 
   if (rows.length === 0) {
     return (
-      <div className="flex items-center justify-center min-h-[280px] text-[12px] text-[--color-text-3]">
+      <div className="flex items-center justify-center min-h-[280px] text-[12px] text-(color:--color-text-3)">
         No data available for this chart
       </div>
     );
@@ -31,7 +33,7 @@ export default function BarCompareChart({ dataKey, options }: Props) {
 
   return (
     <div className="flex-1 min-h-[300px] h-full">
-      <ResponsiveContainer width="100%" height="100%">
+      <ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 640, height: 300 }}>
         <BarChart
           data={rows}
           layout={horizontal ? 'vertical' : 'horizontal'}
@@ -71,8 +73,8 @@ export default function BarCompareChart({ dataKey, options }: Props) {
               const r = rs[0].payload;
               return (
                 <div className="glass rounded-xl px-3 py-2">
-                  <p className="text-[12px] font-medium text-[--color-text-1]">{r.label}</p>
-                  <p className="text-[11px] tabular text-[--color-text-2] mt-1">
+                  <p className="text-[12px] font-medium text-(color:--color-text-1)">{r.label}</p>
+                  <p className="text-[11px] tabular text-(color:--color-text-2) mt-1">
                     {formatValue(Number(r[options.valueKey]), options.format ?? 'compact')}
                   </p>
                 </div>
@@ -82,7 +84,7 @@ export default function BarCompareChart({ dataKey, options }: Props) {
           <Bar
             dataKey={options.valueKey}
             radius={[6, 6, 6, 6]}
-            isAnimationActive
+            isAnimationActive={!reduced}
             animationDuration={700}
           >
             {rows.map((r, i) => (

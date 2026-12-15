@@ -11,6 +11,7 @@ import {
 } from 'recharts';
 import type { MetricFormatter, ScatterPoint } from '../../../config/types';
 import { useDashboard } from '../core/DashboardProvider';
+import { usePrefersReducedMotion } from '../../../lib/use-reduced-motion';
 import { CHART_AXIS, CHART_GRID_STROKE, severityBucket } from '../../../lib/chart-helpers';
 import { formatValue, fmtDateShort } from '../../../lib/formatters';
 
@@ -54,6 +55,7 @@ function DriftDot(props: any) {
 
 export default function ScatterDriftChart({ dataKey, options = {} }: Props) {
   const { payload, mode, dailyWindowed } = useDashboard();
+  const reduced = usePrefersReducedMotion();
   const [activeId, setActiveId] = useState<string | null>(null);
   const raw = payload.scatter[dataKey] ?? [];
 
@@ -74,7 +76,7 @@ export default function ScatterDriftChart({ dataKey, options = {} }: Props) {
 
   if (raw.length === 0) {
     return (
-      <div className="flex items-center justify-center min-h-[300px] text-[12px] text-[--color-text-3]">
+      <div className="flex items-center justify-center min-h-[300px] text-[12px] text-(color:--color-text-3)">
         No scatter data available for this mode
       </div>
     );
@@ -83,16 +85,17 @@ export default function ScatterDriftChart({ dataKey, options = {} }: Props) {
   return (
     <div className="flex flex-col h-full">
       <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
-        <div className="text-[11px] text-[--color-text-3] tabular">
-          {points.length} pts · <span className="text-[--color-danger]">{anomalyCount} anomaly</span>
+        <div className="text-[11px] text-(color:--color-text-3) tabular">
+          {points.length} pts · <span className="text-(color:--color-danger)">{anomalyCount} anomaly</span>
         </div>
         <div className="flex flex-wrap items-center gap-1.5">
           <button
+            aria-pressed={activeId === null}
             onClick={() => setActiveId(null)}
             className={`px-2.5 py-1 rounded-full border text-[11px] transition-colors ${
               activeId === null
-                ? 'border-[--color-border-hi] bg-white/5 text-[--color-text-1]'
-                : 'border-[--color-border] text-[--color-text-2] hover:border-[--color-border-hi]'
+                ? 'border-(color:--color-border-hi) bg-white/5 text-(color:--color-text-1)'
+                : 'border-(color:--color-border) text-(color:--color-text-2) hover:border-(color:--color-border-hi)'
             }`}
           >
             All
@@ -102,11 +105,12 @@ export default function ScatterDriftChart({ dataKey, options = {} }: Props) {
             return (
               <button
                 key={g.id}
+                aria-pressed={active}
                 onClick={() => setActiveId(active ? null : g.id)}
                 className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border text-[11px] transition-colors ${
                   active
-                    ? 'border-[--color-border-hi] bg-white/5 text-[--color-text-1]'
-                    : 'border-[--color-border] text-[--color-text-2] hover:border-[--color-border-hi]'
+                    ? 'border-(color:--color-border-hi) bg-white/5 text-(color:--color-text-1)'
+                    : 'border-(color:--color-border) text-(color:--color-text-2) hover:border-(color:--color-border-hi)'
                 }`}
               >
                 <span className="size-2 rounded-full" style={{ background: g.color }} />
@@ -117,7 +121,7 @@ export default function ScatterDriftChart({ dataKey, options = {} }: Props) {
         </div>
       </div>
       <div className="flex-1 min-h-[320px]">
-        <ResponsiveContainer width="100%" height="100%">
+        <ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 640, height: 300 }}>
           <ScatterChart margin={{ top: 10, right: 10, bottom: 10, left: -4 }}>
             <CartesianGrid strokeDasharray="2 4" stroke={CHART_GRID_STROKE} />
             <XAxis
@@ -149,7 +153,7 @@ export default function ScatterDriftChart({ dataKey, options = {} }: Props) {
                 return (
                   <div className="glass rounded-xl px-3.5 py-2.5 min-w-[200px]">
                     <div className="flex items-center justify-between gap-3">
-                      <p className="text-[12px] font-medium text-[--color-text-1]">{label}</p>
+                      <p className="text-[12px] font-medium text-(color:--color-text-1)">{label}</p>
                       <span
                         className="text-[10px] tabular uppercase tracking-[0.12em] px-1.5 py-0.5 rounded"
                         style={{ background: `${color}22`, color }}
@@ -157,24 +161,24 @@ export default function ScatterDriftChart({ dataKey, options = {} }: Props) {
                         {sev}
                       </span>
                     </div>
-                    <p className="text-[10px] tabular text-[--color-text-3] mt-0.5">{fmtDateShort(p.date)}</p>
+                    <p className="text-[10px] tabular text-(color:--color-text-3) mt-0.5">{fmtDateShort(p.date)}</p>
                     <div className="mt-2 space-y-1">
                       <div className="flex justify-between text-[11px] tabular">
-                        <span className="text-[--color-text-3]">{options.xLabel ?? 'x'}</span>
-                        <span className="text-[--color-text-1]">{formatValue(p.x, options.xFormat ?? 'number')}</span>
+                        <span className="text-(color:--color-text-3)">{options.xLabel ?? 'x'}</span>
+                        <span className="text-(color:--color-text-1)">{formatValue(p.x, options.xFormat ?? 'number')}</span>
                       </div>
                       <div className="flex justify-between text-[11px] tabular">
-                        <span className="text-[--color-text-3]">{options.yLabel ?? 'y'}</span>
-                        <span className="text-[--color-text-1]">{formatValue(p.y, options.yFormat ?? 'number')}</span>
+                        <span className="text-(color:--color-text-3)">{options.yLabel ?? 'y'}</span>
+                        <span className="text-(color:--color-text-1)">{formatValue(p.y, options.yFormat ?? 'number')}</span>
                       </div>
                       {typeof p.score === 'number' && (
                         <div className="flex justify-between text-[11px] tabular">
-                          <span className="text-[--color-text-3]">Score</span>
+                          <span className="text-(color:--color-text-3)">Score</span>
                           <span style={{ color }}>{p.score.toFixed(3)}</span>
                         </div>
                       )}
                       {p.anomaly && (
-                        <div className="text-[10px] mt-1 text-[--color-danger] uppercase tracking-[0.12em]">
+                        <div className="text-[10px] mt-1 text-(color:--color-danger) uppercase tracking-[0.12em]">
                           ● Anomaly flagged
                         </div>
                       )}
@@ -186,7 +190,7 @@ export default function ScatterDriftChart({ dataKey, options = {} }: Props) {
             <Scatter
               data={points}
               shape={(p: any) => <DriftDot {...p} __palette={palette} />}
-              isAnimationActive
+              isAnimationActive={!reduced}
               animationDuration={600}
             />
           </ScatterChart>
