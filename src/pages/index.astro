@@ -6,7 +6,7 @@ import TiltCard from '../components/TiltCard';
 import LayerStack from '../components/LayerStack.astro';
 import GsCredit from '../components/gs/GsCredit.astro';
 import { MODES, MODE_ORDER } from '../config/modes';
-import { PACKAGES, PRICE_NOTE, STUDIO_URL } from '../config/packages';
+import { PACKAGES, PRICE_NOTE } from '../config/packages';
 import { ArrowUpRight, Layers, Sparkles } from 'lucide-react';
 
 const allModes = MODE_ORDER.map((id) => MODES[id]);
@@ -127,7 +127,7 @@ const LIVE = '/dashboard/ai-model-ops/';
               style={`background: radial-gradient(circle, ${m.brand.palette.accent1}, transparent 65%);`}
             >
             </div>
-            <div class="flex items-start justify-between gap-4 relative">
+            <div class="flex items-start justify-between gap-4">
               <div class="flex items-center gap-3">
                 <span
                   aria-hidden="true"
@@ -139,7 +139,7 @@ const LIVE = '/dashboard/ai-model-ops/';
                 <div>
                   <p class="text-[11px] uppercase tracking-[0.14em] text-(color:--color-text-3)">{m.brand.overline}</p>
                   <h3 class="text-[16px] font-medium text-(color:--color-text-1) mt-0.5">
-                    <a href={`/dashboard/${m.id}/`} class="after:absolute after:inset-0 after:content-[''] after:cursor-pointer rounded-2xl">
+                    <a href={`/dashboard/${m.id}/`} class="after:absolute after:inset-0 after:z-10 after:content-[''] after:cursor-pointer rounded-2xl">
                       {m.brand.productName}<span class="sr-only"> dashboard</span>
                     </a>
                   </h3>
@@ -222,7 +222,7 @@ const LIVE = '/dashboard/ai-model-ops/';
               </ul>
               <div class="mt-auto pt-6">
                 <a
-                  href={STUDIO_URL}
+                  href={pkg.ctaHref}
                   target="_blank"
                   rel="noopener"
                   class={`w-full inline-flex items-center justify-center gap-1.5 text-[13px] font-medium px-4 min-h-11 rounded-full transition-all duration-300 ${

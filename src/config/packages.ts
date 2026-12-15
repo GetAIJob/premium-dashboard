@@ -16,8 +16,13 @@ export interface Pkg {
   bullets: string[];
   /** CTA button label (an arrow is appended in the markup). */
   cta: string;
+  /** Studio contact deep link: pre-fills the #contact form (service, budget, project, tier). */
+  ctaHref: string;
   recommended?: boolean;
 }
+
+const contactLink = (budget: string, tier: string) =>
+  `https://risesitelab.com/?service=saas&budget=${budget}&project=premium-dashboard&tier=${tier}#contact`;
 
 export const PACKAGES: Pkg[] = [
   {
@@ -26,6 +31,7 @@ export const PACKAGES: Pkg[] = [
     priceLabel: 'From $1,200',
     descriptor: 'The MVP Launchpad',
     cta: 'Start with Lite',
+    ctaHref: contactLink('saas-mvp-growth', 'lite'),
     audience: 'Ideal for founders validating a product or pitching investors who need clean, high-trust data presentation fast.',
     summary: 'One dashboard page · 4 KPIs · 2 charts · responsive · client branding.',
     bullets: ['1 page', '4 KPI cards', '2 charts', 'Light/dark', 'Brand palette swap'],
@@ -36,6 +42,7 @@ export const PACKAGES: Pkg[] = [
     priceLabel: 'From $2,500',
     descriptor: 'The Scale Engine',
     cta: 'Choose Pro',
+    ctaHref: contactLink('saas-mvp-growth', 'pro'),
     audience: 'Built for established products that need deep user workflows and filtering states.',
     summary: '2-4 sections · multiple chart types · filters · animations · live-data ready.',
     bullets: ['Multi-section', 'Filter engine', 'Framer Motion', 'Mock or API adapter', 'Per-mode config'],
@@ -47,6 +54,7 @@ export const PACKAGES: Pkg[] = [
     priceLabel: 'From $4,500+',
     descriptor: 'The Flagship',
     cta: 'Scope Premium',
+    ctaHref: contactLink('saas-scale', 'premium'),
     audience: 'Tailored for data-heavy platforms that need custom visualization and role-based views.',
     summary: 'Advanced viz · anomaly panels · forecasting-ready · investor-grade polish.',
     bullets: ['Drift + scatter', 'Anomaly insights', 'Forecast scaffold', 'Custom storytelling', 'White-label shell'],
