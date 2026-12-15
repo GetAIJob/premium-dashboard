@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import GsCredit from '../components/gs/GsCredit.astro';
+import { MODES, MODE_ORDER } from '../config/modes';
 ---
 
 <Base
@@ -7,28 +9,37 @@ import Base from '../layouts/Base.astro';
   description="The page you are looking for does not exist. Head back to the Observability analytics template home page."
   modeId="ai-model-ops"
 >
-  <main class="mx-auto max-w-[1320px] px-6 pb-24">
+  <main id="main" class="mx-auto max-w-[1320px] px-6 pb-24">
     <section class="min-h-[70vh] flex flex-col items-center justify-center text-center">
-      <p class="text-[11px] uppercase tracking-[0.18em] text-[--color-text-2]">Error 404</p>
-      <h1 class="text-[40px] sm:text-[56px] leading-[1.02] font-semibold tracking-[-0.02em] text-[--color-text-1] mt-4">
+      <p class="text-[11px] uppercase tracking-[0.18em] text-(color:--color-text-2)">Error 404</p>
+      <h1 class="text-[40px] sm:text-[56px] leading-[1.02] font-semibold tracking-[-0.02em] text-(color:--color-text-1) mt-4">
         Page not found
       </h1>
-      <p class="text-[15px] text-[--color-text-2] mt-5 leading-relaxed max-w-[520px]">
+      <p class="text-[15px] text-(color:--color-text-2) mt-5 leading-relaxed max-w-[520px]">
         This page does not exist or has moved.
       </p>
       <a
         href="/"
-        class="mt-8 inline-flex items-center gap-1.5 text-[13px] px-4 py-2.5 rounded-full glass text-[--color-text-1] hover:border-[--color-border-hi] transition-colors"
+        class="mt-8 inline-flex items-center gap-1.5 text-[13px] px-4 py-2.5 rounded-full glass text-(color:--color-text-1) hover:border-(color:--color-border-hi) transition-colors"
       >
         Back to Observability
       </a>
+      <ul class="mt-6 flex flex-wrap justify-center gap-2">
+        {MODE_ORDER.map((id) => (
+          <li>
+            <a href={`/dashboard/${id}/`} class="inline-flex items-center min-h-9 px-3 rounded-full glass text-[13px] text-(color:--color-text-2) hover:text-(color:--color-text-1) transition-colors">{MODES[id].brand.productName}</a>
+          </li>
+        ))}
+      </ul>
     </section>
-    <footer class="pt-6 border-t border-[--color-border] flex flex-wrap items-center justify-between gap-3 text-[11px] text-[--color-text-3]">
+  </main>
+  <footer class="mx-auto max-w-[1320px] px-6 pb-8">
+    <div class="pt-6 border-t border-(color:--color-border) flex flex-wrap items-center justify-between gap-3 text-[11px] text-(color:--color-text-3)">
       <div class="flex items-center gap-2">
-        <span class="size-1.5 rounded-full bg-[--color-accent-1]" />
+        <span class="size-1.5 rounded-full bg-(--color-accent-1)" />
         <span>Observability · reusable analytics template</span>
       </div>
-      <p class="text-[--color-text-2]">Built by <a href="https://risesitelab.com/" rel="noopener" class="text-[--color-text-1] hover:text-[--color-accent-1] transition-colors">GrowthSite</a></p>
-    </footer>
-  </main>
+      <p class="text-(color:--color-text-2)"><GsCredit linkClass="inline-block py-1.5 text-(color:--color-text-1) hover:text-(color:--color-accent-1) transition-colors" /></p>
+    </div>
+  </footer>
 </Base>

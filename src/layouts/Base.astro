@@ -2,6 +2,7 @@
 import '../styles/theme.css';
 import { paletteToCssVars, paletteToBackgroundImage } from '../lib/config-helpers';
 import { MODES, DEFAULT_MODE_ID } from '../config/modes';
+import { dashboardJsonLd, SITE_NAME, type PageSeo } from '../config/seo';
 import GsHead from '../components/gs/GsHead.astro';
 import GsStudioStyle from '../components/gs/GsStudioStyle.astro';
 import GsDemoBar from '../components/gs/GsDemoBar.astro';
@@ -10,8 +11,8 @@ interface Props {
   title: string;
   description?: string;
   modeId?: string;
-  /** Absolute self-referencing canonical (non-home pages). */
-  canonical?: string;
+  /** Per-page metadata from src/config/seo.ts (dashboard pages). */
+  seo?: PageSeo;
   /** Home page: title/description/canonical/OG/Twitter/JSON-LD come from the GrowthSite kit (GsHead). */
   gsHome?: boolean;
 }
@@ -20,7 +21,7 @@ const {
   title,
   description = 'Premium reusable analytics dashboard template system.',
   modeId = DEFAULT_MODE_ID,
-  canonical,
+  seo,
   gsHome = false,
 } = Astro.props;
 const mode = MODES[modeId] ?? MODES[DEFAULT_MODE_ID];
@@ -33,25 +34,44 @@ const bgImage = paletteToBackgroundImage(mode.brand.palette);
 <html lang="en" data-mode={mode.id} style={styleVars}>
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#05060a" />
+    <meta name="robots" content="index, follow" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    />
+    <!-- Fonts are self-hosted (latin subsets, font-display: swap): no render-blocking or third-party font request. -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/jetbrains-mono-latin.woff2" crossorigin />
 
     {gsHome ? (
       <GsHead />
+    ) : seo ? (
+      <>
+        <title>{seo.title}</title>
+        <meta name="description" content={seo.description} />
+        <link rel="canonical" href={seo.canonical} />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content={SITE_NAME} />
+        <meta property="og:locale" content="en_US" />
+        <meta property="og:url" content={seo.canonical} />
+        <meta property="og:title" content={seo.title} />
+        <meta property="og:description" content={seo.description} />
+        <meta property="og:image" content={seo.ogImage} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={seo.ogImageAlt} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={seo.title} />
+        <meta name="twitter:description" content={seo.description} />
+        <meta name="twitter:image" content={seo.ogImage} />
+        <meta name="twitter:image:alt" content={seo.ogImageAlt} />
+        <script type="application/ld+json" is:inline set:html={dashboardJsonLd(seo)} />
+      </>
     ) : (
       <>
         <title>{title}</title>
         <meta name="description" content={description} />
-        {canonical && <link rel="canonical" href={canonical} />}
       </>
     )}
     <GsStudioStyle />
@@ -67,6 +87,7 @@ const bgImage = paletteToBackgroundImage(mode.brand.palette);
     </style>
   </head>
   <body class="min-h-screen">
+    <a class="skip-link" href="#main">Skip to content</a>
     <slot />
     <GsDemoBar />
   </body>

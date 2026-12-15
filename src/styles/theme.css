@@ -1,5 +1,39 @@
 @import 'tailwindcss';
 
+/* Self-hosted latin subsets (same families and weights as before; no third-party font request). */
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-latin.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/jetbrains-mono-latin.woff2') format('woff2');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Metric-matched local fallback so the non-blocking webfont swap does not shift layout. */
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial'), local('Helvetica Neue'), local('Helvetica');
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.5%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'JetBrains Mono Fallback';
+  src: local('Consolas'), local('Menlo'), local('Courier New');
+  size-adjust: 100%;
+  ascent-override: 102%;
+  descent-override: 30%;
+  line-gap-override: 0%;
+}
+
 @theme {
   --color-bg-base: #05060a;
   --color-bg-elev: #0a0c13;
@@ -11,8 +45,8 @@
   --color-border-hi: rgb(255 255 255 / 0.12);
 
   --color-text-1: #e6e8ef;
-  --color-text-2: rgb(230 232 239 / 0.62);
-  --color-text-3: rgb(230 232 239 / 0.38);
+  --color-text-2: #b4b6be;
+  --color-text-3: #8e919a;
 
   --color-accent-1: #7c5cff;
   --color-accent-2: #22d3ee;
@@ -20,8 +54,8 @@
   --color-warn: #f59e0b;
   --color-danger: #f87171;
 
-  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+  --font-sans: 'Inter', 'Inter Fallback', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'JetBrains Mono Fallback', ui-monospace, 'SF Mono', monospace;
 
   --radius-card: 16px;
   --radius-input: 10px;
@@ -40,6 +74,34 @@
   body {
     min-height: 100vh;
     background-attachment: fixed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent-2);
+    outline-offset: 2px;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: 16px;
+    top: -64px;
+    z-index: 100;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: var(--color-bg-elev);
+    color: var(--color-text-1);
+    border: 1px solid var(--color-border-hi);
+    font-size: 13px;
+  }
+  .skip-link:focus { top: 12px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html:focus-within { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
   }
 
   *::selection {
