@@ -236,7 +236,7 @@ Edit only `brand.ts`. Palette + product name + tagline + status label. Zero othe
 
 The template scales to tiers via **config trimming**, not code forks:
 
-### Lite (~Starter tier client)
+### Lite (entry-tier client)
 - Trim `sections` to `['kpis', 'hero-chart']`
 - Remove `showModeSwitcher` from header
 - Reduce `rangePresets` to `['7d', '30d']`

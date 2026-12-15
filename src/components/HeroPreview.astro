@@ -1,0 +1,72 @@
+---
+/**
+ * Static, zero-JS hero preview built at build time from the ai-model-ops mock dataset:
+ * an area line of the accuracy series (last 30 days) and three KPI chips with the same values the
+ * live dashboard shows for that window.
+ */
+import { MODES } from '../config/modes';
+import { loadPayload } from '../data/adapters/json-adapter';
+import { recomputeKpi, windowSeries } from '../lib/dashboard-utils';
+import { formatValue } from '../lib/formatters';
+
+const mode = MODES['ai-model-ops'];
+const payload = loadPayload(mode.dataKey)!;
+const DAYS = 30;
+const daily = windowSeries(payload.series.daily, DAYS);
+const kpi = recomputeKpi(payload, mode.metrics, DAYS, 'daily');
+const chips = ['accuracy', 'latency', 'errorRate'].map((id) => {
+  const m = mode.metrics.find((x) => x.id === id)!;
+  return { label: m.label, value: formatValue(kpi[id].value, m.format) };
+});
+
+const W = 560;
+const H = 190;
+const PAD = 10;
+const vals = daily.map((d) => Number(d.accuracy));
+const min = Math.min(...vals);
+const max = Math.max(...vals);
+const span = Math.max(max - min, 0.0001);
+const pts = vals.map((v, i) => [
+  +(PAD + (i * (W - PAD * 2)) / (vals.length - 1)).toFixed(1),
+  +(H - PAD - ((v - min) / span) * (H - PAD * 2)).toFixed(1),
+]);
+const line = pts.map((p) => p.join(',')).join(' ');
+const area = `${PAD},${H} ${line} ${W - PAD},${H}`;
+const last = pts[pts.length - 1];
+const label = `Preview of the AI model operations dashboard: accuracy trend over the last ${DAYS} days and three KPIs, ${chips
+  .map((c) => `${c.label} ${c.value}`)
+  .join(', ')}`;
+---
+
+<div role="img" aria-label={label} class="glass glass-hi rounded-2xl p-5 w-full max-w-[520px] ml-auto">
+  <div aria-hidden="true">
+    <div class="flex items-center justify-between">
+      <span class="text-[11px] uppercase tracking-[0.14em] text-(color:--color-text-3)">Model accuracy · {DAYS}d</span>
+      <span class="inline-flex items-center gap-1.5 text-[11px] text-(color:--color-text-2)">
+        <span class="size-1.5 rounded-full bg-(--color-ok)"></span>live
+      </span>
+    </div>
+    <svg viewBox={`0 0 ${W} ${H}`} class="w-full h-auto mt-4" preserveAspectRatio="none" focusable="false">
+      <defs>
+        <linearGradient id="hp-fill" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0%" stop-color="var(--color-accent-2)" stop-opacity="0.35"></stop>
+          <stop offset="100%" stop-color="var(--color-accent-2)" stop-opacity="0"></stop>
+        </linearGradient>
+      </defs>
+      {[0.25, 0.5, 0.75].map((f) => <line x1="0" x2={W} y1={H * f} y2={H * f} stroke="rgb(255 255 255 / 0.06)" stroke-dasharray="2 4"></line>)}
+      <polygon points={area} fill="url(#hp-fill)"></polygon>
+      <polyline points={line} fill="none" stroke="var(--color-accent-2)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></polyline>
+      <circle cx={last[0]} cy={last[1]} r="4" fill="var(--color-accent-2)" stroke="#05060a" stroke-width="2"></circle>
+    </svg>
+    <div class="grid grid-cols-3 gap-2 mt-4">
+      {
+        chips.map((c) => (
+          <div class="rounded-xl border border-(color:--color-border) bg-white/[0.03] px-3 py-2">
+            <p class="text-[10px] uppercase tracking-[0.12em] text-(color:--color-text-3) truncate">{c.label}</p>
+            <p class="text-[15px] tabular font-semibold text-(color:--color-text-1) mt-0.5">{c.value}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</div>

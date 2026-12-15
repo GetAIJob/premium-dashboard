@@ -1,83 +1,74 @@
 ---
 import Base from '../layouts/Base.astro';
+import HeroPreview from '../components/HeroPreview.astro';
+import AboutBuild from '../components/AboutBuild.astro';
+import GsCredit from '../components/gs/GsCredit.astro';
 import { MODES, MODE_ORDER } from '../config/modes';
+import { PACKAGES, PRICE_NOTE, CONTACT_URL } from '../config/packages';
 import { ArrowUpRight, Layers, Package, Sparkles } from 'lucide-react';
 
 const allModes = MODE_ORDER.map((id) => MODES[id]);
-
-const packages = [
-  {
-    tier: 'Lite',
-    price: 'Starter',
-    summary: 'One dashboard page · 4 KPIs · 2 charts · responsive · client branding.',
-    bullets: ['1 page', '4 KPI cards', '2 charts', 'Light/dark', 'Brand palette swap'],
-  },
-  {
-    tier: 'Pro',
-    price: 'Growth',
-    summary: '2-4 sections · multiple chart types · filters · animations · live-data ready.',
-    bullets: ['Multi-section', 'Filter engine', 'Framer Motion', 'Mock or API adapter', 'Per-mode config'],
-    recommended: true,
-  },
-  {
-    tier: 'Premium',
-    price: 'Enterprise',
-    summary: 'Advanced viz · anomaly panels · forecasting-ready · investor-grade polish.',
-    bullets: ['Drift + scatter', 'Anomaly insights', 'Forecast scaffold', 'Custom storytelling', 'White-label shell'],
-  },
-];
+const LIVE = '/dashboard/ai-model-ops/';
 ---
 
+
 <Base title="Premium Analytics Template System" modeId="ai-model-ops" gsHome>
-  <main class="mx-auto max-w-[1320px] px-6 pb-24">
-    <!-- Top bar -->
-    <nav class="flex items-center justify-between py-6">
+  <header class="mx-auto max-w-[1320px] px-6">
+    <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 py-4 sm:py-5">
       <div class="flex items-center gap-3">
         <div class="relative size-9 rounded-xl glass flex items-center justify-center">
-          <Sparkles className="size-4 text-[--color-accent-1]" strokeWidth={2.25} />
+          <Sparkles aria-hidden="true" className="size-4 text-(color:--color-accent-1)" strokeWidth={2.25} />
           <div
-            aria-hidden
+            aria-hidden="true"
             class="absolute inset-0 rounded-xl"
             style="box-shadow: 0 0 24px -6px color-mix(in srgb, var(--color-accent-1) 45%, transparent)"
-          />
+          >
+          </div>
         </div>
         <div class="leading-tight">
-          <p class="text-[11px] uppercase tracking-[0.18em] text-[--color-text-3]">Template system</p>
-          <h1 class="text-[15px] font-medium text-[--color-text-1]">Observability · Reusable Analytics</h1>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-(color:--color-text-3)">Template system</p>
+          <p class="text-[15px] font-medium text-(color:--color-text-1)">Observability<span class="hidden min-[420px]:inline"> · Reusable Analytics</span></p>
         </div>
       </div>
-      <a
-        href="/dashboard/ai-model-ops"
-        class="hidden sm:inline-flex items-center gap-1.5 text-[12px] px-3 py-1.5 rounded-full glass hover:border-[--color-border-hi] transition-colors text-[--color-text-1]"
-      >
-        Live demo
-        <ArrowUpRight className="size-3.5" strokeWidth={2.25} />
-      </a>
-    </nav>
+      <nav aria-label="Primary" class="flex items-center gap-1 sm:gap-2 text-[12px]">
+        <a href="#modes" class="inline-flex items-center min-h-11 px-2.5 text-(color:--color-text-2) hover:text-(color:--color-text-1) transition-colors">Modes</a>
+        <a href="#packages" class="inline-flex items-center min-h-11 px-2.5 text-(color:--color-text-2) hover:text-(color:--color-text-1) transition-colors">Packages</a>
+        <a
+          href={LIVE}
+          class="inline-flex items-center gap-1.5 min-h-11 px-3.5 rounded-full glass hover:border-(color:--color-border-hi) transition-colors text-(color:--color-text-1)"
+        >
+          Live demo
+          <ArrowUpRight aria-hidden="true" className="size-3.5" strokeWidth={2.25} />
+        </a>
+      </nav>
+    </div>
+  </header>
 
+  <main id="main" class="mx-auto max-w-[1320px] px-6 pb-16">
     <!-- Hero -->
-    <section class="pt-6 sm:pt-10 pb-12">
+    <section class="pt-4 sm:pt-6 pb-12">
+      <div class="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,520px)] gap-10 items-center">
       <div class="max-w-[780px]">
-        <span class="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.14em] px-2 py-1 rounded-full glass text-[--color-text-2]">
-          <span class="size-1.5 rounded-full bg-[--color-accent-1]" />
+        <span class="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.14em] px-2 py-1 rounded-full glass text-(color:--color-text-2)">
+          <span class="size-1.5 rounded-full bg-(--color-accent-1)" />
           Reusable premium analytics
         </span>
-        <h2 class="text-[40px] sm:text-[56px] leading-[1.02] font-semibold tracking-[-0.02em] text-[--color-text-1] mt-5">
+        <h1 class="text-[40px] sm:text-[56px] leading-[1.02] font-semibold tracking-[-0.02em] text-(color:--color-text-1) mt-5">
           One engine.
           <br />
           <span
             style="background: linear-gradient(90deg, var(--color-accent-1), var(--color-accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent;"
             >Every dashboard you need.</span
           >
-        </h2>
-        <p class="text-[15px] text-[--color-text-2] mt-5 leading-relaxed max-w-[620px]">
+        </h1>
+        <p class="text-[15px] text-(color:--color-text-2) mt-5 leading-relaxed max-w-[620px]">
           A config-driven analytics layer for AI ops, SaaS, product and executive teams. Rebrand in minutes,
           swap metrics in one file, ship client-grade dashboards without re-engineering.
         </p>
         <div class="mt-7 flex flex-wrap items-center gap-3">
           <a
-            href="/dashboard/ai-model-ops"
-            class="inline-flex items-center gap-1.5 text-[13px] px-4 py-2.5 rounded-full text-[--color-text-1]"
+            href={LIVE}
+            class="inline-flex items-center gap-1.5 text-[13px] px-4 min-h-11 rounded-full text-(color:--color-text-1)"
             style="background: linear-gradient(180deg, color-mix(in srgb, var(--color-accent-1) 28%, transparent), color-mix(in srgb, var(--color-accent-1) 14%, transparent)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-accent-1) 35%, transparent), 0 8px 32px -12px var(--color-accent-1);"
           >
             Explore live modes
@@ -85,25 +76,27 @@ const packages = [
           </a>
           <a
             href="#modes"
-            class="inline-flex items-center gap-1.5 text-[13px] px-4 py-2.5 rounded-full glass text-[--color-text-2] hover:text-[--color-text-1] hover:border-[--color-border-hi] transition-colors"
+            class="inline-flex items-center gap-1.5 text-[13px] px-4 min-h-11 rounded-full glass text-(color:--color-text-2) hover:text-(color:--color-text-1) hover:border-(color:--color-border-hi) transition-colors"
           >
             View modes
           </a>
         </div>
       </div>
+      <div class="hidden lg:block"><HeroPreview /></div>
+      </div>
 
       <!-- Strip: differentiators -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mt-12">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-x-3 sm:gap-x-4 gap-y-3 sm:gap-y-4 mt-10">
         {[
           { k: 'Modes', v: '4', h: 'AI · SaaS · Product · Exec' },
           { k: 'Charts', v: '7', h: 'Area · Radar · Scatter · Bar · Donut · Heatmap · Timeline' },
-          { k: 'KPI cards', v: '∞', h: 'Declared in config/metrics.ts' },
+          { k: 'KPI cards', v: 'Config', h: 'Declared in config, not code' },
           { k: 'Setup', v: '4 files', h: 'brand · metrics · dashboard · data' },
         ].map(({ k, v, h }) => (
-          <div class="glass rounded-2xl p-4">
-            <p class="text-[10px] uppercase tracking-[0.14em] text-[--color-text-3]">{k}</p>
-            <p class="text-2xl tabular font-semibold text-[--color-text-1] mt-1.5">{v}</p>
-            <p class="text-[11px] text-[--color-text-3] mt-1 leading-relaxed">{h}</p>
+          <div class="glass rounded-2xl p-4 row-span-3 grid grid-rows-subgrid gap-y-1">
+            <p class="text-[10px] uppercase tracking-[0.14em] text-(color:--color-text-3)">{k}</p>
+            <p class="text-2xl tabular font-semibold text-(color:--color-text-1)">{v}</p>
+            <p class="text-[11px] text-(color:--color-text-3) leading-relaxed">{h}</p>
           </div>
         ))}
       </div>
@@ -113,107 +106,110 @@ const packages = [
     <section id="modes" class="pt-6 pb-12">
       <div class="flex items-end justify-between gap-4 mb-6 flex-wrap">
         <div>
-          <p class="text-[11px] uppercase tracking-[0.18em] text-[--color-text-3]">Modes</p>
-          <h3 class="text-2xl font-semibold tracking-[-0.01em] text-[--color-text-1] mt-1">
+          <p class="text-[11px] uppercase tracking-[0.18em] text-(color:--color-text-3)">Modes</p>
+          <h2 class="text-2xl font-semibold tracking-[-0.01em] text-(color:--color-text-1) mt-1">
             Four vertical presets. One codebase.
-          </h3>
+          </h2>
         </div>
-        <p class="text-[13px] text-[--color-text-3] max-w-[420px] leading-relaxed">
+        <p class="text-[13px] text-(color:--color-text-3) max-w-[420px] leading-relaxed">
           Each mode ships with its own palette, metric set, chart mix and dataset. Adding a new mode is a 4-file drop-in.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
         {allModes.map((m) => (
-          <a
-            href={`/dashboard/${m.id}`}
-            class="group glass rounded-2xl p-5 sm:p-6 hover:border-[--color-border-hi] transition-colors relative overflow-hidden"
-          >
+          <div class="group glass rounded-2xl p-5 sm:p-6 hover:border-(color:--color-border-hi) transition-colors relative overflow-hidden focus-within:border-(color:--color-border-hi)">
             <div
-              aria-hidden
+              aria-hidden="true"
               class="absolute -top-16 -right-16 size-64 rounded-full blur-3xl opacity-30 group-hover:opacity-50 transition-opacity"
               style={`background: radial-gradient(circle, ${m.brand.palette.accent1}, transparent 65%);`}
-            />
+            >
+            </div>
             <div class="flex items-start justify-between gap-4 relative">
               <div class="flex items-center gap-3">
                 <span
+                  aria-hidden="true"
                   class="inline-flex size-10 rounded-xl items-center justify-center"
                   style={`background: linear-gradient(135deg, ${m.brand.palette.accent1}, ${m.brand.palette.accent2});`}
                 >
                   <Layers className="size-4 text-black" strokeWidth={2.5} />
                 </span>
                 <div>
-                  <p class="text-[11px] uppercase tracking-[0.14em] text-[--color-text-3]">{m.brand.overline}</p>
-                  <h4 class="text-[16px] font-medium text-[--color-text-1] mt-0.5">{m.brand.productName}</h4>
+                  <p class="text-[11px] uppercase tracking-[0.14em] text-(color:--color-text-3)">{m.brand.overline}</p>
+                  <h3 class="text-[16px] font-medium text-(color:--color-text-1) mt-0.5">
+                    <a href={`/dashboard/${m.id}/`} class="after:absolute after:inset-0 after:content-[''] rounded-2xl focus-visible:outline-offset-[-2px]">
+                      {m.brand.productName}<span class="sr-only"> dashboard</span>
+                    </a>
+                  </h3>
                 </div>
               </div>
               <span
                 class={`text-[10px] uppercase tracking-[0.14em] px-2 py-0.5 rounded-full border ${
                   m.status === 'live'
-                    ? 'bg-[--color-ok]/10 text-[--color-ok] border-[--color-ok]/25'
-                    : 'bg-white/5 text-[--color-text-3] border-white/10'
+                    ? 'bg-(--color-ok)/10 text-(color:--color-ok) border-(color:--color-ok)/25'
+                    : 'bg-white/5 text-(color:--color-text-2) border-white/10'
                 }`}
               >
                 {m.status}
               </span>
             </div>
-            <p class="text-[13px] text-[--color-text-2] mt-4 leading-relaxed relative">{m.description}</p>
+            <p class="text-[13px] text-(color:--color-text-2) mt-4 leading-relaxed relative">{m.description}</p>
             <div class="flex flex-wrap gap-1.5 mt-4 relative">
               {m.metrics.slice(0, 4).map((metric) => (
-                <span class="text-[11px] tabular px-2 py-0.5 rounded-full bg-white/[0.03] border border-[--color-border] text-[--color-text-2]">
+                <span class="text-[11px] tabular px-2 py-0.5 rounded-full bg-white/[0.03] border border-(color:--color-border) text-(color:--color-text-2)">
                   {metric.label}
                 </span>
               ))}
             </div>
             <div class="flex items-center justify-between mt-5 relative">
-              <span class="text-[12px] text-[--color-text-3]">
+              <span class="text-[12px] text-(color:--color-text-3)">
                 {m.dashboard.sections.length} sections · {m.metrics.length} metrics
               </span>
-              <span class="inline-flex items-center gap-1 text-[12px] text-[--color-text-1] group-hover:text-[--color-accent-1] transition-colors">
+              <span aria-hidden="true" class="inline-flex items-center gap-1 text-[12px] text-(color:--color-text-1) group-hover:text-(color:--color-accent-1) transition-colors">
                 Open
                 <ArrowUpRight className="size-3.5" strokeWidth={2.25} />
               </span>
             </div>
-          </a>
+          </div>
         ))}
       </div>
     </section>
 
     <!-- Packages -->
-    <section class="pt-6 pb-12">
+    <section id="packages" class="pt-6 pb-12" aria-labelledby="packages-title">
       <div class="flex items-end justify-between gap-4 mb-6 flex-wrap">
         <div>
-          <p class="text-[11px] uppercase tracking-[0.18em] text-[--color-text-3]">Packages</p>
-          <h3 class="text-2xl font-semibold tracking-[-0.01em] text-[--color-text-1] mt-1">
+          <p class="text-[11px] uppercase tracking-[0.18em] text-(color:--color-text-3)">Packages</p>
+          <h2 id="packages-title" class="text-2xl font-semibold tracking-[-0.01em] text-(color:--color-text-1) mt-1">
             Sellable in three tiers
-          </h3>
+          </h2>
         </div>
-        <p class="text-[13px] text-[--color-text-3] max-w-[420px] leading-relaxed">
+        <p class="text-[13px] text-(color:--color-text-3) max-w-[420px] leading-relaxed">
           The architecture scales from a drop-in KPI page to a full investor-grade analytics layer.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-        {packages.map((pkg) => (
-          <div
-            class={`glass rounded-2xl p-5 sm:p-6 relative ${pkg.recommended ? 'glass-hi' : ''}`}
-          >
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
+        {PACKAGES.map((pkg) => (
+          <div class={`glass rounded-2xl p-5 sm:p-6 relative flex flex-col ${pkg.recommended ? 'glass-hi' : ''}`}>
             {pkg.recommended && (
-              <span class="absolute -top-2.5 right-5 text-[10px] uppercase tracking-[0.14em] px-2 py-0.5 rounded-full bg-[--color-accent-1] text-black font-semibold">
+              <span class="absolute -top-2.5 right-5 text-[10px] uppercase tracking-[0.14em] px-2 py-0.5 rounded-full bg-(--color-accent-1) text-black font-semibold">
                 Recommended
               </span>
             )}
             <div class="flex items-center gap-2">
-              <Package className="size-4 text-[--color-accent-1]" strokeWidth={2.25} />
-              <span class="text-[11px] uppercase tracking-[0.14em] text-[--color-text-3]">Package</span>
+              <Package aria-hidden="true" className="size-4 text-(color:--color-accent-1)" strokeWidth={2.25} />
+              <span class="text-[11px] uppercase tracking-[0.14em] text-(color:--color-text-3)">{pkg.descriptor}</span>
             </div>
-            <p class="text-[24px] font-semibold text-[--color-text-1] mt-1">{pkg.tier}</p>
-            <p class="text-[13px] text-[--color-text-2] mt-1">{pkg.price}</p>
-            <p class="text-[12px] text-[--color-text-3] mt-4 leading-relaxed">{pkg.summary}</p>
-            <ul class="mt-5 space-y-2 text-[12px] text-[--color-text-2]">
+            <h3 class="text-[24px] font-semibold text-(color:--color-text-1) mt-1">{pkg.name}</h3>
+            <p class="text-[15px] tabular font-medium text-(color:--color-text-1) mt-1">{pkg.priceLabel}</p>
+            <p class="text-[13px] text-(color:--color-text-2) mt-4 leading-relaxed">{pkg.audience}</p>
+            <p class="text-[12px] text-(color:--color-text-3) mt-3 leading-relaxed">{pkg.summary}</p>
+            <p class="text-[11px] uppercase tracking-[0.14em] text-(color:--color-text-3) mt-5">Included</p>
+            <ul class="mt-3 space-y-2 text-[12px] text-(color:--color-text-2)">
               {pkg.bullets.map((b) => (
                 <li class="flex items-start gap-2">
-                  <span class="mt-1 size-1.5 rounded-full bg-[--color-accent-1] shrink-0" />
+                  <span aria-hidden="true" class="mt-1 size-1.5 rounded-full bg-(--color-accent-1) shrink-0"></span>
                   <span>{b}</span>
                 </li>
               ))}
@@ -221,15 +217,33 @@ const packages = [
           </div>
         ))}
       </div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-4">
+        <p class="text-[12px] text-(color:--color-text-3) max-w-[640px] leading-relaxed">{PRICE_NOTE}</p>
+        <a
+          href={CONTACT_URL}
+          target="_blank"
+          rel="noopener"
+          class="inline-flex items-center gap-1.5 text-[13px] px-4 min-h-11 rounded-full text-(color:--color-text-1)"
+          style="background: linear-gradient(180deg, color-mix(in srgb, var(--color-accent-1) 28%, transparent), color-mix(in srgb, var(--color-accent-1) 14%, transparent)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-accent-1) 35%, transparent), 0 8px 32px -12px var(--color-accent-1);"
+        >
+          Contact GrowthSite
+          <ArrowUpRight aria-hidden="true" className="size-4" strokeWidth={2.25} />
+        </a>
+      </div>
     </section>
 
-    <footer class="mt-20 pt-6 border-t border-[--color-border] flex flex-wrap items-center justify-between gap-3 text-[11px] text-[--color-text-3]">
+    <AboutBuild />
+  </main>
+
+  <footer class="mx-auto max-w-[1320px] px-6 pb-8 mt-8">
+    <div class="pt-6 border-t border-(color:--color-border) flex flex-wrap items-center justify-between gap-3 text-[11px] text-(color:--color-text-3)">
       <div class="flex items-center gap-2">
-        <span class="size-1.5 rounded-full bg-[--color-accent-1]" />
+        <span aria-hidden="true" class="size-1.5 rounded-full bg-(--color-accent-1)"></span>
         <span>Observability · reusable analytics template</span>
       </div>
       <div class="tabular">4 modes · 7 chart types · config-driven</div>
-      <p class="text-[--color-text-2]">Built by <a href="https://risesitelab.com/" rel="noopener" class="text-[--color-text-1] hover:text-[--color-accent-1] transition-colors">GrowthSite</a></p>
-    </footer>
-  </main>
+      <p class="text-(color:--color-text-2)"><GsCredit linkClass="inline-block py-1.5 text-(color:--color-text-1) hover:text-(color:--color-accent-1) transition-colors" /></p>
+    </div>
+  </footer>
 </Base>

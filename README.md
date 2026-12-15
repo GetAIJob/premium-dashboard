@@ -38,6 +38,8 @@ Each mode ships its own palette, metrics, sections and dataset. The engine is sh
 | **Pro** | 2–4 sections · multiple chart types · filters · animation · client branding · mock / API adapter | Product analytics add-ons, client-facing reports |
 | **Premium** | Advanced visualization · anomaly panels · forecasting-ready · investor-grade polish | Flagship analytics modules in premium products |
 
+Package names are Lite / Pro / Premium only. Starting prices (USD) live in one place, `src/config/packages.ts`; edit there and rebuild to change them on the page.
+
 Adapting between tiers is trimming the `sections` array — not a rebuild.
 
 ---
