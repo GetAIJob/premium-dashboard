@@ -1,0 +1,7 @@
+# Security headers for premium-dashboard.risesitelab.com
+# No Content-Security-Policy: owner decision 2026-12-20 (do not add one).
+# X-Content-Type-Options and Referrer-Policy are already added by Cloudflare Pages.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
